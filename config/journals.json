@@ -1,0 +1,162 @@
+{
+  "site_name": "植生前沿 · PlantBiotech Daily",
+  "tagline": "以 NBT / PBJ 为核心，每日追踪全球植物生物技术与顶刊前沿发现",
+  "journals": [
+    {
+      "id": "nbt",
+      "abbr": "NBT",
+      "name": "Nature Biotechnology",
+      "pubmed_ta": "Nat Biotechnol",
+      "issn": "1087-0156",
+      "tier": "core",
+      "tier_label": "核心主刊",
+      "require_plant_filter": true,
+      "weight": 100,
+      "focus": "基因编辑底层工具、植物递送系统、合成生物学、AI生物设计"
+    },
+    {
+      "id": "pbj",
+      "abbr": "PBJ",
+      "name": "Plant Biotechnology Journal",
+      "pubmed_ta": "Plant Biotechnol J",
+      "issn": "1467-7644",
+      "tier": "core",
+      "tier_label": "核心主刊",
+      "require_plant_filter": false,
+      "weight": 98,
+      "focus": "作物精准基因编辑、高效遗传转化与再生、抗逆育种与代谢工程"
+    },
+    {
+      "id": "nat_plants",
+      "abbr": "Nature Plants",
+      "name": "Nature Plants",
+      "pubmed_ta": "Nat Plants",
+      "issn": "2055-0278",
+      "tier": "top",
+      "tier_label": "植物顶刊",
+      "require_plant_filter": false,
+      "weight": 95,
+      "focus": "植物科学重大原创突破、新型编辑与纳米递送技术、从头驯化"
+    },
+    {
+      "id": "mol_plant",
+      "abbr": "Molecular Plant",
+      "name": "Molecular Plant",
+      "pubmed_ta": "Mol Plant",
+      "issn": "1674-2052",
+      "tier": "top",
+      "tier_label": "植物顶刊",
+      "require_plant_filter": false,
+      "weight": 94,
+      "focus": "AI驱动育种、基因组基础模型、植物合成生物学与重要农艺性状机制"
+    },
+    {
+      "id": "plant_cell",
+      "abbr": "The Plant Cell",
+      "name": "The Plant Cell",
+      "pubmed_ta": "Plant Cell",
+      "issn": "1040-4651",
+      "tier": "top",
+      "tier_label": "植物顶刊",
+      "require_plant_filter": false,
+      "weight": 90,
+      "focus": "植物细胞与分子机制、大规模 CRISPR 筛选工具箱、信号转导"
+    },
+    {
+      "id": "new_phytol",
+      "abbr": "New Phytologist",
+      "name": "New Phytologist",
+      "pubmed_ta": "New Phytol",
+      "issn": "0028-646X",
+      "tier": "top",
+      "tier_label": "植物顶刊",
+      "require_plant_filter": true,
+      "weight": 86,
+      "focus": "AI设计核酸酶、CRISPR跨界转移、植物生理与逆境互作工程"
+    },
+    {
+      "id": "plant_physiol",
+      "abbr": "Plant Physiology",
+      "name": "Plant Physiology",
+      "pubmed_ta": "Plant Physiol",
+      "issn": "0032-0889",
+      "tier": "top",
+      "tier_label": "植物顶刊",
+      "require_plant_filter": true,
+      "weight": 85,
+      "focus": "发育调控因子高效转化、光合作物生理改良、园艺与大田作物编辑"
+    },
+    {
+      "id": "plant_comm",
+      "abbr": "Plant Comm",
+      "name": "Plant Communications",
+      "pubmed_ta": "Plant Commun",
+      "issn": "2590-3462",
+      "tier": "top",
+      "tier_label": "植物顶刊",
+      "require_plant_filter": false,
+      "weight": 84,
+      "focus": "植物多组学数据库、基因编辑新系统、作物功能基因组"
+    },
+    {
+      "id": "jipb",
+      "abbr": "JIPB",
+      "name": "Journal of Integrative Plant Biology",
+      "pubmed_ta": "J Integr Plant Biol",
+      "issn": "1672-9072",
+      "tier": "top",
+      "tier_label": "植物顶刊",
+      "require_plant_filter": true,
+      "weight": 82,
+      "focus": "作物遗传育种、抗逆调控网络与分子设计"
+    }
+  ],
+  "plant_filter_keywords": [
+    "plant", "plants", "crop", "crops", "rice", "oryza", "wheat", "triticum",
+    "maize", "zea mays", "soybean", "glycine max", "arabidopsis", "tomato",
+    "solanum", "tobacco", "nicotiana", "brassica", "poplar", "cotton", "potato",
+    "strawberry", "barley", "sorghum", "plastid", "chloroplast", "protoplast",
+    "agrobacterium", "meristem", "photosynthesis", "seed", "root", "leaf",
+    "botanical", "phytosterol", "phytohormone", "domestication", "breeding"
+  ],
+  "biotech_boost_keywords": [
+    "crispr", "cas9", "cas12", "tnpb", "prime edit", "base edit", "genome edit",
+    "gene edit", "transposon", "retroelement", "delivery", "nanoparticle", "viral",
+    "transformation", "regeneration", "developmental regulator", "wus", "bbm",
+    "synthetic biology", "metabolic engineering", "protein engineering", "ai-driven",
+    "foundation model", "language model", "single-cell", "domestication",
+    "transgene-free", "dna-free", "broad-spectrum resistance", "genetic code expansion"
+  ],
+  "tracks": [
+    {
+      "id": "editing",
+      "label": "基因编辑与递送",
+      "keywords": ["crispr", "cas9", "cas12", "tnpb", "prime edit", "base edit", "genome edit", "gene edit", "retroelement", "transposon", "tahiti", "delivery", "nanodelivery", "viral", "transgene-free", "dna-free", "opencrispr"]
+    },
+    {
+      "id": "synbio",
+      "label": "合成生物学与代谢",
+      "keywords": ["synthetic", "genetic code expansion", "taxol", "biosynthesis", "metabolic", "pathway", "alkaloid", "peptide", "nanorod", "circuit", "microbiome", "bacterial"]
+    },
+    {
+      "id": "ai",
+      "label": "AI与智能育种",
+      "keywords": ["ai", "artificial intelligence", "deep learning", "foundation model", "language model", "llm", "protein engineering", "machine learning", "predictive", "single-cell screening", "pivot"]
+    },
+    {
+      "id": "regen",
+      "label": "发育与高效再生",
+      "keywords": ["regeneration", "transformation", "wus", "bbm", "developmental regulator", "meristem", "callus", "protoplast", "tissue culture", "morphogenic"]
+    },
+    {
+      "id": "immunity",
+      "label": "抗逆与广谱免疫",
+      "keywords": ["resistance", "immunity", "prr", "rlp23", "pathogen", "drought", "heat", "salinity", "stress", "aluminium", "al resistance", "rnai", "herbicide", "fungicid", "horizontal gene transfer"]
+    },
+    {
+      "id": "yield",
+      "label": "从头驯化与产量",
+      "keywords": ["domestication", "yield", "silique", "branch", "flowering", "tfl1", "starch", "grain", "oilseed", "pennycress", "pan-genom"]
+    }
+  ]
+}

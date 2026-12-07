@@ -1,0 +1,66 @@
+name: Daily PlantBiotech Push
+
+on:
+  schedule:
+    # 每天北京时间 08:00 (UTC 00:00) 自动拉取最新论文并推送更新
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  fetch-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch latest NBT / PBJ / Top Plant Journal papers
+        run: |
+          python3 scripts/fetch_papers.py --days 14 --limit-per-journal 6 --use-crossref --out data/raw_latest.json
+
+      - name: Build today's WeChat-style digest, RSS feed & push alerts
+        env:
+          # 可在仓库 Settings -> Secrets 配置以下可选密钥：
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+        run: |
+          python3 scripts/build_daily_issue.py --raw data/raw_latest.json --max-articles 5 --site-url https://xunzhu-byte.github.io/plant-biotech-daily/
+
+      - name: Commit updated issues and RSS feed
+        run: |
+          git config user.name "plant-biotech-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add web/data/issues.json web/feed.xml digests/
+          git diff --cached --quiet || git commit -m "chore: daily plant biotech digest $(date +%F)"
+          git push
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+
+  deploy:
+    needs: fetch-and-build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

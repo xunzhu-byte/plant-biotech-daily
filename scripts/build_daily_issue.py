@@ -1,0 +1,360 @@
+#!/usr/bin/env python3
+"""
+PlantBiotech Daily — Daily Issue Builder, RSS Generator, WeChat Markdown Exporter & Webhook Pusher.
+Zero external dependencies (Python 3 standard library only).
+
+Optional environment variables:
+  LLM_API_KEY     : OpenAI-compatible API key (DeepSeek / OpenAI / Qwen / Moonshot / Gemini OpenAI endpoint)
+  LLM_BASE_URL    : Default https://api.openai.com/v1
+  LLM_MODEL       : Default gpt-4o-mini
+  WEBHOOK_URL     : Optional Feishu / DingTalk / PushPlus / ServerChan webhook URL for daily push alerts
+"""
+
+import argparse
+import datetime
+import json
+import os
+import urllib.request
+from pathlib import Path
+from xml.sax.saxutils import escape
+
+ROOT = Path(__file__).resolve().parent.parent
+CONFIG_PATH = ROOT / "config" / "journals.json"
+ISSUES_PATH = ROOT / "web" / "data" / "issues.json"
+FEED_PATH = ROOT / "web" / "feed.xml"
+DIGESTS_DIR = ROOT / "digests"
+
+
+def summarize_with_llm(paper: dict, track_label: str) -> dict | None:
+    """Use any OpenAI-compatible chat completions endpoint to draft a Chinese WeChat-style brief."""
+    api_key = os.getenv("LLM_API_KEY", "").strip()
+    if not api_key:
+        return None
+    base_url = os.getenv("LLM_BASE_URL", "https://api.openai.com/v1").rstrip("/")
+    model = os.getenv("LLM_MODEL", "gpt-4o-mini")
+
+    prompt = (
+        "你是一位资深植物生物技术科研公众号主编（风格参考 PlantBiotech/BioArt植物）。"
+        "请根据下面英文论文信息，输出严格 JSON（不要 markdown 代码块），包含字段：\n"
+        "title_zh (吸引人的中文公众号精读标题，22-36字),\n"
+        "one_liner (一句话看懂核心突破，45-70字),\n"
+        "background (研究背景与痛点，80-120字),\n"
+        "findings (字符串数组，3条核心发现，每条40-65字),\n"
+        "prospect (育种与生物技术应用前景，70-100字),\n"
+        "metrics (字符串数组，2-3个简短数据/亮点标签，如 '效率提升30倍'),\n"
+        "tags (字符串数组，3-4个中文技术关键词)。\n\n"
+        f"Journal: {paper['journal_name']} ({paper['journal_abbr']})\n"
+        f"Track: {track_label}\n"
+        f"Title: {paper['title_en']}\n"
+        f"Abstract: {paper.get('abstract_en', '')[:1600]}"
+    )
+
+    body = json.dumps(
+        {
+            "model": model,
+            "temperature": 0.3,
+            "messages": [{"role": "user", "content": prompt}],
+        }
+    ).encode("utf-8")
+    req = urllib.request.Request(
+        f"{base_url}/chat/completions",
+        data=body,
+        headers={
+            "Content-Type": "application/json",
+            "Authorization": f"Bearer {api_key}",
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        content = data["choices"][0]["message"]["content"].strip()
+        if content.startswith("```"):
+            content = content.split("\n", 1)[1].rsplit("```", 1)[0].strip()
+        return json.loads(content)
+    except Exception as exc:
+        print(f"[WARN] LLM summary fallback for {paper.get('doi')}: {exc}")
+        return None
+
+
+def fallback_chinese_card(paper: dict, track_label: str) -> dict:
+    """Zero-API-key structured editorial fallback."""
+    abstract = paper.get("abstract_en", "").strip()
+    sentences = [s.strip() for s in abstract.split(". ") if len(s.strip()) > 25]
+    findings = sentences[:3] if sentences else [
+        f"论文发表于 {paper['journal_name']}，聚焦「{track_label}」前沿进展。",
+        "建议点击原文 DOI 链接查看完整实验数据与方法细节。",
+    ]
+    return {
+        "title_zh": f"[{paper['journal_abbr']}] {paper['title_en']}",
+        "one_liner": (sentences[0] + ".") if sentences else f"{paper['journal_abbr']} 最新植物生物技术研究进展。",
+        "background": abstract[:320] + ("..." if len(abstract) > 320 else "") if abstract else "该研究发表于植物科学权威期刊，聚焦植物生物技术与作物遗传改良前沿。",
+        "findings": findings,
+        "prospect": f"该成果为「{track_label}」方向提供了新的靶点、工具或理论依据，具备向主要大田与园艺作物拓展应用的潜力。",
+        "metrics": [paper["journal_abbr"], track_label],
+        "tags": (paper.get("biotech_signals") or [track_label])[:4],
+    }
+
+
+def generate_issue_jokes(articles: list[dict]) -> list[dict]:
+    """Generate 3 playful dry jokes linking top mechanisms to love, life, and daily work."""
+    api_key = os.getenv("LLM_API_KEY", "").strip()
+    top3 = articles[:3]
+    if api_key and top3:
+        base_url = os.getenv("LLM_BASE_URL", "https://api.openai.com/v1").rstrip("/")
+        model = os.getenv("LLM_MODEL", "gpt-4o-mini")
+        briefs = "\n".join(
+            f"- id={a['id']} | {a['journal_abbr']} | {a['title_zh']} | {a['one_liner']}"
+            for a in top3
+        )
+        prompt = (
+            "你是科研圈最会讲冷笑话的植物学博士公众号主编。请把下面 3 篇顶刊论文的分子机制，"
+            "分别巧妙且克制地类比到「爱情」「人生」「生活/科研日常」，输出严格 JSON 数组（3条，不要 markdown 代码块），"
+            "每条包含：article_id, category ('love'|'life'|'daily'), category_label ('💘 爱情篇'|'🧭 人生篇'|'☕ 生活篇'), "
+            "mechanism (简短机制锚点), title (调侃感强的一句话标题), body (100-140字幽默段子，保留准确分子术语), punchline (20-35字冷结金句)。\n\n"
+            + briefs
+        )
+        body = json.dumps(
+            {
+                "model": model,
+                "temperature": 0.8,
+                "messages": [{"role": "user", "content": prompt}],
+            }
+        ).encode("utf-8")
+        req = urllib.request.Request(
+            f"{base_url}/chat/completions",
+            data=body,
+            headers={"Content-Type": "application/json", "Authorization": f"Bearer {api_key}"},
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            content = data["choices"][0]["message"]["content"].strip()
+            if content.startswith("```"):
+                content = content.split("\n", 1)[1].rsplit("```", 1)[0].strip()
+            parsed = json.loads(content)
+            if isinstance(parsed, list) and parsed:
+                for i, j in enumerate(parsed, start=1):
+                    j.setdefault("id", f"joke-auto-{i}")
+                return parsed[:3]
+        except Exception as exc:
+            print(f"[WARN] LLM joke generator fallback: {exc}")
+
+    # Offline witty fallback
+    cats = [
+        ("love", "💘 爱情篇", "连植物都在卷精准调控，你谈恋爱却还在随机突变碰运气。"),
+        ("life", "🧭 人生篇", "机制越复杂越要找对上游开关，人生别总在下游死磕。"),
+        ("daily", "☕ 生活篇", "建议实验室人手一份同款抗逆通路，专抗周一早八和突然改图。"),
+    ]
+    jokes = []
+    for idx, art in enumerate(top3):
+        cid, clabel, punch = cats[idx % len(cats)]
+        jokes.append(
+            {
+                "id": f"joke-{art['id']}",
+                "article_id": art["id"],
+                "category": cid,
+                "category_label": clabel,
+                "mechanism": f"{art['journal_abbr']} · {art['track_label']}",
+                "title": f"看完这篇 {art['journal_abbr']}，才发现植物活得比科研人通透多了",
+                "body": f"人家刚在 {art['journal_abbr']} 上把「{art['track_label']}」这套机制跑通（{art['one_liner']}），反观我们自己每天在实验台前反复重做对照——植物都知道及时切换调控通路，打工人还在硬扛野生型命运。",
+                "punchline": punch,
+            }
+        )
+    return jokes
+
+
+def export_wechat_markdown(issue: dict) -> str:
+    lines = [
+        f"# 植生前沿 · 第 {issue['issue_no']} 期（{issue['date']}）",
+        f"> {issue['theme']}",
+        "",
+        "---",
+        "",
+    ]
+    for idx, art in enumerate(issue["articles"], start=1):
+        role = "🔥 今日头条" if idx == 1 else f"📌 次条 {idx}"
+        lines.extend(
+            [
+                f"## {role} | {art['title_zh']}",
+                f"**期刊**：`{art['journal_abbr']}`（{art['journal_name']}） | **赛道**：{art['track_label']} | **日期**：{art['pub_date']}",
+                "",
+                f"> **一句话看懂**：{art['one_liner']}",
+                "",
+                f"**研究背景**：{art['background']}",
+                "",
+                "**核心发现**：",
+            ]
+        )
+        for f_item in art.get("findings", []):
+            lines.append(f"- {f_item}")
+        lines.extend(
+            [
+                "",
+                f"**应用前景**：{art['prospect']}",
+                "",
+                f"**原文标题**：*{art['title_en']}*",
+                f"**原文链接**：{art['url']}",
+                "",
+                "---",
+                "",
+            ]
+        )
+    if issue.get("jokes"):
+        lines.extend(["## 🧊 文末彩蛋 · 科研人间清醒（冷笑话 3 则）", ""])
+        for idx, j in enumerate(issue["jokes"], start=1):
+            lines.extend(
+                [
+                    f"### {idx}. {j['category_label']} | {j['title']}",
+                    f"*关联机理：{j['mechanism']}*",
+                    "",
+                    j["body"],
+                    "",
+                    f"> **一句话冷结**：{j['punchline']}",
+                    "",
+                ]
+            )
+        lines.extend(["---", ""])
+    lines.append("*本文由「植生前沿 · PlantBiotech Daily」自动文献追踪流水线整理，点击原文链接阅读全文。*")
+    return "\n".join(lines)
+
+
+def build_rss(data: dict, site_url: str) -> str:
+    now_rfc = datetime.datetime.now(datetime.timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
+    items_xml = []
+    for issue in data.get("issues", [])[:10]:
+        for art in issue.get("articles", []):
+            title = escape(f"[{art['journal_abbr']}] {art['title_zh']}")
+            link = escape(art.get("url") or site_url)
+            desc = escape(f"{art['one_liner']} — 原文：{art['title_en']}")
+            guid = escape(art.get("doi") or art["id"])
+            items_xml.append(
+                f"    <item>\n"
+                f"      <title>{title}</title>\n"
+                f"      <link>{link}</link>\n"
+                f"      <guid isPermaLink=\"false\">{guid}</guid>\n"
+                f"      <description>{desc}</description>\n"
+                f"      <category>{escape(art['track_label'])}</category>\n"
+                f"    </item>"
+            )
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0">\n'
+        "  <channel>\n"
+        f"    <title>{escape(data.get('site_name', '植生前沿 · PlantBiotech Daily'))}</title>\n"
+        f"    <link>{escape(site_url)}</link>\n"
+        f"    <description>{escape(data.get('tagline', '每日植物生物技术顶刊精选'))}</description>\n"
+        "    <language>zh-cn</language>\n"
+        f"    <lastBuildDate>{now_rfc}</lastBuildDate>\n"
+        + "\n".join(items_xml)
+        + "\n  </channel>\n</rss>\n"
+    )
+
+
+def send_webhook(issue: dict):
+    webhook = os.getenv("WEBHOOK_URL", "").strip()
+    if not webhook:
+        return
+    lead = issue["articles"][0]
+    summary_lines = [f"• [{a['journal_abbr']}] {a['title_zh']}" for a in issue["articles"]]
+    text = (
+        f"🌱 植生前沿 第{issue['issue_no']}期（{issue['date']}）\n"
+        f"🔥 头条：{lead['title_zh']}\n\n"
+        + "\n".join(summary_lines)
+    )
+    # Supports Feishu / DingTalk generic text JSON payload
+    payload = json.dumps({"msg_type": "text", "content": {"text": text}, "text": {"content": text}}).encode("utf-8")
+    req = urllib.request.Request(webhook, data=payload, headers={"Content-Type": "application/json"}, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            print(f"[INFO] Webhook pushed (HTTP {resp.status})")
+    except Exception as exc:
+        print(f"[WARN] Webhook push failed: {exc}")
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Build today's PlantBiotech Daily issue")
+    parser.add_argument("--raw", type=str, default=str(ROOT / "data" / "raw_latest.json"))
+    parser.add_argument("--max-articles", type=int, default=5)
+    parser.add_argument("--site-url", type=str, default="https://xunzhu-byte.github.io/plant-biotech-daily/")
+    parser.add_argument("--dry-run", action="store_true", help="Export RSS and Markdown without adding a duplicate issue")
+    args = parser.parse_args()
+
+    config = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
+    track_map = {t["id"]: t["label"] for t in config["tracks"]}
+
+    if ISSUES_PATH.exists():
+        store = json.loads(ISSUES_PATH.read_text(encoding="utf-8"))
+    else:
+        store = {"site_name": config["site_name"], "tagline": config["tagline"], "issues": []}
+
+    existing_dois = {
+        a.get("doi", "").lower()
+        for issue in store.get("issues", [])
+        for a in issue.get("articles", [])
+        if a.get("doi")
+    }
+
+    today = datetime.date.today().isoformat()
+    if not args.dry_run and Path(args.raw).exists():
+        raw = json.loads(Path(args.raw).read_text(encoding="utf-8"))
+        fresh = [p for p in raw.get("papers", []) if (p.get("doi") or "").lower() not in existing_dois]
+        selected = fresh[: args.max_articles]
+
+        if selected:
+            next_no = max((i["issue_no"] for i in store["issues"]), default=340) + 1
+            articles = []
+            for idx, p in enumerate(selected, start=1):
+                track_label = track_map.get(p["track_id"], "基因编辑与递送")
+                editorial = summarize_with_llm(p, track_label) or fallback_chinese_card(p, track_label)
+                articles.append(
+                    {
+                        "id": f"issue-{next_no}-{idx}",
+                        "is_lead": idx == 1,
+                        "journal_id": p["journal_id"],
+                        "journal_abbr": p["journal_abbr"],
+                        "journal_name": p["journal_name"],
+                        "tier": p["tier"],
+                        "track_id": p["track_id"],
+                        "track_label": track_label,
+                        "pub_date": p["pub_date"],
+                        "doi": p["doi"],
+                        "pmid": p.get("pmid", ""),
+                        "url": p["url"],
+                        "title_en": p["title_en"],
+                        "authors": ", ".join(p.get("authors", [])[:4]) or "Research Team",
+                        "institution": p.get("affiliation", "")[:90] or p["journal_name"],
+                        "read_min": 4 if idx == 1 else 3,
+                        **editorial,
+                    }
+                )
+            new_issue = {
+                "issue_no": next_no,
+                "date": today,
+                "label": f"第 {next_no} 期 · {today}",
+                "theme": f"每日新发现 · 覆盖 {', '.join(sorted({a['journal_abbr'] for a in articles}))}",
+                "articles": articles,
+                "jokes": generate_issue_jokes(articles),
+            }
+            store["issues"].insert(0, new_issue)
+            store["updated_at"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
+            ISSUES_PATH.write_text(json.dumps(store, ensure_ascii=False, indent=2), encoding="utf-8")
+            print(f"[INFO] Added Issue #{next_no} with {len(articles)} new papers.")
+            send_webhook(new_issue)
+        else:
+            print("[INFO] No brand-new unseen DOIs found in raw feed; keeping existing issues.")
+
+    # Always regenerate RSS feed & latest WeChat markdown digest
+    FEED_PATH.parent.mkdir(parents=True, exist_ok=True)
+    FEED_PATH.write_text(build_rss(store, args.site_url), encoding="utf-8")
+    if store.get("issues"):
+        DIGESTS_DIR.mkdir(parents=True, exist_ok=True)
+        latest = store["issues"][0]
+        md_path = DIGESTS_DIR / f"{latest['date']}-issue-{latest['issue_no']}.md"
+        md_path.write_text(export_wechat_markdown(latest), encoding="utf-8")
+        print(f"[INFO] Updated RSS ({FEED_PATH}) and WeChat digest ({md_path}).")
+
+
+if __name__ == "__main__":
+    main()

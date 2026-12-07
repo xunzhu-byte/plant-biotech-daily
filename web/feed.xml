@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>植生前沿 · PlantBiotech Daily</title>
+    <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
+    <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Sun, 06 Dec 2026 16:49:25 +0000</lastBuildDate>
+    <item>
+      <title>[Nature Plants] 麦类作物无融合生殖破冰！马普所在大麦中成功工程化 MiMe 克隆配子与孤雌生殖</title>
+      <link>https://doi.org/10.1038/s41477-026-02468-5</link>
+      <guid isPermaLink="false">10.1038/s41477-026-02468-5</guid>
+      <description>将水稻中成熟的 MiMe + BBM1 合成无融合生殖路线首次拓展至大麦（麦类作物），为小麦/大麦杂种优势“一劳永逸”固定打开大门。 — 原文：Engineering unreduced clonal gametes and parthenogenesis towards apomixis in barley</description>
+      <category>发育与高效再生</category>
+    </item>
+    <item>
+      <title>[PBJ] 水稻减数分裂重组率直接翻倍！王克剑/王春团队过表达 HEI10 打破连锁累赘加速杂交育种</title>
+      <link>https://doi.org/10.1111/pbi.70799</link>
+      <guid isPermaLink="false">10.1111/pbi.70799</guid>
+      <description>通过在水稻中过表达促重组 E3 连接酶基因 HEI10，将减数分裂交叉互换频率提升至约 2 倍，大幅拓宽染色单体单倍型多样性。 — 原文：Doubling Meiotic Crossovers by Overexpressing HEI10 in Rice to Enhance Chromatid Haplotype Diversity for Hybrid Breeding</description>
+      <category>从头驯化与产量</category>
+    </item>
+    <item>
+      <title>[PBJ] 告别感病基因“一刀切”敲除！陈剑平团队系统勾勒作物 S 基因网络精准重编程抗病路线图</title>
+      <link>https://doi.org/10.1111/pbi.70787</link>
+      <guid isPermaLink="false">10.1111/pbi.70787</guid>
+      <description>深入剖析感病基因（S 基因）敲除引发多效性减产的根源，提出从单基因敲除迈向顺式元件微调与感病网络精准重编程的新范式。 — 原文：From Susceptibility Gene Knockout to Precision Rewiring of Susceptibility Networks in Crop Disease Resistance</description>
+      <category>抗逆与广谱免疫</category>
+    </item>
+    <item>
+      <title>[Molecular Plant] 图深度学习直连复杂性状！DeepTAN 架构实现多尺度性状感知基因网络推理与候选基因优先排序</title>
+      <link>https://doi.org/10.1016/j.molp.2026.11.016</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.11.016</guid>
+      <description>针对高维植物多组学数据稀疏且难以关联表型的痛点，提出图深度学习框架 DeepTAN，精准锁定复杂农艺性状核心功能基因。 — 原文：DeepTAN: A graph-based deep learning architecture for trait-aware gene network inference and functional gene prioritization</description>
+      <category>AI与智能育种</category>
+    </item>
+    <item>
+      <title>[Molecular Plant] 挖掘基因组“暗物质”！大豆 uORF 编码微肽 NPE1 协同增强根瘤碳代谢与高效共生固氮</title>
+      <link>https://doi.org/10.1016/j.molp.2026.12.001</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.12.001</guid>
+      <description>首次在大豆中鉴定出由上游开放阅读框（uORF）编码的固氮增效微肽 NPE1，协调根瘤碳源分解与氮同化，显著提升生物固氮效率。 — 原文：An uORF-encoded micropeptide enhances root nodule carbon catabolism and nitrogen assimilation for efficient nitrogen fixation in soybean</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[NBT] NBT 重磅：遗传密码扩展让植物“发号施令”，按需合成非天然氨基酸精准控制根际有益菌</title>
+      <link>https://doi.org/10.1038/s41587-026-03360-5</link>
+      <guid isPermaLink="false">10.1038/s41587-026-03360-5</guid>
+      <description>仅需在植物中引入单个合成酶基因产生非天然氨基酸 OMY，即可作为专属化学暗号按需开启土壤工程菌的蛋白合成与促生功能。 — 原文：Genetic code expansion enables plant-directed control of bacterial activity</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[Nature Plants] 喷一喷实现“温控基因开关”！中国农科院开发热力学编程金纳米棒递送温度响应型 miRNA</title>
+      <link>https://doi.org/10.1038/s41477-026-02472-9</link>
+      <guid isPermaLink="false">10.1038/s41477-026-02472-9</guid>
+      <description>利用核酸双链熔解温度精确编程金纳米棒载体，无损叶面喷施即可让水稻与拟南芥在设定温度阈值自动释放 miRNA 沉默靶基因。 — 原文：Thermodynamically programmed nanodelivery system enables temperature-encoded microRNA gene regulation in plants</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[PBJ] 转座子 × CRISPR 强强联合：新一代 TAHITI 系统实现高频率、低疤痕植物靶位点定向整合</title>
+      <link>https://doi.org/10.1111/pbi.70795</link>
+      <guid isPermaLink="false">10.1111/pbi.70795</guid>
+      <description>改造 Pong/mPing 转座系统并用 CRISPR-Cas 替代其 DNA 切割功能，结合编码区内含子化与热激优化，大幅提升靶向整合精度并压低脱靶插入。 — 原文：Higher Frequency and Precision of Target Site Integration Using TAHITI</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[NBT] 朱健康院士等 NBT 重磅发声：低碳低甲烷水稻已临近落地，全球农业亟需加速部署</title>
+      <link>https://doi.org/10.1038/s41587-026-03277-z</link>
+      <guid isPermaLink="false">10.1038/s41587-026-03277-z</guid>
+      <description>围绕稻田甲烷减排与碳中和目标，系统剖析通过分子育种与基因编辑培育高产低甲烷排放水稻的最新突破与全球推广路线。 — 原文：Low-methane rice is near - the world should deploy it</description>
+      <category>从头驯化与产量</category>
+    </item>
+    <item>
+      <title>[The Plant Cell] 翻译后修饰偶联表观染色质重塑！SIZ1 介导 LEC2 类泛素化协同 JMJ30 驱动种子高效灌浆</title>
+      <link>https://doi.org/10.1093/plcell/koag379</link>
+      <guid isPermaLink="false">10.1093/plcell/koag379</guid>
+      <description>揭示 SUMO E3 连接酶 SIZ1 修饰种子发育核心转录因子 LEC2 并招募组蛋白去甲基化酶 JMJ30 激活储藏物质合成的分子模块。 — 原文：SIZ1-mediated SUMOylation of LEC2 enhances seed filling by JMJ30-dependent transcriptional activation in Arabidopsis</description>
+      <category>从头驯化与产量</category>
+    </item>
+    <item>
+      <title>[NBT] NBT 里程碑：工程化 R2Tg 反转录转座子实现 5 kb 大片段 DNA 定点插入植物基因组，效率达 Cas9-HDR 的 30 倍</title>
+      <link>https://doi.org/10.1038/s41587-026-03197-y</link>
+      <guid isPermaLink="false">10.1038/s41587-026-03197-y</guid>
+      <description>改造禽类 R2Tg 反转录转座子复合体与 RNA 模板，在拟南芥、本氏烟与番茄中高效定点插入 2.2–5 kb 完整基因片段至多拷贝 rDNA 安全港。 — 原文：Optimized R2 retroelement complexes for DNA insertion into plant genomes</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[Nature Plants] 双子叶引导编辑效率飙至 81.3%！GmPEplus 与 CMMPE 实现大豆多基因可遗传精准编辑</title>
+      <link>https://doi.org/10.1038/s41477-026-02315-7</link>
+      <guid isPermaLink="false">10.1038/s41477-026-02315-7</guid>
+      <description>针对双子叶作物大豆 PE 效率低下的顽疾，五重工程化升级打造 GmPEplus 并联合 Csy4 实现多达 12 基因同步引导编辑。 — 原文：Efficient prime editors for heritable multiplex precision genome editing in soybean</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[Nature Plants] 彻底告别组培与转基因！TRV 病毒递送超小型工程酶 eTnpBc 实现 89% 后代可遗传编辑</title>
+      <link>https://doi.org/10.1038/s41477-026-02237-4</link>
+      <guid isPermaLink="false">10.1038/s41477-026-02237-4</guid>
+      <description>将高活性进化版超小型核酸酶 eTnpBc 装入烟草脆裂病毒（TRV），直接侵染即可获得高达 90% 系统叶编辑率与 89% 后代突变表型。 — 原文：High-efficiency, transgene-free plant genome editing by viral delivery of an engineered TnpB</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[New Phytologist] 打破 Cas9 专利壁垒！生成式 AI 从头设计的开源蛋白 OpenCRISPR-1 在水稻中实现敲除、BE 与 PE 三合一</title>
+      <link>https://doi.org/10.1111/nph.71272</link>
+      <guid isPermaLink="false">10.1111/nph.71272</guid>
+      <description>首次在主粮作物水稻中系统证实纯 AI 生成的新型核酸酶 OpenCRISPR-1 兼具高效敲除、碱基编辑与引导编辑全能活性。 — 原文：AI-designed OpenCRISPR-1 performs robust knockout, base editing, and prime editing in rice</description>
+      <category>AI与智能育种</category>
+    </item>
+    <item>
+      <title>[NBT] NBT 新工具：PIVOT 单细胞高通量筛选平台，一张烟草叶片即可解码植物高度冗余信号网络</title>
+      <link>https://doi.org/10.1038/s41587-026-03094-4</link>
+      <guid isPermaLink="false">10.1038/s41587-026-03094-4</guid>
+      <description>巧用病毒超感染排斥效应确保单细胞仅表达单个文库基因，结合细胞表面工程表型标签快速分选，把数年的整株筛选浓缩到一片叶子里。 — 原文：A single-cell screening platform accelerates functional genetics in plants</description>
+      <category>AI与智能育种</category>
+    </item>
+    <item>
+      <title>[NBT] 不降产的三界广谱抗病！定向改造免疫受体 RLP23 C 端，跨物种赋能番茄、水稻与杨树</title>
+      <link>https://doi.org/10.1038/s41587-025-02858-8</link>
+      <guid isPermaLink="false">10.1038/s41587-025-02858-8</guid>
+      <description>破解植物表面模式识别受体（PRR）跨物种异源表达兼容性密码，改造 RLP23 C 端即赋予多种作物对细菌、真菌和卵菌的广谱稳产抗病。 — 原文：Engineered pattern recognition receptors enhance broad-spectrum plant resistance</description>
+      <category>抗逆与广谱免疫</category>
+    </item>
+    <item>
+      <title>[PBJ] 烟草叶片变身“抗癌药工厂”！定向进化紫杉醇乙酰转移酶 ICM9-6 活性暴增 16.4 倍</title>
+      <link>https://doi.org/10.1111/pbi.70566</link>
+      <guid isPermaLink="false">10.1111/pbi.70566</guid>
+      <description>虚拟设计叠加定向进化获得高活性突变酶 ICM9-6，在本氏烟底盘耦合真菌糖苷水解酶高效转化非天然底物，刷新植物合成紫杉醇产量纪录。 — 原文：Engineering of 10-Deacetylbaccatin III-10-β-O-Acetyltransferase From Taxus Species for Efficient Acetylating Non-Natural Substrates Into Taxol in Nicotiana benthamiana</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[Plant Physiology] 9 周拿下可遗传大豆编辑株！WUS2 + IPT 发育调控因子实现无激素、免筛选直接诱导成芽</title>
+      <link>https://doi.org/10.1093/plphys/kiaf640</link>
+      <guid isPermaLink="false">10.1093/plphys/kiaf640</guid>
+      <description>在生长中的大豆植株共表达 WUS2 与 IPT 直接从头诱导再生芽，无需外源激素与抗生素筛选，转化率最高 22.3%，可遗传编辑率达 20%。 — 原文：Developmental regulators enable rapid and efficient soybean transformation and CRISPR-mediated genome editing</description>
+      <category>发育与高效再生</category>
+    </item>
+    <item>
+      <title>[Plant Physiology] 让任意草莓实现“四季开花结果”！CRISPR 精准敲除四套亚基因组 TFL1 重现持续开花性状</title>
+      <link>https://doi.org/10.1093/plphys/kiag684</link>
+      <guid isPermaLink="false">10.1093/plphys/kiag684</guid>
+      <description>通过单倍型基因组与 k-mer GWAS 解析八倍体草莓四季开花位点机制，证实敲除全部 4 套亚基因组 TFL1 即可将季节性品种一键改造为长日照四季草莓。 — 原文：CRISPR editing of TERMINAL FLOWER 1 recapitulates perpetual flowering in strawberry, mimicking repression by the PERPETUAL FLOWERING locus</description>
+      <category>从头驯化与产量</category>
+    </item>
+    <item>
+      <title>[Nature Plants] CRISPR 多基因叠加从头驯化冬季新作物菥蓂，打造“两年三熟”低碳航空燃料油料底盘</title>
+      <link>https://doi.org/10.1038/s41477-025-02202-7</link>
+      <guid isPermaLink="false">10.1038/s41477-025-02202-7</guid>
+      <description>通过 CRISPR 精准叠加 MYB28/MYC3/TT8 等关键驯化基因突变，把耐寒野生草本菥蓂改造成“双低”高产冬季油料作物，且不影响主粮轮作。 — 原文：Creating a new oilseed crop, pennycress, by combining key domestication traits using CRISPR genome editing</description>
+      <category>从头驯化与产量</category>
+    </item>
+  </channel>
+</rss>
