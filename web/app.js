@@ -9,6 +9,7 @@
     bookmarks: [],
     notes: {},
     likedJokes: [],
+    expanded: [],
     jokeCat: "all",
     tier: "all",
     track: "all",
@@ -54,18 +55,21 @@
     }
   };
 
+  const getKeyResults = (a) => (a.key_results?.length ? a.key_results : (a.findings || []));
+
   const toMarkdown = (a, prefix) => [
     `## ${prefix} | ${a.title_zh}`,
     `**期刊**：${a.journal_abbr}（${a.journal_name}） | **赛道**：${a.track_label} | **发表日期**：${a.pub_date}`,
     "",
     `> **一句话看懂**：${a.one_liner}`,
     "",
-    `**研究背景**：${a.background}`,
+    `**🔬 研究背景**：${a.background}`,
+    ...(a.research_design ? ["", `**🧭 研究思路**：${a.research_design}`] : []),
+    ...(a.methods?.length ? ["", "**🧪 研究方法与技术路线**：", ...a.methods.map((m) => `- ${m}`)] : []),
+    ...(getKeyResults(a).length ? ["", "**📊 关键结果与核心数据**：", ...getKeyResults(a).map((r) => `- ${r}`)] : []),
+    ...(a.discussion?.length ? ["", "**💬 讨论重点与研究边界**：", ...a.discussion.map((d) => `- ${d}`)] : []),
     "",
-    "**核心发现**：",
-    ...(a.findings || []).map((f) => `- ${f}`),
-    "",
-    `**应用前景**：${a.prospect}`,
+    `**🌱 育种与应用前景**：${a.prospect}`,
     ...(a.applications?.length
       ? [
           "",
@@ -73,7 +77,7 @@
           ...a.applications.map((x) => `- **${x.badge || "💡 应用方向"}｜${x.title}**：${x.detail}`)
         ]
       : []),
-    state.notes[a.id] ? `\n**我的批注**：${state.notes[a.id]}` : "",
+    state.notes[a.id] ? `\n**📝 我的批注**：${state.notes[a.id]}` : "",
     `**原文标题**：*${a.title_en}*`,
     `**原文链接**：${a.url}`,
     ""
@@ -81,13 +85,78 @@
 
   const appTypeClass = (t) => (t === "biotech_combo" || t === "cross_discipline" || t === "new_tech" ? t : "new_tech");
 
+  const deepReadInlineHtml = (a, showBgAndProspect = false) => {
+    const results = getKeyResults(a);
+    return `
+      <div class="deep-panel">
+        ${showBgAndProspect && a.background ? `
+          <div class="deep-sec">
+            <div class="deep-sec-title">🔬 研究背景与痛点</div>
+            <p class="deep-para">${esc(a.background)}</p>
+          </div>` : ""}
+        ${a.research_design ? `
+          <div class="deep-sec deep-sec--design">
+            <div class="deep-sec-title">🧭 研究思路</div>
+            <p class="deep-para">${esc(a.research_design)}</p>
+          </div>` : ""}
+        ${a.methods?.length ? `
+          <div class="deep-sec">
+            <div class="deep-sec-title">🧪 研究方法与技术路线</div>
+            <ul class="deep-list deep-list--method">
+              ${a.methods.map((m, i) => `<li><span class="step-tag">M${i + 1}</span><span>${esc(m)}</span></li>`).join("")}
+            </ul>
+          </div>` : ""}
+        ${results.length ? `
+          <div class="deep-sec">
+            <div class="deep-sec-title">📊 关键结果与核心数据</div>
+            <ul class="deep-list deep-list--result">
+              ${results.map((r, i) => `<li><span class="step-tag step-tag--result">R${i + 1}</span><span>${esc(r)}</span></li>`).join("")}
+            </ul>
+          </div>` : ""}
+        ${a.discussion?.length ? `
+          <div class="deep-sec deep-sec--discuss">
+            <div class="deep-sec-title">💬 讨论重点与研究边界</div>
+            <ul class="deep-list deep-list--discuss">
+              ${a.discussion.map((d) => `<li>${esc(d)}</li>`).join("")}
+            </ul>
+          </div>` : ""}
+        ${showBgAndProspect && a.prospect ? `
+          <div class="deep-sec">
+            <div class="deep-sec-title">🌱 育种与产业前景</div>
+            <p class="deep-para">${esc(a.prospect)}</p>
+          </div>` : ""}
+      </div>
+    `;
+  };
+
+  const subCompactDigestHtml = (a) => {
+    const results = getKeyResults(a);
+    const rows = [
+      a.research_design ? { tag: "🧭 研究思路", cls: "digest-tag--design", text: a.research_design } : null,
+      a.methods?.length ? { tag: "🧪 研究方法", cls: "digest-tag--method", text: a.methods.join("；") } : null,
+      results.length ? { tag: "📊 关键结果", cls: "digest-tag--result", text: results[0] + (results[1] ? " " + results[1] : "") } : null,
+      a.discussion?.length ? { tag: "💬 讨论重点", cls: "digest-tag--discuss", text: a.discussion[0] } : null
+    ].filter(Boolean);
+    if (!rows.length) return "";
+    return `
+      <div class="sub-digest">
+        ${rows.map((r) => `
+          <div class="sub-digest-row">
+            <span class="digest-tag ${r.cls}">${r.tag}</span>
+            <span class="sub-digest-text">${esc(r.text)}</span>
+          </div>
+        `).join("")}
+      </div>
+    `;
+  };
+
   const leadAppsHtml = (a) => {
     if (!a.applications?.length) return "";
     return `
       <div class="app-preview" data-open-apps="${esc(a.id)}">
         <div class="app-preview-head">
           <strong>💡 应用方向与跨界新技术衍生</strong>
-          <span class="muted-small">查看全部机理 ↗</span>
+          <span class="muted-small">弹窗精读 ↗</span>
         </div>
         <ul class="app-preview-list">
           ${a.applications.map((x) => `
@@ -104,13 +173,34 @@
     `;
   };
 
-  const subAppsHtml = (a) => {
+  const subAppsHtml = (a, expanded = false) => {
     if (!a.applications?.length) return "";
+    if (expanded) {
+      return `
+        <div class="app-preview" data-open-apps="${esc(a.id)}">
+          <div class="app-preview-head">
+            <strong>💡 应用方向与跨界新技术衍生</strong>
+            <span class="muted-small">弹窗精读 ↗</span>
+          </div>
+          <ul class="app-preview-list">
+            ${a.applications.map((x) => `
+              <li>
+                <span class="app-badge app-badge--${appTypeClass(x.type)}">${esc(x.badge)}</span>
+                <div class="app-preview-copy">
+                  <strong>${esc(x.title)}</strong>
+                  <span style="-webkit-line-clamp:unset;display:block;">${esc(x.detail)}</span>
+                </div>
+              </li>
+            `).join("")}
+          </ul>
+        </div>
+      `;
+    }
     return `
       <div class="sub-apps" data-open-apps="${esc(a.id)}">
         <div class="sub-apps-head">
           <span>💡 跨界应用与新技术衍生</span>
-          <span class="muted-small">展开细则 →</span>
+          <span class="muted-small">查看细则 →</span>
         </div>
         <ul class="sub-apps-list">
           ${a.applications.map((x) => `
@@ -186,7 +276,7 @@
     document.getElementById("issue-switcher").innerHTML = issues.map((i) =>
       `<button class="pill ${i.issue_no === issue.issue_no ? "active" : ""}" data-issue="${i.issue_no}" type="button">第 ${i.issue_no} 期 · ${esc(i.date)}</button>`
     ).join("");
-    document.getElementById("issue-date-meta").textContent = `推送日期 ${issue.date} · 本期 ${issue.articles.length} 篇`;
+    document.getElementById("issue-date-meta").textContent = `推送日期 ${issue.date} · 本期 ${issue.articles.length} 篇深度精读`;
 
     const lead = issue.articles[0];
     const subs = issue.articles.slice(1);
@@ -199,45 +289,59 @@
           <span class="tag-chip">今日头条 · ${esc(lead.track_label)}</span>
         </div>
         <h2>${esc(lead.title_zh)}</h2>
-        <div class="muted-small">${esc(lead.institution)} · ${esc(lead.pub_date)} · 约 ${lead.read_min || 4} 分钟</div>
+        <div class="muted-small">${esc(lead.institution)} · ${esc(lead.pub_date)} · 深度精读约 ${lead.read_min || 6} 分钟</div>
       </div>
       <div class="lead-body">
-        <p class="one-liner"><strong>一句话看懂：</strong>${esc(lead.one_liner)}</p>
+        <p class="one-liner"><strong>📌 一句话看懂：</strong>${esc(lead.one_liner)}</p>
         <div class="chip-wrap">${(lead.metrics || []).map((m) => `<span class="tag-chip">✦ ${esc(m)}</span>`).join("")}</div>
+        ${deepReadInlineHtml(lead, false)}
         ${leadAppsHtml(lead)}
         <div class="lead-foot">
           <span class="muted-small">DOI: ${esc(lead.doi)}</span>
-          <div style="display:flex;gap:8px;">
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
             <button class="btn btn-ghost" data-save="${lead.id}" type="button">${leadSaved ? "★ 已收藏" : "☆ 收藏"}</button>
-            <button class="btn btn-primary" data-open="${lead.id}" type="button">精读全文</button>
+            <button class="btn btn-primary" data-open="${lead.id}" type="button">沉浸精读全文 ↗</button>
           </div>
         </div>
       </div>
     `;
 
-    const subsHtml = subs.map((a, idx) => `
-      <article class="sub-item" data-open="${a.id}">
+    const subsHtml = subs.map((a, idx) => {
+      const isExpanded = state.expanded.includes(a.id);
+      const isSaved = state.bookmarks.includes(a.id);
+      return `
+      <article class="sub-item ${isExpanded ? "sub-item--expanded" : ""}">
         <div class="sub-item-main">
-          <div class="sub-item-top">
+          <div class="sub-item-top" data-open="${a.id}">
             <div style="min-width:0;flex:1;">
               <div class="chip-wrap">
                 <span class="muted-small">次条 ${idx + 2}</span>
                 <span class="j-badge ${a.tier === "core" ? "core" : ""}">${esc(a.journal_abbr)}</span>
-                <span class="muted-small">${esc(a.track_label)}</span>
+                <span class="muted-small">${esc(a.track_label)} · 约 ${a.read_min || 5} 分钟</span>
               </div>
               <h3>${esc(a.title_zh)}</h3>
               <p>${esc(a.one_liner)}</p>
-              <div class="muted-small">${esc(a.pub_date)} · ${esc((a.metrics || []).slice(0, 2).join(" / "))}</div>
+              <div class="muted-small">${esc(a.pub_date)} · ${esc((a.metrics || []).slice(0, 3).join(" / "))}</div>
             </div>
             <div class="mini-thumb">
               <strong>${esc(a.journal_abbr === "Nature Plants" ? "NP" : a.journal_abbr === "Molecular Plant" ? "MP" : a.journal_abbr === "The Plant Cell" ? "PC" : a.journal_abbr === "New Phytologist" ? "NPh" : a.journal_abbr === "Plant Physiology" ? "PP" : a.journal_abbr)}</strong>
               <span>${a.tier === "core" ? "核心主刊" : "植物顶刊"}</span>
             </div>
           </div>
-          ${subAppsHtml(a)}
+          ${isExpanded ? deepReadInlineHtml(a, true) : subCompactDigestHtml(a)}
+          ${subAppsHtml(a, isExpanded)}
+          <div class="sub-item-foot">
+            <span class="muted-small">DOI: ${esc(a.doi)}</span>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button class="btn btn-ghost btn-sm" data-toggle-expand="${a.id}" type="button">${isExpanded ? "收起详情 ▴" : "原地展开全篇 ▾"}</button>
+              <button class="btn btn-ghost btn-sm" data-save="${a.id}" type="button">${isSaved ? "★ 已收藏" : "☆ 收藏"}</button>
+              <button class="btn btn-primary btn-sm" data-open="${a.id}" type="button">沉浸精读 ↗</button>
+            </div>
+          </div>
         </div>
       </article>
-    `).join("");
+      `;
+    }).join("");
 
     document.getElementById("wechat-card").innerHTML = leadHtml + subsHtml;
 
@@ -288,6 +392,11 @@
           a.title_zh,
           a.title_en,
           a.one_liner,
+          a.background,
+          a.research_design,
+          ...(a.methods || []),
+          ...getKeyResults(a),
+          ...(a.discussion || []),
           a.journal_abbr,
           a.doi,
           ...(a.tags || []),
@@ -308,9 +417,10 @@
           </div>
           <h3>${esc(a.title_zh)}</h3>
           <p>${esc(a.one_liner)}</p>
+          ${a.research_design ? `<div class="archive-app-hint">🧭 ${esc(a.research_design)}</div>` : ""}
           ${a.applications?.length ? `<div class="archive-app-hint">💡 ${esc(a.applications[0].title)}</div>` : ""}
         </div>
-        <div class="muted-small">第 ${a.issue_no} 期 · ${esc(a.track_label)}</div>
+        <div class="muted-small">第 ${a.issue_no} 期 · ${esc(a.track_label)} · 约 ${a.read_min || 5} 分钟</div>
       </article>
     `).join("");
   }
@@ -344,9 +454,10 @@
     const a = allArticles.find((x) => x.id === id);
     if (!a) return;
     state.activeId = id;
+    const results = getKeyResults(a);
     document.getElementById("modal-badges").innerHTML = `
       <span class="j-badge ${a.tier === "core" ? "core" : ""}">${esc(a.journal_abbr)}</span>
-      <span class="muted-small">${esc(a.track_label)} · ${esc(a.pub_date)}</span>
+      <span class="muted-small">${esc(a.track_label)} · ${esc(a.pub_date)} · 约 ${a.read_min || 5} 分钟</span>
     `;
     document.getElementById("modal-save-btn").textContent = state.bookmarks.includes(id) ? "★ 已收藏" : "☆ 收藏";
     const modalBody = document.getElementById("modal-body");
@@ -354,11 +465,32 @@
       <h2 id="reader-title">${esc(a.title_zh)}</h2>
       <div class="muted-small">${esc(a.institution)} · ${esc(a.authors)}</div>
       <div class="callout"><strong>📌 一句话看懂：</strong>${esc(a.one_liner)}</div>
-      <h3>🔬 研究背景与痛点</h3>
+      <nav class="reader-toc" aria-label="章节导航">
+        <button class="toc-chip" data-jump="sec-bg" type="button">🔬 背景</button>
+        ${a.research_design ? `<button class="toc-chip" data-jump="sec-design" type="button">🧭 思路</button>` : ""}
+        ${a.methods?.length ? `<button class="toc-chip" data-jump="sec-methods" type="button">🧪 方法</button>` : ""}
+        ${results.length ? `<button class="toc-chip" data-jump="sec-results" type="button">📊 关键结果</button>` : ""}
+        ${a.discussion?.length ? `<button class="toc-chip" data-jump="sec-discussion" type="button">💬 讨论重点</button>` : ""}
+        <button class="toc-chip" data-jump="sec-prospect" type="button">🌱 前景</button>
+        ${a.applications?.length ? `<button class="toc-chip" data-jump="modal-applications" type="button">💡 跨界应用</button>` : ""}
+      </nav>
+      <h3 id="sec-bg">🔬 研究背景与痛点</h3>
       <p>${esc(a.background)}</p>
-      <h3>⚡ 核心发现</h3>
-      <ul class="finding-list">${(a.findings || []).map((f, i) => `<li><strong>${i + 1}.</strong> ${esc(f)}</li>`).join("")}</ul>
-      <h3>🌱 育种与产业前景</h3>
+      ${a.research_design ? `
+        <h3 id="sec-design">🧭 研究思路</h3>
+        <div class="design-box">${esc(a.research_design)}</div>
+      ` : ""}
+      ${a.methods?.length ? `
+        <h3 id="sec-methods">🧪 研究方法与技术路线</h3>
+        <ul class="method-list">${a.methods.map((m, i) => `<li><span class="step-tag">M${i + 1}</span><span>${esc(m)}</span></li>`).join("")}</ul>
+      ` : ""}
+      <h3 id="sec-results">📊 关键结果与核心数据</h3>
+      <ul class="finding-list">${results.map((r, i) => `<li><span class="step-tag step-tag--result">R${i + 1}</span><span>${esc(r)}</span></li>`).join("")}</ul>
+      ${a.discussion?.length ? `
+        <h3 id="sec-discussion">💬 讨论重点与研究边界</h3>
+        <ul class="discussion-list">${a.discussion.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>
+      ` : ""}
+      <h3 id="sec-prospect">🌱 育种与产业前景</h3>
       <p>${esc(a.prospect)}</p>
       ${modalAppsHtml(a)}
       <div class="meta-card">
@@ -434,6 +566,22 @@
     if (cj) {
       const j = allJokes.find((x) => x.id === cj.dataset.copyJoke);
       if (j) copyText(`${j.category_label}｜${j.title}\n（${j.mechanism}）\n\n${j.body}\n\n🧊 冷结：${j.punchline}`, "已复制冷笑话！");
+      return;
+    }
+    const jumpBtn = e.target.closest("[data-jump]");
+    if (jumpBtn) {
+      const target = document.getElementById(jumpBtn.dataset.jump);
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
+    const toggleBtn = e.target.closest("[data-toggle-expand]");
+    if (toggleBtn) {
+      e.stopPropagation();
+      const id = toggleBtn.dataset.toggleExpand;
+      const idx = state.expanded.indexOf(id);
+      if (idx >= 0) state.expanded.splice(idx, 1);
+      else state.expanded.push(id);
+      renderFeed();
       return;
     }
     const issueBtn = e.target.closest("[data-issue]");

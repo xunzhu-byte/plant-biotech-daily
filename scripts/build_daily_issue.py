@@ -51,13 +51,14 @@ def _extract_json(content: str, expect_array: bool = False):
         raise
 
 
-def _call_chat_completions(prompt: str, temperature: float, expect_array: bool = False):
+def _call_chat_completions(prompt: str, temperature: float, expect_array: bool = False, max_tokens: int = 3500):
     api_key, base_url, model = _llm_config()
     if not api_key:
         return None
     payload = {
         "model": model,
         "temperature": temperature,
+        "max_tokens": max_tokens,
         "messages": [{"role": "user", "content": prompt}],
     }
     body = json.dumps(payload).encode("utf-8")
@@ -73,7 +74,7 @@ def _call_chat_completions(prompt: str, temperature: float, expect_array: bool =
     last_exc = None
     for attempt in range(2):
         try:
-            with urllib.request.urlopen(req, timeout=60) as resp:
+            with urllib.request.urlopen(req, timeout=75) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
             content = data["choices"][0]["message"].get("content", "")
             return _extract_json(content, expect_array=expect_array)
@@ -111,47 +112,62 @@ def _normalize_applications(raw_apps, fallback_apps: list[dict]) -> list[dict]:
     return cleaned
 
 
+def _clean_str_list(raw, fallback: list[str], limit: int = 4) -> list[str]:
+    if not isinstance(raw, list):
+        return fallback
+    items = [str(x).strip() for x in raw if str(x).strip()]
+    return items[:limit] if items else fallback
+
+
 def summarize_with_llm(paper: dict, track_label: str) -> dict | None:
-    """Use any OpenAI-compatible chat completions endpoint to draft a Chinese WeChat-style brief."""
+    """Use any OpenAI-compatible chat completions endpoint to draft a deep Chinese WeChat-style article."""
     api_key, _, _ = _llm_config()
     if not api_key:
         return None
 
     prompt = (
-        "你是一位资深植物生物技术科研公众号主编兼前沿技术战略顾问（风格参考 PlantBiotech/BioArt植物 + Nature Biotechnology News & Views）。"
-        "请严格依据下面英文论文信息（不要编造摘要中不存在的实验数据），输出严格 JSON（不要 markdown 代码块），包含字段：\n"
-        "title_zh (吸引人的中文公众号精读标题，22-36字),\n"
-        "one_liner (一句话看懂核心突破，45-70字),\n"
-        "background (研究背景与痛点，80-120字),\n"
-        "findings (字符串数组，3条核心发现，每条40-65字),\n"
-        "prospect (育种与生物技术应用前景，70-100字),\n"
-        "applications (对象数组，固定3条，提出紧扣该论文具体基因/蛋白/机制的合理应用方向与新技术衍生，切忌空泛套话；每条含 type, badge, title, detail：\n"
-        "  第1条 type='biotech_combo', badge='🧬 技术联用' — 结合其他生物技术如碱基/引导编辑、单倍体诱导、发育调控因子、纳米递送、合成菌群或表观编辑会产生什么叠加效应；\n"
-        "  第2条 type='cross_discipline', badge='⚗️ 跨学科碰撞' — 与AI/蛋白设计、材料化学、微流控/传感器、光学/热力学、高通量表型组学或生态碳汇等其他学科结合会有什么奇妙化学反应；\n"
-        "  第3条 type='new_tech', badge='🚀 新技术孵化' — 依据该发现本身能进一步开发出什么全新的生物技术工具、育种平台或工程化产品；\n"
-        "  每条 title 12-24字，detail 55-95字，逻辑合理且有科研启发性),\n"
+        "你是一位资深植物生物技术科研公众号主编兼顶刊审稿人（风格参考 BioArt植物 / Nature Plants Research Briefing，专业、扎实、信息密度高）。"
+        "请严格依据下面英文论文信息（切忌编造摘要中不存在的定量数字或实验），输出严格 JSON（不要 markdown 代码块），包含以下完整深度精读字段：\n"
+        "title_zh (吸引人且信息量足的中文公众号精读标题，22-38字),\n"
+        "one_liner (一句话看懂核心突破与意义，50-80字),\n"
+        "background (研究背景与科学痛点：交代领域现状、既有技术瓶颈及为什么该问题重要，100-160字),\n"
+        "research_design (研究思路：讲清作者从何切入、核心假说/设计巧思以及从验证到落地的逻辑主线，110-170字),\n"
+        "methods (字符串数组，3-4条研究方法与技术路线：写明具体实验材料/物种、编辑或工程载体、组学/算法或表型生化验证手段，每条45-85字),\n"
+        "key_results (字符串数组，3-4条关键结果与核心数据：保留准确基因名/工具名与摘要中的真实定量结果，每条60-110字),\n"
+        "discussion (字符串数组，2-3条讨论重点与研究边界：涵盖机理升华、与既有方案对比优势，以及论文指出的现存局限、待验证问题或田间转化挑战，每条55-95字),\n"
+        "prospect (育种与生物技术产业应用前景，80-120字),\n"
+        "applications (对象数组，固定3条，紧扣该论文具体基因/蛋白/机制提出合理应用方向与跨界新技术衍生，切忌空泛套话；每条含 type, badge, title, detail：\n"
+        "  第1条 type='biotech_combo', badge='🧬 技术联用' — 结合其他生物技术产生的叠加效应；\n"
+        "  第2条 type='cross_discipline', badge='⚗️ 跨学科碰撞' — 与AI/蛋白设计、材料化学、微流控/传感器、光学热力学、表型组学或生态碳汇等其他学科结合的奇妙化学反应；\n"
+        "  第3条 type='new_tech', badge='🚀 新技术孵化' — 依据该发现进一步开发的全新生物技术工具、育种平台或工程化产品；\n"
+        "  每条 title 12-24字，detail 55-95字),\n"
         "metrics (字符串数组，2-3个简短数据/亮点标签，如 '效率提升30倍'),\n"
         "tags (字符串数组，3-4个中文技术关键词)。\n\n"
         f"Journal: {paper['journal_name']} ({paper['journal_abbr']})\n"
         f"Track: {track_label}\n"
         f"Title: {paper['title_en']}\n"
-        f"Abstract: {paper.get('abstract_en', '')[:1800]}"
+        f"Abstract: {paper.get('abstract_en', '')[:3000]}"
     )
 
     try:
-        parsed = _call_chat_completions(prompt, temperature=0.4, expect_array=False)
+        parsed = _call_chat_completions(prompt, temperature=0.35, expect_array=False, max_tokens=3500)
         if not isinstance(parsed, dict) or not parsed.get("title_zh"):
             raise ValueError("Missing required title_zh in LLM JSON output")
         fallback = fallback_chinese_card(paper, track_label)
+        key_results = _clean_str_list(parsed.get("key_results") or parsed.get("findings"), fallback["key_results"], limit=4)
         result = {
             "title_zh": str(parsed.get("title_zh") or fallback["title_zh"]).strip(),
             "one_liner": str(parsed.get("one_liner") or fallback["one_liner"]).strip(),
             "background": str(parsed.get("background") or fallback["background"]).strip(),
-            "findings": [str(x).strip() for x in (parsed.get("findings") or []) if str(x).strip()] or fallback["findings"],
+            "research_design": str(parsed.get("research_design") or fallback["research_design"]).strip(),
+            "methods": _clean_str_list(parsed.get("methods"), fallback["methods"], limit=4),
+            "key_results": key_results,
+            "findings": key_results,
+            "discussion": _clean_str_list(parsed.get("discussion"), fallback["discussion"], limit=3),
             "prospect": str(parsed.get("prospect") or fallback["prospect"]).strip(),
             "applications": _normalize_applications(parsed.get("applications"), fallback["applications"]),
-            "metrics": [str(x).strip() for x in (parsed.get("metrics") or []) if str(x).strip()][:3] or fallback["metrics"],
-            "tags": [str(x).strip() for x in (parsed.get("tags") or []) if str(x).strip()][:4] or fallback["tags"],
+            "metrics": _clean_str_list(parsed.get("metrics"), fallback["metrics"], limit=3),
+            "tags": _clean_str_list(parsed.get("tags"), fallback["tags"], limit=4),
         }
         print(f"[INFO] LLM summarized [{paper['journal_abbr']}]: {result['title_zh']}")
         return result
@@ -171,8 +187,18 @@ def fallback_chinese_card(paper: dict, track_label: str) -> dict:
     return {
         "title_zh": f"[{paper['journal_abbr']}] {paper['title_en']}",
         "one_liner": (sentences[0] + ".") if sentences else f"{paper['journal_abbr']} 最新植物生物技术研究进展。",
-        "background": abstract[:320] + ("..." if len(abstract) > 320 else "") if abstract else "该研究发表于植物科学权威期刊，聚焦植物生物技术与作物遗传改良前沿。",
+        "background": abstract[:360] + ("..." if len(abstract) > 360 else "") if abstract else "该研究发表于植物科学权威期刊，聚焦植物生物技术与作物遗传改良前沿。",
+        "research_design": f"该研究针对「{track_label}」领域的核心瓶颈展开机理探索与工程化验证，详见原文 DOI 完整实验设计。",
+        "methods": [
+            f"依托 {paper['journal_name']} 报道的分子遗传、基因组工程或组学分析手段开展系统验证。",
+            "建议点击文末原文链接查阅完整实验体系、对照设计与统计细节。",
+        ],
+        "key_results": findings,
         "findings": findings,
+        "discussion": [
+            f"研究深化了对「{track_label}」关键分子机制的理解，并展示了向主要农作物转化应用的工程潜力。",
+            "其在复杂大田环境下的稳定性、跨基因型普适性及规模化成本仍需后续多点试验验证。",
+        ],
         "prospect": f"该成果为「{track_label}」方向提供了新的靶点、工具或理论依据，具备向主要大田与园艺作物拓展应用的潜力。",
         "applications": [
             {
@@ -285,17 +311,28 @@ def export_wechat_markdown(issue: dict) -> str:
                 "",
                 f"> **一句话看懂**：{art['one_liner']}",
                 "",
-                f"**研究背景**：{art['background']}",
-                "",
-                "**核心发现**：",
+                f"**🔬 研究背景**：{art['background']}",
             ]
         )
-        for f_item in art.get("findings", []):
-            lines.append(f"- {f_item}")
+        if art.get("research_design"):
+            lines.extend(["", f"**🧭 研究思路**：{art['research_design']}"])
+        if art.get("methods"):
+            lines.extend(["", "**🧪 研究方法与技术路线**："])
+            for m_item in art["methods"]:
+                lines.append(f"- {m_item}")
+        results = art.get("key_results") or art.get("findings") or []
+        if results:
+            lines.extend(["", "**📊 关键结果与核心数据**："])
+            for r_item in results:
+                lines.append(f"- {r_item}")
+        if art.get("discussion"):
+            lines.extend(["", "**💬 讨论重点与研究边界**："])
+            for d_item in art["discussion"]:
+                lines.append(f"- {d_item}")
         lines.extend(
             [
                 "",
-                f"**应用前景**：{art['prospect']}",
+                f"**🌱 育种与应用前景**：{art['prospect']}",
             ]
         )
         if art.get("applications"):
