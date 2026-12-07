@@ -86,9 +86,9 @@ body {
 }
 
 .brand-mark {
-  width: 48px;
-  height: 48px;
-  border-radius: 12px;
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
   background: var(--surface-alt);
   border: 1px solid var(--border);
   color: var(--primary);
@@ -387,11 +387,14 @@ body {
 
 .side-head {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   gap: 8px;
   margin-bottom: 10px;
 }
+
+.side-head:last-child { margin-bottom: 0; }
 
 .side-box h2 { margin: 0; font-size: 15px; }
 .mono-muted { font-family: ui-monospace, monospace; font-size: 12px; color: var(--ink-muted); }
