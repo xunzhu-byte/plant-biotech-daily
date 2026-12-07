@@ -20,7 +20,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "config" / "journals.json"
-USER_AGENT = "PlantBiotechDaily/1.0 (https://github.com/plant-biotech-daily; mailto:digest@plantbiotech.local)"
+USER_AGENT = "PlantBiotechDaily/1.0 (https://github.com/xunzhu-byte/plant-biotech-daily; mailto:digest@plantbiotech.local)"
+CN_TZ = datetime.timezone(datetime.timedelta(hours=8))
 
 
 def http_get(url: str, timeout: int = 15) -> bytes:
@@ -39,7 +40,7 @@ def clean_text(text: str) -> str:
 
 def fetch_pubmed_journal(journal: dict, days: int, retmax: int, plant_keywords: list[str]) -> list[dict]:
     """Query PubMed E-utilities for recent papers in a given journal."""
-    end_date = datetime.date.today()
+    end_date = datetime.datetime.now(CN_TZ).date()
     start_date = end_date - datetime.timedelta(days=days)
     date_range = f'("{start_date.strftime("%Y/%m/%d")}"[PDAT] : "{end_date.strftime("%Y/%m/%d")}"[PDAT])'
     ta = journal["pubmed_ta"]
@@ -175,7 +176,7 @@ def fetch_pubmed_journal(journal: dict, days: int, retmax: int, plant_keywords: 
 
 def fetch_crossref_fallback(journal: dict, days: int, rows: int) -> list[dict]:
     """Supplementary Crossref query by ISSN for ultra-fresh ahead-of-print items."""
-    since = (datetime.date.today() - datetime.timedelta(days=days)).isoformat()
+    since = (datetime.datetime.now(CN_TZ).date() - datetime.timedelta(days=days)).isoformat()
     issn = journal["issn"]
     url = (
         f"https://api.crossref.org/journals/{issn}/works?"

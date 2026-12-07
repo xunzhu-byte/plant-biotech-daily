@@ -1,9 +1,11 @@
 name: Daily PlantBiotech Push
 
 on:
-  schedule:
-    # 每天北京时间 08:00 (UTC 00:00) 自动拉取最新论文并推送更新
-    - cron: '0 0 * * *'
+  # 每天北京时间 08:00 的自动更新目前由 Antigravity 定时任务接管（免配置 LLM_API_KEY，直接生成中文精读）。
+  # 如后续在仓库 Settings -> Secrets 配置了 LLM_API_KEY，可取消下方 schedule 注释改回 GitHub Actions 定时运行：
+  # schedule:
+  #   # 每天北京时间 08:00 (UTC 00:00) 自动拉取最新论文并推送更新
+  #   - cron: '0 0 * * *'
   workflow_dispatch:
 
 permissions:
@@ -46,8 +48,14 @@ jobs:
           git config user.name "plant-biotech-bot"
           git config user.email "bot@users.noreply.github.com"
           git add web/data/issues.json web/feed.xml digests/
-          git diff --cached --quiet || git commit -m "chore: daily plant biotech digest $(date +%F)"
-          git push
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: daily plant biotech digest $(TZ=Asia/Shanghai date +%F)"
+            git pull --rebase origin main
+            git push
+          fi
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
 
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3

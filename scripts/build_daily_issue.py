@@ -23,6 +23,7 @@ CONFIG_PATH = ROOT / "config" / "journals.json"
 ISSUES_PATH = ROOT / "web" / "data" / "issues.json"
 FEED_PATH = ROOT / "web" / "feed.xml"
 DIGESTS_DIR = ROOT / "digests"
+CN_TZ = datetime.timezone(datetime.timedelta(hours=8))
 
 
 def summarize_with_llm(paper: dict, track_label: str) -> dict | None:
@@ -296,7 +297,7 @@ def main():
         if a.get("doi")
     }
 
-    today = datetime.date.today().isoformat()
+    today = datetime.datetime.now(CN_TZ).date().isoformat()
     if not args.dry_run and Path(args.raw).exists():
         raw = json.loads(Path(args.raw).read_text(encoding="utf-8"))
         fresh = [p for p in raw.get("papers", []) if (p.get("doi") or "").lower() not in existing_dois]
@@ -329,16 +330,21 @@ def main():
                         **editorial,
                     }
                 )
+            for prev in store.get("issues", []):
+                if prev.get("label", "").endswith("昨日回顾"):
+                    prev["label"] = f"第 {prev['issue_no']} 期 · {prev['date']}"
+                elif prev.get("label", "").endswith("今日推送"):
+                    prev["label"] = f"第 {prev['issue_no']} 期 · 昨日回顾"
             new_issue = {
                 "issue_no": next_no,
                 "date": today,
-                "label": f"第 {next_no} 期 · {today}",
+                "label": f"第 {next_no} 期 · 今日推送",
                 "theme": f"每日新发现 · 覆盖 {', '.join(sorted({a['journal_abbr'] for a in articles}))}",
                 "articles": articles,
                 "jokes": generate_issue_jokes(articles),
             }
             store["issues"].insert(0, new_issue)
-            store["updated_at"] = datetime.datetime.now(datetime.timezone.utc).isoformat()
+            store["updated_at"] = datetime.datetime.now(CN_TZ).isoformat(timespec="seconds")
             ISSUES_PATH.write_text(json.dumps(store, ensure_ascii=False, indent=2), encoding="utf-8")
             print(f"[INFO] Added Issue #{next_no} with {len(articles)} new papers.")
             send_webhook(new_issue)
