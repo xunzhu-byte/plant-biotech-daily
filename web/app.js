@@ -66,11 +66,81 @@
     ...(a.findings || []).map((f) => `- ${f}`),
     "",
     `**应用前景**：${a.prospect}`,
+    ...(a.applications?.length
+      ? [
+          "",
+          "**💡 应用方向与跨界新技术衍生**：",
+          ...a.applications.map((x) => `- **${x.badge || "💡 应用方向"}｜${x.title}**：${x.detail}`)
+        ]
+      : []),
     state.notes[a.id] ? `\n**我的批注**：${state.notes[a.id]}` : "",
     `**原文标题**：*${a.title_en}*`,
     `**原文链接**：${a.url}`,
     ""
   ].filter(Boolean).join("\n");
+
+  const appTypeClass = (t) => (t === "biotech_combo" || t === "cross_discipline" || t === "new_tech" ? t : "new_tech");
+
+  const leadAppsHtml = (a) => {
+    if (!a.applications?.length) return "";
+    return `
+      <div class="app-preview" data-open-apps="${esc(a.id)}">
+        <div class="app-preview-head">
+          <strong>💡 应用方向与跨界新技术衍生</strong>
+          <span class="muted-small">查看全部机理 ↗</span>
+        </div>
+        <ul class="app-preview-list">
+          ${a.applications.map((x) => `
+            <li>
+              <span class="app-badge app-badge--${appTypeClass(x.type)}">${esc(x.badge)}</span>
+              <div class="app-preview-copy">
+                <strong>${esc(x.title)}</strong>
+                <span>${esc(x.detail)}</span>
+              </div>
+            </li>
+          `).join("")}
+        </ul>
+      </div>
+    `;
+  };
+
+  const subAppsHtml = (a) => {
+    if (!a.applications?.length) return "";
+    return `
+      <div class="sub-apps" data-open-apps="${esc(a.id)}">
+        <div class="sub-apps-head">
+          <span>💡 跨界应用与新技术衍生</span>
+          <span class="muted-small">展开细则 →</span>
+        </div>
+        <ul class="sub-apps-list">
+          ${a.applications.map((x) => `
+            <li>
+              <span class="app-badge app-badge--${appTypeClass(x.type)}">${esc(x.badge)}</span>
+              <span class="sub-app-title">${esc(x.title)}</span>
+            </li>
+          `).join("")}
+        </ul>
+      </div>
+    `;
+  };
+
+  const modalAppsHtml = (a) => {
+    if (!a.applications?.length) return "";
+    return `
+      <h3 id="modal-applications">💡 应用方向与跨界新技术衍生</h3>
+      <div class="app-cards">
+        ${a.applications.map((x) => `
+          <div class="app-card app-card--${appTypeClass(x.type)}">
+            <div class="app-card-head">
+              <span class="app-badge app-badge--${appTypeClass(x.type)}">${esc(x.badge)}</span>
+              <h4>${esc(x.title)}</h4>
+            </div>
+            <p>${esc(x.detail)}</p>
+          </div>
+        `).join("")}
+      </div>
+    `;
+  };
 
   const jokeCardHtml = (j) => {
     const liked = state.likedJokes.includes(j.id);
@@ -134,6 +204,7 @@
       <div class="lead-body">
         <p class="one-liner"><strong>一句话看懂：</strong>${esc(lead.one_liner)}</p>
         <div class="chip-wrap">${(lead.metrics || []).map((m) => `<span class="tag-chip">✦ ${esc(m)}</span>`).join("")}</div>
+        ${leadAppsHtml(lead)}
         <div class="lead-foot">
           <span class="muted-small">DOI: ${esc(lead.doi)}</span>
           <div style="display:flex;gap:8px;">
@@ -146,19 +217,24 @@
 
     const subsHtml = subs.map((a, idx) => `
       <article class="sub-item" data-open="${a.id}">
-        <div style="min-width:0;flex:1;">
-          <div class="chip-wrap">
-            <span class="muted-small">次条 ${idx + 2}</span>
-            <span class="j-badge ${a.tier === "core" ? "core" : ""}">${esc(a.journal_abbr)}</span>
-            <span class="muted-small">${esc(a.track_label)}</span>
+        <div class="sub-item-main">
+          <div class="sub-item-top">
+            <div style="min-width:0;flex:1;">
+              <div class="chip-wrap">
+                <span class="muted-small">次条 ${idx + 2}</span>
+                <span class="j-badge ${a.tier === "core" ? "core" : ""}">${esc(a.journal_abbr)}</span>
+                <span class="muted-small">${esc(a.track_label)}</span>
+              </div>
+              <h3>${esc(a.title_zh)}</h3>
+              <p>${esc(a.one_liner)}</p>
+              <div class="muted-small">${esc(a.pub_date)} · ${esc((a.metrics || []).slice(0, 2).join(" / "))}</div>
+            </div>
+            <div class="mini-thumb">
+              <strong>${esc(a.journal_abbr === "Nature Plants" ? "NP" : a.journal_abbr === "Molecular Plant" ? "MP" : a.journal_abbr === "The Plant Cell" ? "PC" : a.journal_abbr === "New Phytologist" ? "NPh" : a.journal_abbr === "Plant Physiology" ? "PP" : a.journal_abbr)}</strong>
+              <span>${a.tier === "core" ? "核心主刊" : "植物顶刊"}</span>
+            </div>
           </div>
-          <h3>${esc(a.title_zh)}</h3>
-          <p>${esc(a.one_liner)}</p>
-          <div class="muted-small">${esc(a.pub_date)} · ${esc((a.metrics || []).slice(0, 2).join(" / "))}</div>
-        </div>
-        <div class="mini-thumb">
-          <strong>${esc(a.journal_abbr === "Nature Plants" ? "NP" : a.journal_abbr === "Molecular Plant" ? "MP" : a.journal_abbr === "The Plant Cell" ? "PC" : a.journal_abbr === "New Phytologist" ? "NPh" : a.journal_abbr === "Plant Physiology" ? "PP" : a.journal_abbr)}</strong>
-          <span>${a.tier === "core" ? "核心主刊" : "植物顶刊"}</span>
+          ${subAppsHtml(a)}
         </div>
       </article>
     `).join("");
@@ -208,7 +284,15 @@
       if (state.track !== "all" && a.track_id !== state.track) return false;
       if (state.journal !== "all" && a.journal_abbr !== state.journal) return false;
       if (q) {
-        const hay = [a.title_zh, a.title_en, a.one_liner, a.journal_abbr, a.doi, ...(a.tags || [])].join(" ").toLowerCase();
+        const hay = [
+          a.title_zh,
+          a.title_en,
+          a.one_liner,
+          a.journal_abbr,
+          a.doi,
+          ...(a.tags || []),
+          ...(a.applications || []).flatMap((x) => [x.title, x.detail])
+        ].join(" ").toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -224,6 +308,7 @@
           </div>
           <h3>${esc(a.title_zh)}</h3>
           <p>${esc(a.one_liner)}</p>
+          ${a.applications?.length ? `<div class="archive-app-hint">💡 ${esc(a.applications[0].title)}</div>` : ""}
         </div>
         <div class="muted-small">第 ${a.issue_no} 期 · ${esc(a.track_label)}</div>
       </article>
@@ -255,7 +340,7 @@
       `${title}\n\n---\n\n` + exportList.map((a, idx) => toMarkdown(a, idx === 0 ? "🔥 头条" : `📌 精选 ${idx + 1}`)).join("\n---\n\n") + jokesMd;
   }
 
-  function openModal(id) {
+  function openModal(id, scrollToApps = false) {
     const a = allArticles.find((x) => x.id === id);
     if (!a) return;
     state.activeId = id;
@@ -264,7 +349,8 @@
       <span class="muted-small">${esc(a.track_label)} · ${esc(a.pub_date)}</span>
     `;
     document.getElementById("modal-save-btn").textContent = state.bookmarks.includes(id) ? "★ 已收藏" : "☆ 收藏";
-    document.getElementById("modal-body").innerHTML = `
+    const modalBody = document.getElementById("modal-body");
+    modalBody.innerHTML = `
       <h2 id="reader-title">${esc(a.title_zh)}</h2>
       <div class="muted-small">${esc(a.institution)} · ${esc(a.authors)}</div>
       <div class="callout"><strong>📌 一句话看懂：</strong>${esc(a.one_liner)}</div>
@@ -274,6 +360,7 @@
       <ul class="finding-list">${(a.findings || []).map((f, i) => `<li><strong>${i + 1}.</strong> ${esc(f)}</li>`).join("")}</ul>
       <h3>🌱 育种与产业前景</h3>
       <p>${esc(a.prospect)}</p>
+      ${modalAppsHtml(a)}
       <div class="meta-card">
         <div><strong>原文：</strong><em>${esc(a.title_en)}</em></div>
         <div class="muted-small" style="margin:6px 0 10px;">${esc(a.journal_name)} · DOI: ${esc(a.doi)}</div>
@@ -288,6 +375,11 @@
       saveState();
     });
     document.getElementById("modal-backdrop").classList.remove("hidden");
+    modalBody.scrollTop = 0;
+    if (scrollToApps) {
+      const target = document.getElementById("modal-applications");
+      if (target) requestAnimationFrame(() => target.scrollIntoView({ behavior: "smooth", block: "start" }));
+    }
   }
 
   function closeModal() {
@@ -348,6 +440,8 @@
     if (issueBtn) { state.issueNo = Number(issueBtn.dataset.issue); renderFeed(); return; }
     const saveBtn = e.target.closest("[data-save]");
     if (saveBtn) { e.stopPropagation(); toggleBookmark(saveBtn.dataset.save); return; }
+    const openAppsEl = e.target.closest("[data-open-apps]");
+    if (openAppsEl) { e.stopPropagation(); openModal(openAppsEl.dataset.openApps, true); return; }
     const openEl = e.target.closest("[data-open]");
     if (openEl) { openModal(openEl.dataset.open); return; }
     const jf = e.target.closest("[data-jfilter]");

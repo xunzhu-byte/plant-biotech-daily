@@ -84,6 +84,33 @@ def _call_chat_completions(prompt: str, temperature: float, expect_array: bool =
     raise last_exc
 
 
+APPLICATION_SLOTS = [
+    ("biotech_combo", "🧬 技术联用"),
+    ("cross_discipline", "⚗️ 跨学科碰撞"),
+    ("new_tech", "🚀 新技术孵化"),
+]
+
+
+def _normalize_applications(raw_apps, fallback_apps: list[dict]) -> list[dict]:
+    if not isinstance(raw_apps, list) or not raw_apps:
+        return fallback_apps
+    cleaned = []
+    for idx, (slot_type, slot_badge) in enumerate(APPLICATION_SLOTS):
+        item = raw_apps[idx] if idx < len(raw_apps) and isinstance(raw_apps[idx], dict) else {}
+        fb = fallback_apps[idx]
+        title = str(item.get("title") or "").strip()
+        detail = str(item.get("detail") or "").strip()
+        cleaned.append(
+            {
+                "type": str(item.get("type") or slot_type).strip() if item.get("type") in {s[0] for s in APPLICATION_SLOTS} else slot_type,
+                "badge": str(item.get("badge") or slot_badge).strip() or slot_badge,
+                "title": title or fb["title"],
+                "detail": detail or fb["detail"],
+            }
+        )
+    return cleaned
+
+
 def summarize_with_llm(paper: dict, track_label: str) -> dict | None:
     """Use any OpenAI-compatible chat completions endpoint to draft a Chinese WeChat-style brief."""
     api_key, _, _ = _llm_config()
@@ -91,13 +118,18 @@ def summarize_with_llm(paper: dict, track_label: str) -> dict | None:
         return None
 
     prompt = (
-        "你是一位资深植物生物技术科研公众号主编（风格参考 PlantBiotech/BioArt植物）。"
-        "请严格依据下面英文论文信息（不要编造摘要中不存在的数据），输出严格 JSON（不要 markdown 代码块），包含字段：\n"
+        "你是一位资深植物生物技术科研公众号主编兼前沿技术战略顾问（风格参考 PlantBiotech/BioArt植物 + Nature Biotechnology News & Views）。"
+        "请严格依据下面英文论文信息（不要编造摘要中不存在的实验数据），输出严格 JSON（不要 markdown 代码块），包含字段：\n"
         "title_zh (吸引人的中文公众号精读标题，22-36字),\n"
         "one_liner (一句话看懂核心突破，45-70字),\n"
         "background (研究背景与痛点，80-120字),\n"
         "findings (字符串数组，3条核心发现，每条40-65字),\n"
         "prospect (育种与生物技术应用前景，70-100字),\n"
+        "applications (对象数组，固定3条，提出紧扣该论文具体基因/蛋白/机制的合理应用方向与新技术衍生，切忌空泛套话；每条含 type, badge, title, detail：\n"
+        "  第1条 type='biotech_combo', badge='🧬 技术联用' — 结合其他生物技术如碱基/引导编辑、单倍体诱导、发育调控因子、纳米递送、合成菌群或表观编辑会产生什么叠加效应；\n"
+        "  第2条 type='cross_discipline', badge='⚗️ 跨学科碰撞' — 与AI/蛋白设计、材料化学、微流控/传感器、光学/热力学、高通量表型组学或生态碳汇等其他学科结合会有什么奇妙化学反应；\n"
+        "  第3条 type='new_tech', badge='🚀 新技术孵化' — 依据该发现本身能进一步开发出什么全新的生物技术工具、育种平台或工程化产品；\n"
+        "  每条 title 12-24字，detail 55-95字，逻辑合理且有科研启发性),\n"
         "metrics (字符串数组，2-3个简短数据/亮点标签，如 '效率提升30倍'),\n"
         "tags (字符串数组，3-4个中文技术关键词)。\n\n"
         f"Journal: {paper['journal_name']} ({paper['journal_abbr']})\n"
@@ -107,7 +139,7 @@ def summarize_with_llm(paper: dict, track_label: str) -> dict | None:
     )
 
     try:
-        parsed = _call_chat_completions(prompt, temperature=0.3, expect_array=False)
+        parsed = _call_chat_completions(prompt, temperature=0.4, expect_array=False)
         if not isinstance(parsed, dict) or not parsed.get("title_zh"):
             raise ValueError("Missing required title_zh in LLM JSON output")
         fallback = fallback_chinese_card(paper, track_label)
@@ -117,6 +149,7 @@ def summarize_with_llm(paper: dict, track_label: str) -> dict | None:
             "background": str(parsed.get("background") or fallback["background"]).strip(),
             "findings": [str(x).strip() for x in (parsed.get("findings") or []) if str(x).strip()] or fallback["findings"],
             "prospect": str(parsed.get("prospect") or fallback["prospect"]).strip(),
+            "applications": _normalize_applications(parsed.get("applications"), fallback["applications"]),
             "metrics": [str(x).strip() for x in (parsed.get("metrics") or []) if str(x).strip()][:3] or fallback["metrics"],
             "tags": [str(x).strip() for x in (parsed.get("tags") or []) if str(x).strip()][:4] or fallback["tags"],
         }
@@ -141,6 +174,26 @@ def fallback_chinese_card(paper: dict, track_label: str) -> dict:
         "background": abstract[:320] + ("..." if len(abstract) > 320 else "") if abstract else "该研究发表于植物科学权威期刊，聚焦植物生物技术与作物遗传改良前沿。",
         "findings": findings,
         "prospect": f"该成果为「{track_label}」方向提供了新的靶点、工具或理论依据，具备向主要大田与园艺作物拓展应用的潜力。",
+        "applications": [
+            {
+                "type": "biotech_combo",
+                "badge": "🧬 技术联用",
+                "title": f"耦合精准编辑与高效递送，放大「{track_label}」落地效率",
+                "detail": f"可将该研究的核心分子元件与引导编辑、发育调控因子（WUS/BBM）或病毒/纳米递送体系联用，突破基因型限制并加速多性状协同聚合。",
+            },
+            {
+                "type": "cross_discipline",
+                "badge": "⚗️ 跨学科碰撞",
+                "title": "结合 AI 蛋白设计与多组学建模实现理性升级",
+                "detail": "借助蛋白结构预测、图深度学习或智能响应材料，对关键靶点与调控网络进行定向重构，有望在保持稳产的同时提升时空可控性。",
+            },
+            {
+                "type": "new_tech",
+                "badge": "🚀 新技术孵化",
+                "title": f"模块化封装为跨作物通用「{track_label}」工具箱",
+                "detail": "基于其保守作用机理构建标准化可移植元件库与高通量筛选流程，可进一步衍生面向主粮与园艺作物的即插即用型分子育种平台。",
+            },
+        ],
         "metrics": [paper["journal_abbr"], track_label],
         "tags": (paper.get("biotech_signals") or [track_label])[:4],
     }
@@ -243,6 +296,14 @@ def export_wechat_markdown(issue: dict) -> str:
             [
                 "",
                 f"**应用前景**：{art['prospect']}",
+            ]
+        )
+        if art.get("applications"):
+            lines.extend(["", "**💡 应用方向与跨界新技术衍生**："])
+            for app in art["applications"]:
+                lines.append(f"- **{app.get('badge', '💡 应用方向')}｜{app.get('title', '')}**：{app.get('detail', '')}")
+        lines.extend(
+            [
                 "",
                 f"**原文标题**：*{art['title_en']}*",
                 f"**原文链接**：{art['url']}",
