@@ -150,13 +150,15 @@
     `;
   };
 
+  const articleUrl = (id, hash = "") => `./article.html?id=${encodeURIComponent(id)}${hash ? `#${hash}` : ""}`;
+
   const leadAppsHtml = (a) => {
     if (!a.applications?.length) return "";
     return `
       <div class="app-preview" data-open-apps="${esc(a.id)}">
         <div class="app-preview-head">
           <strong>💡 应用方向与跨界新技术衍生</strong>
-          <span class="muted-small">弹窗精读 ↗</span>
+          <span class="muted-small">新标签页阅读 ↗</span>
         </div>
         <ul class="app-preview-list">
           ${a.applications.map((x) => `
@@ -180,7 +182,7 @@
         <div class="app-preview" data-open-apps="${esc(a.id)}">
           <div class="app-preview-head">
             <strong>💡 应用方向与跨界新技术衍生</strong>
-            <span class="muted-small">弹窗精读 ↗</span>
+            <span class="muted-small">新标签页阅读 ↗</span>
           </div>
           <ul class="app-preview-list">
             ${a.applications.map((x) => `
@@ -200,7 +202,7 @@
       <div class="sub-apps" data-open-apps="${esc(a.id)}">
         <div class="sub-apps-head">
           <span>💡 跨界应用与新技术衍生</span>
-          <span class="muted-small">查看细则 →</span>
+          <span class="muted-small">新窗口查看细则 ↗</span>
         </div>
         <ul class="sub-apps-list">
           ${a.applications.map((x) => `
@@ -210,24 +212,6 @@
             </li>
           `).join("")}
         </ul>
-      </div>
-    `;
-  };
-
-  const modalAppsHtml = (a) => {
-    if (!a.applications?.length) return "";
-    return `
-      <h3 id="modal-applications">💡 应用方向与跨界新技术衍生</h3>
-      <div class="app-cards">
-        ${a.applications.map((x) => `
-          <div class="app-card app-card--${appTypeClass(x.type)}">
-            <div class="app-card-head">
-              <span class="app-badge app-badge--${appTypeClass(x.type)}">${esc(x.badge)}</span>
-              <h4>${esc(x.title)}</h4>
-            </div>
-            <p>${esc(x.detail)}</p>
-          </div>
-        `).join("")}
       </div>
     `;
   };
@@ -244,7 +228,7 @@
         <p>${esc(j.body)}</p>
         <div class="joke-punchline"><strong>🧊 冷结：</strong>${esc(j.punchline)}</div>
         <div class="joke-foot">
-          <button class="btn btn-ghost" style="padding:4px 10px;" data-open="${esc(j.article_id)}" type="button">🔬 追溯原论文</button>
+          <a class="btn btn-ghost" style="padding:4px 10px;" href="${articleUrl(j.article_id)}" target="_blank" rel="noopener noreferrer">🔬 追溯原论文 ↗</a>
           <div style="display:flex;gap:6px;">
             <button class="btn ${liked ? "btn-primary" : "btn-ghost"}" style="padding:4px 10px;" data-laugh="${esc(j.id)}" type="button">${liked ? "😂 已笑裂" : "😂 笑裂了"}</button>
             <button class="btn btn-ghost" style="padding:4px 10px;" data-copy-joke="${esc(j.id)}" type="button">复制段子</button>
@@ -300,7 +284,7 @@
           <span class="muted-small">DOI: ${esc(lead.doi)}</span>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
             <button class="btn btn-ghost" data-save="${lead.id}" type="button">${leadSaved ? "★ 已收藏" : "☆ 收藏"}</button>
-            <button class="btn btn-primary" data-open="${lead.id}" type="button">沉浸精读全文 ↗</button>
+            <a class="btn btn-primary" href="${articleUrl(lead.id)}" target="_blank" rel="noopener noreferrer">沉浸精读全文 ↗</a>
           </div>
         </div>
       </div>
@@ -335,7 +319,7 @@
             <div style="display:flex;gap:8px;flex-wrap:wrap;">
               <button class="btn btn-ghost btn-sm" data-toggle-expand="${a.id}" type="button">${isExpanded ? "收起详情 ▴" : "原地展开全篇 ▾"}</button>
               <button class="btn btn-ghost btn-sm" data-save="${a.id}" type="button">${isSaved ? "★ 已收藏" : "☆ 收藏"}</button>
-              <button class="btn btn-primary btn-sm" data-open="${a.id}" type="button">沉浸精读 ↗</button>
+              <a class="btn btn-primary btn-sm" href="${articleUrl(a.id)}" target="_blank" rel="noopener noreferrer">沉浸精读 ↗</a>
             </div>
           </div>
         </div>
@@ -450,73 +434,9 @@
       `${title}\n\n---\n\n` + exportList.map((a, idx) => toMarkdown(a, idx === 0 ? "🔥 头条" : `📌 精选 ${idx + 1}`)).join("\n---\n\n") + jokesMd;
   }
 
-  function openModal(id, scrollToApps = false) {
-    const a = allArticles.find((x) => x.id === id);
-    if (!a) return;
-    state.activeId = id;
-    const results = getKeyResults(a);
-    document.getElementById("modal-badges").innerHTML = `
-      <span class="j-badge ${a.tier === "core" ? "core" : ""}">${esc(a.journal_abbr)}</span>
-      <span class="muted-small">${esc(a.track_label)} · ${esc(a.pub_date)} · 约 ${a.read_min || 5} 分钟</span>
-    `;
-    document.getElementById("modal-save-btn").textContent = state.bookmarks.includes(id) ? "★ 已收藏" : "☆ 收藏";
-    const modalBody = document.getElementById("modal-body");
-    modalBody.innerHTML = `
-      <h2 id="reader-title">${esc(a.title_zh)}</h2>
-      <div class="muted-small">${esc(a.institution)} · ${esc(a.authors)}</div>
-      <div class="callout"><strong>📌 一句话看懂：</strong>${esc(a.one_liner)}</div>
-      <nav class="reader-toc" aria-label="章节导航">
-        <button class="toc-chip" data-jump="sec-bg" type="button">🔬 背景</button>
-        ${a.research_design ? `<button class="toc-chip" data-jump="sec-design" type="button">🧭 思路</button>` : ""}
-        ${a.methods?.length ? `<button class="toc-chip" data-jump="sec-methods" type="button">🧪 方法</button>` : ""}
-        ${results.length ? `<button class="toc-chip" data-jump="sec-results" type="button">📊 关键结果</button>` : ""}
-        ${a.discussion?.length ? `<button class="toc-chip" data-jump="sec-discussion" type="button">💬 讨论重点</button>` : ""}
-        <button class="toc-chip" data-jump="sec-prospect" type="button">🌱 前景</button>
-        ${a.applications?.length ? `<button class="toc-chip" data-jump="modal-applications" type="button">💡 跨界应用</button>` : ""}
-      </nav>
-      <h3 id="sec-bg">🔬 研究背景与痛点</h3>
-      <p>${esc(a.background)}</p>
-      ${a.research_design ? `
-        <h3 id="sec-design">🧭 研究思路</h3>
-        <div class="design-box">${esc(a.research_design)}</div>
-      ` : ""}
-      ${a.methods?.length ? `
-        <h3 id="sec-methods">🧪 研究方法与技术路线</h3>
-        <ul class="method-list">${a.methods.map((m, i) => `<li><span class="step-tag">M${i + 1}</span><span>${esc(m)}</span></li>`).join("")}</ul>
-      ` : ""}
-      <h3 id="sec-results">📊 关键结果与核心数据</h3>
-      <ul class="finding-list">${results.map((r, i) => `<li><span class="step-tag step-tag--result">R${i + 1}</span><span>${esc(r)}</span></li>`).join("")}</ul>
-      ${a.discussion?.length ? `
-        <h3 id="sec-discussion">💬 讨论重点与研究边界</h3>
-        <ul class="discussion-list">${a.discussion.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>
-      ` : ""}
-      <h3 id="sec-prospect">🌱 育种与产业前景</h3>
-      <p>${esc(a.prospect)}</p>
-      ${modalAppsHtml(a)}
-      <div class="meta-card">
-        <div><strong>原文：</strong><em>${esc(a.title_en)}</em></div>
-        <div class="muted-small" style="margin:6px 0 10px;">${esc(a.journal_name)} · DOI: ${esc(a.doi)}</div>
-        <a class="btn btn-primary" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">阅读原文 (DOI) ↗</a>
-      </div>
-      <h3>📝 我的精读批注</h3>
-      <textarea id="modal-note" class="note-area" rows="3" placeholder="记录实验灵感与组会讨论要点…">${esc(state.notes[id] || "")}</textarea>
-    `;
-    document.getElementById("modal-note").addEventListener("input", (e) => {
-      const v = e.target.value.trim();
-      if (v) state.notes[id] = v; else delete state.notes[id];
-      saveState();
-    });
-    document.getElementById("modal-backdrop").classList.remove("hidden");
-    modalBody.scrollTop = 0;
-    if (scrollToApps) {
-      const target = document.getElementById("modal-applications");
-      if (target) requestAnimationFrame(() => target.scrollIntoView({ behavior: "smooth", block: "start" }));
-    }
-  }
-
-  function closeModal() {
-    document.getElementById("modal-backdrop").classList.add("hidden");
-    state.activeId = null;
+  function openArticlePage(id, hash = "") {
+    if (!id) return;
+    window.open(articleUrl(id, hash), "_blank", "noopener");
   }
 
   function toggleBookmark(id) {
@@ -527,9 +447,6 @@
     renderNav();
     renderFeed();
     if (state.tab === "saved") renderSaved();
-    if (state.activeId === id) {
-      document.getElementById("modal-save-btn").textContent = state.bookmarks.includes(id) ? "★ 已收藏" : "☆ 收藏";
-    }
   }
 
   document.addEventListener("click", (e) => {
@@ -568,12 +485,6 @@
       if (j) copyText(`${j.category_label}｜${j.title}\n（${j.mechanism}）\n\n${j.body}\n\n🧊 冷结：${j.punchline}`, "已复制冷笑话！");
       return;
     }
-    const jumpBtn = e.target.closest("[data-jump]");
-    if (jumpBtn) {
-      const target = document.getElementById(jumpBtn.dataset.jump);
-      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
-      return;
-    }
     const toggleBtn = e.target.closest("[data-toggle-expand]");
     if (toggleBtn) {
       e.stopPropagation();
@@ -589,12 +500,11 @@
     const saveBtn = e.target.closest("[data-save]");
     if (saveBtn) { e.stopPropagation(); toggleBookmark(saveBtn.dataset.save); return; }
     const openAppsEl = e.target.closest("[data-open-apps]");
-    if (openAppsEl) { e.stopPropagation(); openModal(openAppsEl.dataset.openApps, true); return; }
+    if (openAppsEl) { e.stopPropagation(); openArticlePage(openAppsEl.dataset.openApps, "sec-applications"); return; }
     const openEl = e.target.closest("[data-open]");
-    if (openEl) { openModal(openEl.dataset.open); return; }
+    if (openEl) { openArticlePage(openEl.dataset.open); return; }
     const jf = e.target.closest("[data-jfilter]");
     if (jf) { state.journal = jf.dataset.jfilter; renderArchive(); return; }
-    if (e.target.id === "modal-backdrop") closeModal();
   });
 
   document.getElementById("theme-toggle").addEventListener("click", () => {
@@ -620,13 +530,21 @@
   document.getElementById("copy-md-btn").addEventListener("click", () => {
     copyText(document.getElementById("md-output").value, "已复制公众号 Markdown 推文");
   });
-  document.getElementById("modal-close-btn").addEventListener("click", closeModal);
-  document.getElementById("modal-save-btn").addEventListener("click", () => { if (state.activeId) toggleBookmark(state.activeId); });
-  document.getElementById("modal-copy-btn").addEventListener("click", () => {
-    const a = allArticles.find((x) => x.id === state.activeId);
-    if (a) copyText(toMarkdown(a, "🌿 植生前沿精读"), "已复制单篇推文 Markdown");
+
+  window.addEventListener("storage", (e) => {
+    if (e.key !== STORE_KEY) return;
+    try {
+      const saved = JSON.parse(e.newValue || "{}");
+      state.bookmarks = Array.isArray(saved.bookmarks) ? saved.bookmarks : [];
+      state.notes = saved.notes || {};
+      state.likedJokes = Array.isArray(saved.likedJokes) ? saved.likedJokes : [];
+      if (saved.theme) document.documentElement.dataset.theme = saved.theme;
+      renderNav();
+      if (state.tab === "feed") renderFeed();
+      if (state.tab === "jokes") renderJokesTab();
+      if (state.tab === "saved") renderSaved();
+    } catch (_) {}
   });
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
 
   fetch("./data/issues.json")
     .then((r) => r.json())
