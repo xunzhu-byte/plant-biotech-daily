@@ -14,6 +14,8 @@ import argparse
 import datetime
 import json
 import os
+import re
+import time
 import urllib.request
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -26,17 +28,71 @@ DIGESTS_DIR = ROOT / "digests"
 CN_TZ = datetime.timezone(datetime.timedelta(hours=8))
 
 
-def summarize_with_llm(paper: dict, track_label: str) -> dict | None:
-    """Use any OpenAI-compatible chat completions endpoint to draft a Chinese WeChat-style brief."""
-    api_key = os.getenv("LLM_API_KEY", "").strip()
+def _llm_config() -> tuple[str, str, str]:
+    api_key = (os.getenv("LLM_API_KEY") or "").strip()
+    base_url = (os.getenv("LLM_BASE_URL") or "").strip().rstrip("/") or "https://api.deepseek.com/v1"
+    model = (os.getenv("LLM_MODEL") or "").strip() or "deepseek-chat"
+    return api_key, base_url, model
+
+
+def _extract_json(content: str, expect_array: bool = False):
+    text = (content or "").strip()
+    if text.startswith("```"):
+        text = text.split("\n", 1)[1] if "\n" in text else text[3:]
+        text = text.rsplit("```", 1)[0].strip()
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        open_ch, close_ch = ("[", "]") if expect_array else ("{", "}")
+        start = text.find(open_ch)
+        end = text.rfind(close_ch)
+        if start != -1 and end != -1 and end > start:
+            return json.loads(text[start : end + 1])
+        raise
+
+
+def _call_chat_completions(prompt: str, temperature: float, expect_array: bool = False):
+    api_key, base_url, model = _llm_config()
     if not api_key:
         return None
-    base_url = os.getenv("LLM_BASE_URL", "https://api.openai.com/v1").rstrip("/")
-    model = os.getenv("LLM_MODEL", "gpt-4o-mini")
+    payload = {
+        "model": model,
+        "temperature": temperature,
+        "messages": [{"role": "user", "content": prompt}],
+    }
+    body = json.dumps(payload).encode("utf-8")
+    req = urllib.request.Request(
+        f"{base_url}/chat/completions",
+        data=body,
+        headers={
+            "Content-Type": "application/json",
+            "Authorization": f"Bearer {api_key}",
+        },
+        method="POST",
+    )
+    last_exc = None
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            content = data["choices"][0]["message"].get("content", "")
+            return _extract_json(content, expect_array=expect_array)
+        except Exception as exc:
+            last_exc = exc
+            if attempt == 0:
+                time.sleep(2)
+    raise last_exc
+
+
+def summarize_with_llm(paper: dict, track_label: str) -> dict | None:
+    """Use any OpenAI-compatible chat completions endpoint to draft a Chinese WeChat-style brief."""
+    api_key, _, _ = _llm_config()
+    if not api_key:
+        return None
 
     prompt = (
         "你是一位资深植物生物技术科研公众号主编（风格参考 PlantBiotech/BioArt植物）。"
-        "请根据下面英文论文信息，输出严格 JSON（不要 markdown 代码块），包含字段：\n"
+        "请严格依据下面英文论文信息（不要编造摘要中不存在的数据），输出严格 JSON（不要 markdown 代码块），包含字段：\n"
         "title_zh (吸引人的中文公众号精读标题，22-36字),\n"
         "one_liner (一句话看懂核心突破，45-70字),\n"
         "background (研究背景与痛点，80-120字),\n"
@@ -47,32 +103,25 @@ def summarize_with_llm(paper: dict, track_label: str) -> dict | None:
         f"Journal: {paper['journal_name']} ({paper['journal_abbr']})\n"
         f"Track: {track_label}\n"
         f"Title: {paper['title_en']}\n"
-        f"Abstract: {paper.get('abstract_en', '')[:1600]}"
+        f"Abstract: {paper.get('abstract_en', '')[:1800]}"
     )
 
-    body = json.dumps(
-        {
-            "model": model,
-            "temperature": 0.3,
-            "messages": [{"role": "user", "content": prompt}],
-        }
-    ).encode("utf-8")
-    req = urllib.request.Request(
-        f"{base_url}/chat/completions",
-        data=body,
-        headers={
-            "Content-Type": "application/json",
-            "Authorization": f"Bearer {api_key}",
-        },
-        method="POST",
-    )
     try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-        content = data["choices"][0]["message"]["content"].strip()
-        if content.startswith("```"):
-            content = content.split("\n", 1)[1].rsplit("```", 1)[0].strip()
-        return json.loads(content)
+        parsed = _call_chat_completions(prompt, temperature=0.3, expect_array=False)
+        if not isinstance(parsed, dict) or not parsed.get("title_zh"):
+            raise ValueError("Missing required title_zh in LLM JSON output")
+        fallback = fallback_chinese_card(paper, track_label)
+        result = {
+            "title_zh": str(parsed.get("title_zh") or fallback["title_zh"]).strip(),
+            "one_liner": str(parsed.get("one_liner") or fallback["one_liner"]).strip(),
+            "background": str(parsed.get("background") or fallback["background"]).strip(),
+            "findings": [str(x).strip() for x in (parsed.get("findings") or []) if str(x).strip()] or fallback["findings"],
+            "prospect": str(parsed.get("prospect") or fallback["prospect"]).strip(),
+            "metrics": [str(x).strip() for x in (parsed.get("metrics") or []) if str(x).strip()][:3] or fallback["metrics"],
+            "tags": [str(x).strip() for x in (parsed.get("tags") or []) if str(x).strip()][:4] or fallback["tags"],
+        }
+        print(f"[INFO] LLM summarized [{paper['journal_abbr']}]: {result['title_zh']}")
+        return result
     except Exception as exc:
         print(f"[WARN] LLM summary fallback for {paper.get('doi')}: {exc}")
         return None
@@ -97,13 +146,16 @@ def fallback_chinese_card(paper: dict, track_label: str) -> dict:
     }
 
 
-def generate_issue_jokes(articles: list[dict]) -> list[dict]:
+def generate_issue_jokes(articles: list[dict], issue_no: int | None = None) -> list[dict]:
     """Generate 3 playful dry jokes linking top mechanisms to love, life, and daily work."""
-    api_key = os.getenv("LLM_API_KEY", "").strip()
+    api_key, _, _ = _llm_config()
     top3 = articles[:3]
+    cats = [
+        ("love", "💘 爱情篇", "连植物都在卷精准调控，你谈恋爱却还在随机突变碰运气。"),
+        ("life", "🧭 人生篇", "机制越复杂越要找对上游开关，人生别总在下游死磕。"),
+        ("daily", "☕ 生活篇", "建议实验室人手一份同款抗逆通路，专抗周一早八和突然改图。"),
+    ]
     if api_key and top3:
-        base_url = os.getenv("LLM_BASE_URL", "https://api.openai.com/v1").rstrip("/")
-        model = os.getenv("LLM_MODEL", "gpt-4o-mini")
         briefs = "\n".join(
             f"- id={a['id']} | {a['journal_abbr']} | {a['title_zh']} | {a['one_liner']}"
             for a in top3
@@ -115,45 +167,42 @@ def generate_issue_jokes(articles: list[dict]) -> list[dict]:
             "mechanism (简短机制锚点), title (调侃感强的一句话标题), body (100-140字幽默段子，保留准确分子术语), punchline (20-35字冷结金句)。\n\n"
             + briefs
         )
-        body = json.dumps(
-            {
-                "model": model,
-                "temperature": 0.8,
-                "messages": [{"role": "user", "content": prompt}],
-            }
-        ).encode("utf-8")
-        req = urllib.request.Request(
-            f"{base_url}/chat/completions",
-            data=body,
-            headers={"Content-Type": "application/json", "Authorization": f"Bearer {api_key}"},
-            method="POST",
-        )
         try:
-            with urllib.request.urlopen(req, timeout=30) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-            content = data["choices"][0]["message"]["content"].strip()
-            if content.startswith("```"):
-                content = content.split("\n", 1)[1].rsplit("```", 1)[0].strip()
-            parsed = json.loads(content)
+            parsed = _call_chat_completions(prompt, temperature=0.8, expect_array=True)
+            if isinstance(parsed, dict) and isinstance(parsed.get("jokes"), list):
+                parsed = parsed["jokes"]
             if isinstance(parsed, list) and parsed:
-                for i, j in enumerate(parsed, start=1):
-                    j.setdefault("id", f"joke-auto-{i}")
-                return parsed[:3]
+                cleaned = []
+                for i, j in enumerate(parsed[:3], start=1):
+                    if not isinstance(j, dict):
+                        continue
+                    art = top3[(i - 1) % len(top3)]
+                    cid, clabel, punch = cats[(i - 1) % len(cats)]
+                    cleaned.append(
+                        {
+                            "id": f"joke-{issue_no}-{i}" if issue_no else f"joke-auto-{i}",
+                            "article_id": str(j.get("article_id") or art["id"]),
+                            "category": str(j.get("category") or cid),
+                            "category_label": str(j.get("category_label") or clabel),
+                            "mechanism": str(j.get("mechanism") or f"{art['journal_abbr']} · {art['track_label']}"),
+                            "title": str(j.get("title") or f"看完这篇 {art['journal_abbr']}，才发现植物活得比科研人通透多了"),
+                            "body": str(j.get("body") or "").strip(),
+                            "punchline": str(j.get("punchline") or punch).strip(),
+                        }
+                    )
+                if cleaned and all(c["body"] for c in cleaned):
+                    print(f"[INFO] LLM generated {len(cleaned)} science jokes.")
+                    return cleaned
         except Exception as exc:
             print(f"[WARN] LLM joke generator fallback: {exc}")
 
     # Offline witty fallback
-    cats = [
-        ("love", "💘 爱情篇", "连植物都在卷精准调控，你谈恋爱却还在随机突变碰运气。"),
-        ("life", "🧭 人生篇", "机制越复杂越要找对上游开关，人生别总在下游死磕。"),
-        ("daily", "☕ 生活篇", "建议实验室人手一份同款抗逆通路，专抗周一早八和突然改图。"),
-    ]
     jokes = []
     for idx, art in enumerate(top3):
         cid, clabel, punch = cats[idx % len(cats)]
         jokes.append(
             {
-                "id": f"joke-{art['id']}",
+                "id": f"joke-{issue_no}-{idx + 1}" if issue_no else f"joke-{art['id']}",
                 "article_id": art["id"],
                 "category": cid,
                 "category_label": clabel,
@@ -274,12 +323,17 @@ def send_webhook(issue: dict):
         print(f"[WARN] Webhook push failed: {exc}")
 
 
+def _norm_title(title: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", (title or "").lower())[:80]
+
+
 def main():
     parser = argparse.ArgumentParser(description="Build today's PlantBiotech Daily issue")
     parser.add_argument("--raw", type=str, default=str(ROOT / "data" / "raw_latest.json"))
     parser.add_argument("--max-articles", type=int, default=5)
     parser.add_argument("--site-url", type=str, default="https://xunzhu-byte.github.io/plant-biotech-daily/")
     parser.add_argument("--dry-run", action="store_true", help="Export RSS and Markdown without adding a duplicate issue")
+    parser.add_argument("--force", action="store_true", help="Allow adding another issue even if today's date already exists")
     args = parser.parse_args()
 
     config = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
@@ -291,16 +345,30 @@ def main():
         store = {"site_name": config["site_name"], "tagline": config["tagline"], "issues": []}
 
     existing_dois = {
-        a.get("doi", "").lower()
+        a.get("doi", "").lower().strip()
         for issue in store.get("issues", [])
         for a in issue.get("articles", [])
         if a.get("doi")
     }
+    existing_titles = {
+        _norm_title(a.get("title_en", ""))
+        for issue in store.get("issues", [])
+        for a in issue.get("articles", [])
+        if a.get("title_en")
+    }
 
     today = datetime.datetime.now(CN_TZ).date().isoformat()
-    if not args.dry_run and Path(args.raw).exists():
+    already_published_today = any(i.get("date") == today for i in store.get("issues", []))
+    if not args.dry_run and already_published_today and not args.force:
+        print(f"[INFO] Issue for {today} already exists; skipping duplicate generation (use --force to override).")
+    elif not args.dry_run and Path(args.raw).exists():
         raw = json.loads(Path(args.raw).read_text(encoding="utf-8"))
-        fresh = [p for p in raw.get("papers", []) if (p.get("doi") or "").lower() not in existing_dois]
+        fresh = [
+            p
+            for p in raw.get("papers", [])
+            if ((p.get("doi") or "").lower().strip() not in existing_dois)
+            and (_norm_title(p.get("title_en", "")) not in existing_titles)
+        ]
         selected = fresh[: args.max_articles]
 
         if selected:
@@ -341,7 +409,7 @@ def main():
                 "label": f"第 {next_no} 期 · 今日推送",
                 "theme": f"每日新发现 · 覆盖 {', '.join(sorted({a['journal_abbr'] for a in articles}))}",
                 "articles": articles,
-                "jokes": generate_issue_jokes(articles),
+                "jokes": generate_issue_jokes(articles, issue_no=next_no),
             }
             store["issues"].insert(0, new_issue)
             store["updated_at"] = datetime.datetime.now(CN_TZ).isoformat(timespec="seconds")
@@ -349,7 +417,7 @@ def main():
             print(f"[INFO] Added Issue #{next_no} with {len(articles)} new papers.")
             send_webhook(new_issue)
         else:
-            print("[INFO] No brand-new unseen DOIs found in raw feed; keeping existing issues.")
+            print("[INFO] No brand-new unseen papers found in raw feed; keeping existing issues.")
 
     # Always regenerate RSS feed & latest WeChat markdown digest
     FEED_PATH.parent.mkdir(parents=True, exist_ok=True)

@@ -1,11 +1,9 @@
 name: Daily PlantBiotech Push
 
 on:
-  # 每天北京时间 08:00 的自动更新目前由 Antigravity 定时任务接管（免配置 LLM_API_KEY，直接生成中文精读）。
-  # 如后续在仓库 Settings -> Secrets 配置了 LLM_API_KEY，可取消下方 schedule 注释改回 GitHub Actions 定时运行：
-  # schedule:
-  #   # 每天北京时间 08:00 (UTC 00:00) 自动拉取最新论文并推送更新
-  #   - cron: '0 0 * * *'
+  schedule:
+    # 每天北京时间 08:00 (UTC 00:00) 自动拉取最新论文、调用 DeepSeek 生成中文精读并部署上线
+    - cron: '0 0 * * *'
   workflow_dispatch:
 
 permissions:
