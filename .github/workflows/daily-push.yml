@@ -2,8 +2,8 @@ name: Daily PlantBiotech Push
 
 on:
   schedule:
-    # 每天北京时间 08:00 (UTC 00:00) 自动拉取最新论文、调用 DeepSeek 生成中文精读并部署上线
-    - cron: '0 0 * * *'
+    # 每天北京时间 07:23 (UTC 23:23) 自动拉取最新论文、调用 DeepSeek 生成中文精读并部署上线
+    - cron: '23 23 * * *'
   workflow_dispatch:
 
 permissions:
