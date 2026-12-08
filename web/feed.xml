@@ -5,7 +5,42 @@
     <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
     <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 02:12:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:56:53 +0000</lastBuildDate>
+    <item>
+      <title>[PBJ] evoCAST实现植物基因组无DSB精准整合，效率提升六倍且92%靶向准确</title>
+      <link>https://doi.org/10.1111/pbi.70809</link>
+      <guid isPermaLink="false">10.1111/pbi.70809</guid>
+      <description>首次在植物中重建并进化I-F型CRISPR相关转座酶PseCAST，evoCAST整合效率达2.7%、靶向率92%，为植物精准插入提供新工具。 — 原文：CRISPR-Associated Transposases Enable Programmable DNA Integration in Plants.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[PBJ] 大豆种子甲硫氨酸含量首个因果基因SM1：天然启动子变异打破蛋白与油分权衡</title>
+      <link>https://doi.org/10.1111/pbi.70807</link>
+      <guid isPermaLink="false">10.1111/pbi.70807</guid>
+      <description>克隆大豆种子甲硫氨酸含量首个因果基因SM1，其启动子天然901-bp插入引入GmABI4结合位点增强表达，同步提升甲硫氨酸与总蛋白且不牺牲油分。 — 原文：Natural Variation in SM1 Improves Seed Methionine and Protein Content in Soybean.</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[PBJ] 钙信号激活MdMPK16激酶：磷酸化MdNAC104双通道提升苹果抗寒性</title>
+      <link>https://doi.org/10.1111/pbi.70808</link>
+      <guid isPermaLink="false">10.1111/pbi.70808</guid>
+      <description>揭示冷诱导钙信号激活MdMPK16-1/2激酶，磷酸化MdNAC104 Ser68增强其稳定性与转录活性，协同促进蔗糖与ABA积累，显著提升苹果抗寒性。 — 原文：MdMPK16-1/2 Phosphorylate MdNAC104 in Response to Calcium Signalling to Enhance Apple Cold Tolerance by Promoting Sucrose and ABA Accumulation.</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[Molecular Plant] Oat2035路线图：基因组学与靶向育种如何让燕麦重回主粮舞台</title>
+      <link>https://doi.org/10.1016/j.molp.2026.11.015</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.11.015</guid>
+      <description>系统梳理燕麦从基因组资源匮乏到参考基因组、泛基因组和功能基因组资源完备的十年跃迁，提出以功能基因组学、种质挖掘和育种技术创新加速遗传增益、复兴燕麦生产的路线图。 — 原文：Oat2035: Revive oat production through innovative research and targeted breeding.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[Nature Plants] 玉米籽粒脱水新机制：天然ZmDGK4等位基因通过内质网磷脂酸信号加速成熟脱水</title>
+      <link>https://doi.org/10.1038/s41477-026-02457-8</link>
+      <guid isPermaLink="false">10.1038/s41477-026-02457-8</guid>
+      <description>发现天然ZmDGK4等位基因通过内质网定位的磷脂酸信号加速玉米籽粒脱水，且不牺牲产量，为快速脱水玉米育种提供关键靶点。 — 原文：A natural ZmDGK4 allele accelerates maize grain dehydration via endoplasmic-reticulum-localized phosphatidic acid signalling.</description>
+      <category>从头驯化与产量</category>
+    </item>
     <item>
       <title>[Nature Plants] 麦类作物无融合生殖破冰！马普所在大麦中成功工程化 MiMe 克隆配子与孤雌生殖</title>
       <link>https://doi.org/10.1038/s41477-026-02468-5</link>
