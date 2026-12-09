@@ -5,7 +5,42 @@
     <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
     <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:15:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:48:16 +0000</lastBuildDate>
+    <item>
+      <title>[PBJ] 应用基因组学策略精准锁定因果突变：为作物育种装上“因果导航”</title>
+      <link>https://doi.org/10.1111/pbi.70812</link>
+      <guid isPermaLink="false">10.1111/pbi.70812</guid>
+      <description>提出一套应用基因组学策略，系统甄别GWAS候选基因中的因果突变，突破分子标记不精准的育种瓶颈，加速作物改良。 — 原文：An Applied Genomics Strategy to Identify Causal Mutations in Candidate Genes for Accelerating Crop Breeding.</description>
+      <category>AI与智能育种</category>
+    </item>
+    <item>
+      <title>[PBJ] 红藻MAA合成基因簇融合保守却功能分化：酵母异源合成porphyra-334达229 mg/L</title>
+      <link>https://doi.org/10.1111/pbi.70805</link>
+      <guid isPermaLink="false">10.1111/pbi.70805</guid>
+      <description>红藻江蓠科MAA合成基因以mysAB-mysCD融合簇保守存在，但种间产物偏好分化，基于此在酵母中实现porphyra-334 229 mg/L异源合成。 — 原文：Conserved Fused mysAB-mysCD Gene Clusters Reveal Mycosporine-Like Amino Acid Pathway Divergence in Gracilariaceae.</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[Molecular Plant] 线粒体与质体间的代谢穿梭：关键转运蛋白如何统筹碳氮代谢</title>
+      <link>https://doi.org/10.1016/j.molp.2026.10.019</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.10.019</guid>
+      <description>系统梳理线粒体与质体间已确证底物的转运蛋白，揭示碳骨架与氮素跨细胞器交换的分子基础，为植物代谢工程提供靶点清单。 — 原文：Metabolic shuttles between mitochondria and plastids: Roles of key transporters in coordinating carbon-nitrogen metabolism.</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[JIPB] AI设计蛋白OpenCRISPR-1在水稻中实现高效可遗传基因编辑</title>
+      <link>https://doi.org/10.1111/jipb.70481</link>
+      <guid isPermaLink="false">10.1111/jipb.70481</guid>
+      <description>首次在水稻中验证AI从头设计的OpenCRISPR-1蛋白，编辑效率媲美Cas9且可遗传，为作物基因编辑提供全新工具。 — 原文：The computationally designed OpenCRISPR-1 supports efficient and heritable genome editing in rice.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[Molecular Plant] Rising Stars 2026 | 王伟团队解码植物应激颗粒与生物钟的时空对话</title>
+      <link>https://doi.org/10.1016/j.molp.2026.11.005</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.11.005</guid>
+      <description>北京大学王伟教授系统揭示植物通过应激颗粒快速感知环境胁迫与生物钟时序调控的双层适应机制，并发现RBP47B直接结合酚类化感物质触发应激颗粒组装的新通路。 — 原文：Rising stars in plant sciences 2026 and a 5-year summary.</description>
+      <category>合成生物学与代谢</category>
+    </item>
     <item>
       <title>[PBJ] evoCAST实现植物基因组无DSB精准整合，效率提升六倍且92%靶向准确</title>
       <link>https://doi.org/10.1111/pbi.70809</link>
