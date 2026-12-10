@@ -5,7 +5,42 @@
     <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
     <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:48:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:23:24 +0000</lastBuildDate>
+    <item>
+      <title>[Nature Plants] 叶绿体核糖体的进化密码：从蓝细菌到陆生植物的结构重塑与翻译调控新解</title>
+      <link>https://doi.org/10.1038/s41477-026-02470-x</link>
+      <guid isPermaLink="false">10.1038/s41477-026-02470-x</guid>
+      <description>整合结构、蛋白质组与生物信息学分析，揭示叶绿体核糖体在光合谱系演化中起始翻译区域保守、肽链出口隧道重塑及rRNA修饰位点增减，修正其进化历史。 — 原文：Conservation and evolution of the ribosome across the photosynthetic lineage.</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[NBT] 植物根系启发的新型生物胶水：无需缝合即可修复血管</title>
+      <link>https://doi.org/10.1038/s41587-026-03419-3</link>
+      <guid isPermaLink="false">10.1038/s41587-026-03419-3</guid>
+      <description>受植物根系结构启发，开发出可快速粘附湿润血管表面的生物胶水，为无缝合血管修复提供新方案。 — 原文：Plant-root-inspired bioadhesives for fixing blood vessels.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[Nature Plants] 罂粟属隐藏的自交不亲和系统被揭示：一个被忽视的物种屏障与育种新靶点</title>
+      <link>https://doi.org/10.1038/s41477-026-02515-1</link>
+      <guid isPermaLink="false">10.1038/s41477-026-02515-1</guid>
+      <description>在罂粟属中发现一个此前未被识别的自交不亲和系统，为理解植物交配系统演化与打破远缘杂交障碍提供了全新基因靶点。 — 原文：A hidden SI system in Papaver.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[New Phytologist] AI结构预测重塑植物免疫：从受体-效应子互作建模到理性设计广谱抗病</title>
+      <link>https://doi.org/10.1111/nph.71772</link>
+      <guid isPermaLink="false">10.1111/nph.71772</guid>
+      <description>系统综述AI结构预测、蛋白互作建模与计算蛋白设计如何加速植物免疫受体-效应子配对发现、激活机制解析及合成抗病受体工程化。 — 原文：Computational biology for plant immunity: from structure prediction and protein-protein interactions to bioengineered disease resistance.</description>
+      <category>抗逆与广谱免疫</category>
+    </item>
+    <item>
+      <title>[The Plant Cell] 无需异淀粉酶也能结晶？Chromera velia揭示淀粉颗粒组装新通路</title>
+      <link>https://doi.org/10.1093/plcell/koag373</link>
+      <guid isPermaLink="false">10.1093/plcell/koag373</guid>
+      <description>发现 alveolate 藻类 Chromera velia 不依赖异淀粉酶、仅靠真核糖原代谢酶即可完成淀粉多晶糖结晶与颗粒聚集的全新机制。 — 原文：A new pathway for starch polysaccharide crystallisation in Chromera velia.</description>
+      <category>合成生物学与代谢</category>
+    </item>
     <item>
       <title>[PBJ] 应用基因组学策略精准锁定因果突变：为作物育种装上“因果导航”</title>
       <link>https://doi.org/10.1111/pbi.70812</link>
