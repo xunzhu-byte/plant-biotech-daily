@@ -5,7 +5,42 @@
     <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
     <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 11:23:24 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:10:04 +0000</lastBuildDate>
+    <item>
+      <title>[PBJ] HIR3-OLP9互作模块：玉米水稻广谱抗病新通路与分子育种框架</title>
+      <link>https://doi.org/10.1111/pbi.70815</link>
+      <guid isPermaLink="false">10.1111/pbi.70815</guid>
+      <description>发现HIR3与OLP9互作激活超敏反应，赋予玉米抗粗缩病及穗腐病、水稻抗黑条矮缩病的广谱抗性，为禾本科作物抗病育种提供新靶点。 — 原文：HIR3 Promotes Broad-Spectrum Disease Resistance in Maize and Rice by Interacting With OLP9 to Induce Hypersensitivity.</description>
+      <category>抗逆与广谱免疫</category>
+    </item>
+    <item>
+      <title>[PBJ] 棉花多倍化中红丝丢失之谜：GrRFd回补'ATAACA'缺失重塑花丝花青素积累</title>
+      <link>https://doi.org/10.1111/pbi.70798</link>
+      <guid isPermaLink="false">10.1111/pbi.70798</guid>
+      <description>研究克隆了雷蒙德氏棉红丝基因GrRFd，揭示其同源基因GhRFd因6-bp缺失导致剪接异常而失活，过表达GrRFd可恢复陆地棉红丝与花青素积累。 — 原文：Gossypium raimondii GrRFd Restores Red Filaments in Cotton by Complementing the 'ATAACA' Deletion.</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[Nature Plants] 2-MDa叶绿体RNA聚合酶结构揭示演化复杂性新机制：不是陆生植物专利</title>
+      <link>https://doi.org/10.1038/s41477-026-02469-4</link>
+      <guid isPermaLink="false">10.1038/s41477-026-02469-4</guid>
+      <description>单细胞绿藻PEP竟比陆生植物更大，达2-MDa含12个新亚基， cryo-EM结构揭示代谢酶折叠被征用为支架，挑战陆生化驱动复杂性的传统观点。 — 原文：The structure of a 2-MDa chloroplast RNA polymerase reveals unexpected evolutionary complexity</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[Molecular Plant] 遮荫下的氮饥饿密码：ERF4-HDAC转录抑制模块关闭NRT1.1硝酸盐吸收通道</title>
+      <link>https://doi.org/10.1016/j.molp.2026.12.003</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.12.003</guid>
+      <description>揭示遮荫通过乙烯-EIN3-ERF4-HDAC级联抑制NRT1.1转录，限制根系硝酸盐吸收，并在玉米中保守存在，为密植作物氮效率改良提供靶点。 — 原文：Shade limits nitrate uptake through ERF4-dependent repression of NRT1.1 in Arabidopsis and maize.</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[Nature Plants] 光调控BABY BOOM：小麦单倍体育种效率提升新策略</title>
+      <link>https://doi.org/10.1038/s41477-026-02504-4</link>
+      <guid isPermaLink="false">10.1038/s41477-026-02504-4</guid>
+      <description>研究发现光信号通过调控BABY BOOM基因表达影响小麦单倍体诱导效率，为优化小麦双单倍体育种技术提供新靶点。 — 原文：‘Light’ tunes BABY BOOM in wheat</description>
+      <category>抗逆与广谱免疫</category>
+    </item>
     <item>
       <title>[Nature Plants] 叶绿体核糖体的进化密码：从蓝细菌到陆生植物的结构重塑与翻译调控新解</title>
       <link>https://doi.org/10.1038/s41477-026-02470-x</link>

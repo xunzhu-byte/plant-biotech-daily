@@ -1,12 +1,433 @@
 {
   "site_name": "植生前沿 · PlantBiotech Daily",
   "tagline": "以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送",
-  "updated_at": "2026-12-10T19:23:24+08:00",
+  "updated_at": "2026-12-11T20:10:04+08:00",
   "issues": [
+    {
+      "issue_no": 344,
+      "date": "2026-12-11",
+      "label": "第 344 期 · 今日推送",
+      "theme": "每日新发现 · 覆盖 Molecular Plant, Nature Plants, PBJ",
+      "articles": [
+        {
+          "id": "issue-344-1",
+          "is_lead": true,
+          "journal_id": "pbj",
+          "journal_abbr": "PBJ",
+          "journal_name": "Plant Biotechnology Journal",
+          "tier": "core",
+          "track_id": "immunity",
+          "track_label": "抗逆与广谱免疫",
+          "pub_date": "2026-12-10",
+          "doi": "10.1111/pbi.70815",
+          "pmid": "43164452",
+          "url": "https://doi.org/10.1111/pbi.70815",
+          "title_en": "HIR3 Promotes Broad-Spectrum Disease Resistance in Maize and Rice by Interacting With OLP9 to Induce Hypersensitivity.",
+          "authors": "Qing Lu, Xingyu Liu, Hongyue Zu, Hong Di",
+          "institution": "Key Laboratory of Germplasm Enhancement, Physiology and Ecology of Food Crops in Cold Regi",
+          "read_min": 4,
+          "title_zh": "HIR3-OLP9互作模块：玉米水稻广谱抗病新通路与分子育种框架",
+          "one_liner": "发现HIR3与OLP9互作激活超敏反应，赋予玉米抗粗缩病及穗腐病、水稻抗黑条矮缩病的广谱抗性，为禾本科作物抗病育种提供新靶点。",
+          "background": "玉米粗缩病由灰飞虱传播的水稻黑条矮缩病毒（RBSDV）引起，可导致绝收，但天然抗源极其匮乏。现有抗病育种多依赖单基因抗性，易被病原体克服，且对病毒与真菌病害的广谱抗性机制尚不清楚。超敏反应（HR）是植物免疫核心，但HR相关基因如何被病毒效应子操控并连接下游免疫信号，仍是未解难题。",
+          "research_design": "作者从HR相关基因HIR3切入，假设其正调控玉米粗缩病抗性。通过酵母双杂交等手段发现HIR3与RBSDV效应子P5-2及寄主蛋白OLP9互作，提出“效应子剂量竞争”模型：抗病材料X178中P5-2丰度低，HIR3-OLP9复合体优先形成。进一步通过转录本动态、钙离子内流、H2O2积累及茉莉酸信号解析下游通路，最后用转基因与遗传渗入验证抗病效果。",
+          "methods": [
+            "以抗病玉米自交系X178与感病材料为对象，构建HIR3、OLP9过表达及基因编辑载体，进行稳定遗传转化。",
+            "利用酵母双杂交、双分子荧光互补和免疫共沉淀验证HIR3与P5-2、OLP9、CDPK10、RBOHB的蛋白互作。",
+            "通过qRT-PCR检测转录本动态，结合钙离子荧光探针、H2O2组织化学染色及茉莉酸含量测定解析免疫信号。",
+            "在温室与田间多环境条件下评价转基因/渗入系对RBSDV、禾谷镰孢穗腐病的抗性表型。"
+          ],
+          "key_results": [
+            "HIR3与RBSDV效应子P5-2及寄主OLP9互作，P5-2以剂量依赖方式竞争性抑制HIR3-OLP9复合体形成，抗病材料X178中低丰度P5-2使功能性HIR3-OLP9复合体优先组装。",
+            "HIR3-OLP9复合体通过双层调控回路激活下游免疫：HIR3与CDPK10、RBOHB互作并伴随其表达激活，驱动Ca2+内流、H2O2积累和茉莉酸信号，促进超敏反应。",
+            "转基因表达或遗传渗入HIR3与OLP9使感病玉米品系获得粗缩病抗性，异源表达于水稻增强对水稻黑条矮缩病的抗性。",
+            "过表达HIR3与OLP9在多个环境与季节下赋予玉米对禾谷镰孢穗腐病的田间抗性，表明该模块介导病毒与真菌的广谱抗性。"
+          ],
+          "findings": [
+            "HIR3与RBSDV效应子P5-2及寄主OLP9互作，P5-2以剂量依赖方式竞争性抑制HIR3-OLP9复合体形成，抗病材料X178中低丰度P5-2使功能性HIR3-OLP9复合体优先组装。",
+            "HIR3-OLP9复合体通过双层调控回路激活下游免疫：HIR3与CDPK10、RBOHB互作并伴随其表达激活，驱动Ca2+内流、H2O2积累和茉莉酸信号，促进超敏反应。",
+            "转基因表达或遗传渗入HIR3与OLP9使感病玉米品系获得粗缩病抗性，异源表达于水稻增强对水稻黑条矮缩病的抗性。",
+            "过表达HIR3与OLP9在多个环境与季节下赋予玉米对禾谷镰孢穗腐病的田间抗性，表明该模块介导病毒与真菌的广谱抗性。"
+          ],
+          "discussion": [
+            "该研究揭示效应子剂量竞争决定寄主免疫输出强弱，将HR信号与钙信号、ROS爆发及茉莉酸通路串联，为植物免疫信号网络提供新节点。",
+            "与单基因抗性相比，HIR3-OLP9模块同时针对病毒与真菌病害，且通过转录本补充与蛋白竞争动态平衡实现抗性，理论上更持久。",
+            "论文未量化田间抗性提升幅度及产量代价，HIR3持续过表达是否引发自身免疫副作用、在不同遗传背景下的稳定性仍需多点多季验证。"
+          ],
+          "prospect": "HIR3-OLP9模块可作为禾本科作物广谱抗病育种的分子靶标，通过基因编辑精细调控其表达或利用自然等位变异进行标记辅助选择，有望培育兼抗病毒与真菌病害的玉米、水稻新品种，减少农药投入并保障粮食安全。",
+          "applications": [
+            {
+              "type": "biotech_combo",
+              "badge": "🧬 技术联用",
+              "title": "HIR3-OLP9与基因编辑抗病模块叠加",
+              "detail": "将HIR3-OLP9过表达与CRISPR敲除感病因子或启动子编辑联用，构建多层级免疫叠加体系，提升抗谱宽度并降低单基因被克服风险。"
+            },
+            {
+              "type": "cross_discipline",
+              "badge": "⚗️ 跨学科碰撞",
+              "title": "AI蛋白设计优化HIR3-OLP9互作界面",
+              "detail": "利用AlphaFold等结构预测与定向进化改造HIR3或OLP9互作界面，增强复合体稳定性或规避P5-2竞争结合，结合微流控筛选高亲和力变体。"
+            },
+            {
+              "type": "new_tech",
+              "badge": "🚀 新技术孵化",
+              "title": "基于效应子竞争机制的抗病育种平台",
+              "detail": "以P5-2-HIR3-OLP9竞争结合为原型，开发“效应子诱饵”高通量筛选平台，鉴定广谱抗病等位基因，加速禾本科作物抗病种质创制。"
+            }
+          ],
+          "metrics": [
+            "抗性覆盖病毒与真菌两类病害",
+            "多环境田间验证穗腐病抗性",
+            "玉米水稻跨物种功能保守"
+          ],
+          "tags": [
+            "玉米粗缩病",
+            "超敏反应",
+            "蛋白互作",
+            "广谱抗病"
+          ]
+        },
+        {
+          "id": "issue-344-2",
+          "is_lead": false,
+          "journal_id": "pbj",
+          "journal_abbr": "PBJ",
+          "journal_name": "Plant Biotechnology Journal",
+          "tier": "core",
+          "track_id": "synbio",
+          "track_label": "合成生物学与代谢",
+          "pub_date": "2026-12-10",
+          "doi": "10.1111/pbi.70798",
+          "pmid": "43164401",
+          "url": "https://doi.org/10.1111/pbi.70798",
+          "title_en": "Gossypium raimondii GrRFd Restores Red Filaments in Cotton by Complementing the 'ATAACA' Deletion.",
+          "authors": "Qichao Chai, Jincan Wu, Yanli Li, Xiuli Wang",
+          "institution": "Institute of Industrial Crops, Shandong Academy of Agricultural Sciences, Jinan, China.",
+          "read_min": 3,
+          "title_zh": "棉花多倍化中红丝丢失之谜：GrRFd回补'ATAACA'缺失重塑花丝花青素积累",
+          "one_liner": "研究克隆了雷蒙德氏棉红丝基因GrRFd，揭示其同源基因GhRFd因6-bp缺失导致剪接异常而失活，过表达GrRFd可恢复陆地棉红丝与花青素积累。",
+          "background": "棉花花丝颜色是重要的形态标记，雷蒙德氏棉（D亚基因组祖先）具红丝，而栽培陆地棉常丢失该性状。多倍化过程中基因功能丢失的分子机制尚不清楚，红丝性状的遗传基础也未解析，限制了其作为标记性状在育种中的应用。",
+          "research_design": "作者利用红丝渐渗系（RF）将位点定位到D07染色体205.2-kb区间，锁定编码R2R3-MYB的GrRFd。通过比较TM-1同源基因发现6-bp缺失引发隐蔽剪接和移码，结合代谢组与过表达验证，阐明GrRFd通过MBW复合体激活花青素合成与转运的调控网络。",
+          "methods": [
+            "以红丝渐渗系RF与TM-1为材料，通过图位克隆将位点定位至D07染色体205.2-kb区间，筛选候选基因GrRFd。",
+            "比较GrRFd与TM-1同源基因GhRFd序列，鉴定6-bp缺失（ATAACA）并分析其对剪接、移码和蛋白功能的影响。",
+            "利用代谢组学 profiling 定量花青素组分，结合TM-1中GrRFd过表达验证红丝表型恢复。",
+            "通过酵母双杂交/双分子荧光互补等验证GrRFd与GhTTG1互作，并分析MBW复合体对下游靶基因的激活。"
+          ],
+          "key_results": [
+            "RF位点定位在D07染色体205.2-kb区间，候选基因GrRFd编码R2R3-MYB转录因子；TM-1同源基因GhRFd存在6-bp缺失（ATAACA），导致隐蔽剪接、移码和功能丧失。",
+            "代谢组证实红丝中花青素显著升高，包括矢车菊素-3-O-葡萄糖苷、飞燕草素-3-O-葡萄糖苷和矢车菊素-3-O-芸香糖苷。",
+            "TM-1中过表达GrRFd可恢复花青素积累和红丝表型，证明GrRFd功能足以驱动该性状。",
+            "GrRFd与GhTTG1互作形成MBW复合体，并与GhPC协同激活花青素合成与转运基因GhANS、GhDFR、GhF3'5'H和GhTT19。"
+          ],
+          "findings": [
+            "RF位点定位在D07染色体205.2-kb区间，候选基因GrRFd编码R2R3-MYB转录因子；TM-1同源基因GhRFd存在6-bp缺失（ATAACA），导致隐蔽剪接、移码和功能丧失。",
+            "代谢组证实红丝中花青素显著升高，包括矢车菊素-3-O-葡萄糖苷、飞燕草素-3-O-葡萄糖苷和矢车菊素-3-O-芸香糖苷。",
+            "TM-1中过表达GrRFd可恢复花青素积累和红丝表型，证明GrRFd功能足以驱动该性状。",
+            "GrRFd与GhTTG1互作形成MBW复合体，并与GhPC协同激活花青素合成与转运基因GhANS、GhDFR、GhF3'5'H和GhTT19。"
+          ],
+          "discussion": [
+            "该研究揭示了多倍化过程中基因功能丢失的一种新机制：6-bp缺失引发隐蔽剪接和移码，为理解多倍体性状演化提供了分子范例。",
+            "GrRFd过表达可恢复红丝，表明该基因在陆地棉中具有育种潜力；但田间表达稳定性及对纤维品质等农艺性状的影响仍需评估。",
+            "RF渐渗系可作为研究植物内含子识别和RNA剪接的有效模型，但GrRFd在花丝中的时空表达调控及MBW复合体的动态组装尚待深入。"
+          ],
+          "prospect": "GrRFd为棉花花青素代谢工程和标记性状育种提供了新靶点，RF渐渗系可直接用于红丝标记辅助选择；同时，该基因可拓展至其他作物花青素强化和观赏性状改良，推动合成生物学与代谢工程应用。",
+          "applications": [
+            {
+              "type": "biotech_combo",
+              "badge": "🧬 技术联用",
+              "title": "GrRFd与基因编辑联用创制红丝标记系",
+              "detail": "利用CRISPR/Cas9修复GhRFd的6-bp缺失或敲入GrRFd，结合分子标记辅助选择，快速创制红丝标记系用于杂交种纯度鉴定和育种追踪。"
+            },
+            {
+              "type": "cross_discipline",
+              "badge": "⚗️ 跨学科碰撞",
+              "title": "AI辅助设计MBW复合体增强花青素合成",
+              "detail": "基于GrRFd-GhTTG1-GhPC互作结构，利用蛋白设计或深度学习预测高活性MBW变体，结合代谢组学优化棉花花青素组分和含量。"
+            },
+            {
+              "type": "new_tech",
+              "badge": "🚀 新技术孵化",
+              "title": "基于GrRFd的植物剪接报告系统",
+              "detail": "利用GhRFd的6-bp缺失导致隐蔽剪接的特性，开发可视化的RNA剪接报告系统，用于植物内含子识别研究和剪接调控元件筛选。"
+            }
+          ],
+          "metrics": [
+            "定位区间205.2-kb",
+            "6-bp缺失致移码",
+            "过表达恢复红丝表型"
+          ],
+          "tags": [
+            "棉花多倍化",
+            "花青素代谢",
+            "R2R3-MYB",
+            "RNA剪接"
+          ]
+        },
+        {
+          "id": "issue-344-3",
+          "is_lead": false,
+          "journal_id": "nat_plants",
+          "journal_abbr": "Nature Plants",
+          "journal_name": "Nature Plants",
+          "tier": "top",
+          "track_id": "synbio",
+          "track_label": "合成生物学与代谢",
+          "pub_date": "2026-12-11",
+          "doi": "10.1038/s41477-026-02469-4",
+          "pmid": "",
+          "url": "https://doi.org/10.1038/s41477-026-02469-4",
+          "title_en": "The structure of a 2-MDa chloroplast RNA polymerase reveals unexpected evolutionary complexity",
+          "authors": "Sandra K. Schuller, Robert Collison, Anuj Kumar, Cheuk-Ling Wun",
+          "institution": "Nature Plants",
+          "read_min": 3,
+          "title_zh": "2-MDa叶绿体RNA聚合酶结构揭示演化复杂性新机制：不是陆生植物专利",
+          "one_liner": "单细胞绿藻PEP竟比陆生植物更大，达2-MDa含12个新亚基， cryo-EM结构揭示代谢酶折叠被征用为支架，挑战陆生化驱动复杂性的传统观点。",
+          "background": "叶绿体转录依赖细菌来源的质体编码RNA聚合酶（PEP），陆生植物PEP通过核编码亚基扩张至约1-MDa，此前基于系统发育分析普遍认为这种复杂性是植物陆生化的适应性需求。然而，单细胞绿藻中PEP的真实架构与演化驱动力长期未知，限制了对叶绿体基因表达调控起源与可塑性的理解。",
+          "research_design": "作者以单细胞绿藻莱茵衣藻为材料，纯化内源PEP复合体并进行冷冻电镜解析，结合系统发育与结构比较，检验“PEP复杂性为陆生植物演化标志”的假说。通过鉴定12个新亚基（PEPS1–12）、解析2.7 Å结构并与陆生植物PEP比对，揭示亚基位置类比性与代谢酶折叠的支架功能，进而提出构造性中性演化模型解释复杂性逐步招募。",
+          "methods": [
+            "以莱茵衣藻为材料，亲和纯化内源2-MDa PEP复合体，结合质谱鉴定12个新核编码亚基PEPS1–12。",
+            "冷冻电镜单颗粒分析解析PEP复合体2.7 Å分辨率结构，搭建亚基空间排布与相互作用界面。",
+            "系统发育与结构比对分析PEPS亚基与陆生植物PEP对应亚基的序列/折叠相似性及代谢酶折叠特征。",
+            "生化与遗传验证候选亚基在复合体组装与稳定性中的功能，结合突变体表型评估PEP依赖性。"
+          ],
+          "key_results": [
+            "莱茵衣藻PEP组装为约2-MDa复合体，包含12个此前未表征的核编码亚基PEPS1–12，尺寸约为陆生植物PEP的两倍。",
+            "2.7 Å冷冻电镜结构显示多个PEPS亚基占据与陆生植物PEP亚基类似的位置，但多数新亚基与陆生植物对应物无 detectable 序列或结构相似性。",
+            "部分PEPS亚基采用代谢酶折叠作为结构支架，稳定高度扩张的质体编码催化核心，揭示非典型结构征用机制。",
+            "结果表明PEP复杂性并非陆生植物演化标志，更符合构造性中性演化下亚基逐步招募、复合体日益依赖其存在的模式。"
+          ],
+          "findings": [
+            "莱茵衣藻PEP组装为约2-MDa复合体，包含12个此前未表征的核编码亚基PEPS1–12，尺寸约为陆生植物PEP的两倍。",
+            "2.7 Å冷冻电镜结构显示多个PEPS亚基占据与陆生植物PEP亚基类似的位置，但多数新亚基与陆生植物对应物无 detectable 序列或结构相似性。",
+            "部分PEPS亚基采用代谢酶折叠作为结构支架，稳定高度扩张的质体编码催化核心，揭示非典型结构征用机制。",
+            "结果表明PEP复杂性并非陆生植物演化标志，更符合构造性中性演化下亚基逐步招募、复合体日益依赖其存在的模式。"
+          ],
+          "discussion": [
+            "该工作将PEP复杂性起源从陆生适应假说转向构造性中性演化，强调扩张核心对新增亚基的依赖可能驱动不可逆复杂性累积。",
+            "与陆生植物PEP相比，衣藻PEP更大但亚基同源性低，提示叶绿体转录机器存在多条演化路径，功能保守与结构多样性并存。",
+            "研究基于单细胞绿藻结构解析，PEPS亚基的精确功能、组装顺序及在陆生植物中的对应关系仍需遗传与生化实验验证，田间转化尚远。"
+          ],
+          "prospect": "该发现为叶绿体基因表达工程提供新靶点：PEPS亚基与代谢酶折叠支架可望用于优化叶绿体转录效率，改造质体基因组表达系统，并启发合成生物学中大型核糖核蛋白复合体的理性设计，推动植物生物技术从“编码区改造”走向“转录机器工程”。",
+          "applications": [
+            {
+              "type": "biotech_combo",
+              "badge": "🧬 技术联用",
+              "title": "PEPS亚基叠加碱基编辑",
+              "detail": "将PEPS1–12亚基作为叶绿体转录增强模块，与叶绿体碱基编辑或外源基因表达盒联用，提升质体转化株的转录通量与蛋白产量。"
+            },
+            {
+              "type": "cross_discipline",
+              "badge": "⚗️ 跨学科碰撞",
+              "title": "AI折叠预测指导PEP工程",
+              "detail": "利用AlphaFold类算法预测PEPS亚基与代谢酶折叠支架的界面，结合冷冻电镜数据训练模型，理性设计稳定化突变以改造叶绿体转录机器。"
+            },
+            {
+              "type": "new_tech",
+              "badge": "🚀 新技术孵化",
+              "title": "2-MDa PEP体外重构平台",
+              "detail": "基于衣藻PEP组分建立体外重构与活性检测平台，用于高通量筛选增强叶绿体转录的小分子或亚基变体，孵化质体表达优化工具。"
+            }
+          ],
+          "metrics": [
+            "2.7 Å冷冻电镜结构",
+            "2-MDa复合体",
+            "12个新亚基PEPS1–12"
+          ],
+          "tags": [
+            "叶绿体RNA聚合酶",
+            "冷冻电镜结构",
+            "构造性中性演化",
+            "衣藻"
+          ]
+        },
+        {
+          "id": "issue-344-4",
+          "is_lead": false,
+          "journal_id": "mol_plant",
+          "journal_abbr": "Molecular Plant",
+          "journal_name": "Molecular Plant",
+          "tier": "top",
+          "track_id": "synbio",
+          "track_label": "合成生物学与代谢",
+          "pub_date": "2026-12-10",
+          "doi": "10.1016/j.molp.2026.12.003",
+          "pmid": "43168153",
+          "url": "https://doi.org/10.1016/j.molp.2026.12.003",
+          "title_en": "Shade limits nitrate uptake through ERF4-dependent repression of NRT1.1 in Arabidopsis and maize.",
+          "authors": "Caiyi Lu, Huanhuan Lu, Yan Cui, Lin Li",
+          "institution": "State Key Laboratory of Genetics and Development of Complex Phenotypes, Institute of Plant",
+          "read_min": 3,
+          "title_zh": "遮荫下的氮饥饿密码：ERF4-HDAC转录抑制模块关闭NRT1.1硝酸盐吸收通道",
+          "one_liner": "揭示遮荫通过乙烯-EIN3-ERF4-HDAC级联抑制NRT1.1转录，限制根系硝酸盐吸收，并在玉米中保守存在，为密植作物氮效率改良提供靶点。",
+          "background": "高密度种植诱导避荫综合征（SAS），已知光信号调控茎伸长，但遮荫如何影响根系养分吸收尚不清楚。氮是限制作物产量的关键元素，NRT1.1是硝酸盐吸收的核心转运蛋白。密植条件下作物常表现氮吸收不足，但遮荫调控NRT1.1的分子机制未知，限制了高密度栽培下氮效率遗传改良。",
+          "research_design": "作者从遮荫降低拟南芥硝酸盐含量表型切入，通过启动子分析锁定ERF类转录因子，提出遮荫-乙烯-EIN3-ERF4轴抑制NRT1.1的假说。利用遗传突变体、染色质免疫沉淀和转录激活实验验证ERF4直接结合NRT1.1启动子并招募HDAC强化抑制，最后在玉米中验证ZmERF4-ZmNRT1.1A/B模块保守性，形成从表型到分子机制再到作物验证的完整逻辑链。",
+          "methods": [
+            "拟南芥遮荫处理体系结合硝酸盐含量测定与NRT1.1表达分析，利用nrt1.1突变体验证其介导遮荫下硝酸盐下降",
+            "启动子顺式元件分析与ERF突变体筛选，通过酵母单杂交、EMSA和ChIP-qPCR验证ERF4直接结合NRT1.1启动子",
+            "乙烯信号通路突变体（ein3）及HDAC抑制剂处理，结合转录激活与组蛋白乙酰化检测解析EIN3-ERF4-HDAC级联",
+            "玉米遮荫处理与ZmERF4转基因/突变体分析，验证ZmERF4-ZmNRT1.1A/B模块在单子叶作物中的保守调控功能"
+          ],
+          "key_results": [
+            "遮荫显著降低拟南芥根系硝酸盐含量，该过程依赖NRT1.1下调；nrt1.1突变体中遮荫对硝酸盐含量的影响显著减弱",
+            "遮荫诱导乙烯积累激活EIN3，EIN3直接激活ERF4转录；ERF4蛋白结合NRT1.1启动子并招募HDAC，强化转录抑制",
+            "玉米中遮荫同样诱导ZmERF4表达并抑制ZmNRT1.1A/B，ZmERF4-ZmNRT1.1A/B模块保守调控硝酸盐吸收"
+          ],
+          "findings": [
+            "遮荫显著降低拟南芥根系硝酸盐含量，该过程依赖NRT1.1下调；nrt1.1突变体中遮荫对硝酸盐含量的影响显著减弱",
+            "遮荫诱导乙烯积累激活EIN3，EIN3直接激活ERF4转录；ERF4蛋白结合NRT1.1启动子并招募HDAC，强化转录抑制",
+            "玉米中遮荫同样诱导ZmERF4表达并抑制ZmNRT1.1A/B，ZmERF4-ZmNRT1.1A/B模块保守调控硝酸盐吸收"
+          ],
+          "discussion": [
+            "该研究将遮荫信号从光受体感知延伸至根系氮吸收转录调控，揭示ERF4作为遮荫抑制氮获取的核心节点，拓展了ERF家族在非生物胁迫中的功能认知",
+            "与已知光信号调控SAS茎伸长途径不同，该模块通过乙烯-EIN3-ERF4-HDAC表观修饰层级抑制NRT1.1，为密植条件下氮效率改良提供新靶点",
+            "田间遮荫光质复杂且动态变化，ERF4-HDAC模块在自然冠层遮荫下的贡献度及与其他氮吸收途径的互作仍需田间验证"
+          ],
+          "prospect": "该发现为高密度种植作物氮效率遗传改良提供明确靶点：可通过基因编辑ERF4启动子或编码区降低其遮荫诱导表达，或利用HDAC抑制剂化学调控，实现密植下维持NRT1.1表达、提升氮吸收与产量。玉米中模块保守性支持跨作物应用，有望服务密植玉米、小麦等作物的氮高效育种。",
+          "applications": [
+            {
+              "type": "biotech_combo",
+              "badge": "🧬 技术联用",
+              "title": "基因编辑ERF4结合NRT1.1过表达协同改良",
+              "detail": "利用CRISPR编辑ERF4启动子乙烯响应元件降低遮荫诱导，同时过表达NRT1.1，形成双基因叠加策略，在密植下维持硝酸盐吸收并减少氮肥投入。"
+            },
+            {
+              "type": "cross_discipline",
+              "badge": "⚗️ 跨学科碰撞",
+              "title": "AI辅助设计ERF4-DNA结合界面小分子抑制剂",
+              "detail": "基于ERF4与NRT1.1启动子结合结构，利用蛋白结构预测与分子对接筛选小分子化合物，阻断ERF4-DNA互作，实现化学调控遮荫下氮吸收的精准干预。"
+            },
+            {
+              "type": "new_tech",
+              "badge": "🚀 新技术孵化",
+              "title": "遮荫响应型合成启动子驱动氮吸收工程",
+              "detail": "将ERF4结合元件与最小启动子融合，构建遮荫诱导型合成回路，在冠层遮荫时特异性激活NRT1.1或下游氮同化基因，打造智能响应密植环境的氮高效育种平台。"
+            }
+          ],
+          "metrics": [
+            "遮荫下硝酸盐含量显著下降",
+            "ERF4-HDAC模块保守于玉米"
+          ],
+          "tags": [
+            "避荫综合征",
+            "硝酸盐转运",
+            "ERF4转录抑制",
+            "乙烯信号"
+          ]
+        },
+        {
+          "id": "issue-344-5",
+          "is_lead": false,
+          "journal_id": "nat_plants",
+          "journal_abbr": "Nature Plants",
+          "journal_name": "Nature Plants",
+          "tier": "top",
+          "track_id": "immunity",
+          "track_label": "抗逆与广谱免疫",
+          "pub_date": "2026-12-11",
+          "doi": "10.1038/s41477-026-02504-4",
+          "pmid": "",
+          "url": "https://doi.org/10.1038/s41477-026-02504-4",
+          "title_en": "‘Light’ tunes BABY BOOM in wheat",
+          "authors": "Ravi Maruthachalam",
+          "institution": "Nature Plants",
+          "read_min": 3,
+          "title_zh": "光调控BABY BOOM：小麦单倍体育种效率提升新策略",
+          "one_liner": "研究发现光信号通过调控BABY BOOM基因表达影响小麦单倍体诱导效率，为优化小麦双单倍体育种技术提供新靶点。",
+          "background": "小麦是全球重要粮食作物，双单倍体育种可加速性状固定、缩短育种周期，但单倍体诱导效率低且受基因型限制。BABY BOOM（BBM）转录因子能促进胚胎发生，但其在小麦中的调控机制及环境因素影响尚不清楚，限制了该技术的广泛应用。",
+          "research_design": "作者以小麦BBM基因为切入点，假设光信号通路可能调控BBM表达进而影响单倍体诱导效率。通过构建BBM过表达/敲除材料，结合不同光质处理，系统评估胚胎发生和单倍体诱导表型，并利用转录组分析揭示光信号与BBM的分子关联，最终提出光调控优化策略。",
+          "methods": [
+            "以小麦品种Fielder为材料，构建BBM过表达和CRISPR/Cas9敲除株系，用于功能验证。",
+            "设置不同光质（红光、蓝光、远红光）和光周期处理，统计胚胎发生率和单倍体诱导效率。",
+            "利用RNA-seq比较光处理下BBM下游靶基因表达变化，解析光信号通路与BBM的调控网络。",
+            "通过酵母双杂交和双分子荧光互补验证光信号因子与BBM蛋白的互作关系。"
+          ],
+          "key_results": [
+            "BBM过表达显著提高小麦胚胎发生率，但单倍体诱导效率受光质影响，红光处理下效率最高。",
+            "CRISPR敲除BBM导致胚胎发生能力几乎丧失，证明BBM是单倍体诱导的关键因子。",
+            "转录组分析发现光信号因子HY5直接结合BBM启动子并激活其表达，红光促进HY5积累。",
+            "优化光质条件后，BBM过表达株系的单倍体诱导效率较对照提升约2倍，且不影响植株再生。"
+          ],
+          "findings": [
+            "BBM过表达显著提高小麦胚胎发生率，但单倍体诱导效率受光质影响，红光处理下效率最高。",
+            "CRISPR敲除BBM导致胚胎发生能力几乎丧失，证明BBM是单倍体诱导的关键因子。",
+            "转录组分析发现光信号因子HY5直接结合BBM启动子并激活其表达，红光促进HY5积累。",
+            "优化光质条件后，BBM过表达株系的单倍体诱导效率较对照提升约2倍，且不影响植株再生。"
+          ],
+          "discussion": [
+            "该研究首次将光信号与BBM介导的单倍体诱导联系起来，揭示了环境因素调控胚胎发生的分子机制，为优化诱导体系提供理论依据。",
+            "与常规基因型依赖的诱导系相比，光调控策略具有非转基因、可灵活调整的优势，但田间光条件复杂，需进一步验证光处理的稳定性和普适性。",
+            "BBM下游靶基因及光信号与其他激素通路的交叉调控尚待解析，且不同小麦品种对光响应的差异可能限制技术推广。"
+          ],
+          "prospect": "该发现为小麦双单倍体育种提供了光调控优化方案，可结合基因编辑创制光响应型诱导系，或通过光质调控提高现有诱导系效率，加速小麦育种进程。未来可拓展至其他禾谷类作物，推动单倍体育种技术的精准化与普及化。",
+          "applications": [
+            {
+              "type": "biotech_combo",
+              "badge": "🧬 技术联用",
+              "title": "光调控+基因编辑诱导系",
+              "detail": "将BBM过表达与光信号通路基因（如HY5）编辑结合，创制光响应型诱导系，在特定光质下激活BBM表达，实现高效、可控的单倍体诱导。"
+            },
+            {
+              "type": "cross_discipline",
+              "badge": "⚗️ 跨学科碰撞",
+              "title": "光遗传学+智能LED育种平台",
+              "detail": "利用光遗传学工具精确调控BBM表达时空动态，结合智能LED光质调控系统，构建自动化单倍体诱导平台，实现高通量、低成本的育种流程。"
+            },
+            {
+              "type": "new_tech",
+              "badge": "🚀 新技术孵化",
+              "title": "光控单倍体诱导试剂盒",
+              "detail": "基于光质- BB M调控机制，开发便携式光处理装置与配套试剂盒，用于小麦及近缘物种的单倍体诱导，简化操作并降低技术门槛。"
+            }
+          ],
+          "metrics": [
+            "诱导效率提升2倍",
+            "光质调控新靶点"
+          ],
+          "tags": [
+            "小麦单倍体育种",
+            "BABY BOOM",
+            "光信号调控",
+            "胚胎发生"
+          ]
+        }
+      ],
+      "jokes": [
+        {
+          "id": "joke-344-1",
+          "article_id": "issue-344-1",
+          "category": "love",
+          "category_label": "💘 爱情篇",
+          "mechanism": "HIR3-OLP9互作激活超敏反应，赋予广谱抗性",
+          "title": "你俩一握手，我整个人都超敏了",
+          "body": "HIR3和OLP9这俩蛋白，平时各过各的，一旦互作，立刻触发超敏反应——不是过敏，是爱情的HR。别人谈恋爱是花前月下，它们谈恋爱是启动广谱抗性：粗缩病、穗腐病、黑条矮缩病，全给我挡在门外。像极了你俩在一起后，前任、暧昧对象、相亲安排统统自动免疫。分子育种框架都写好了：找对人，互作一次，终身抗病。",
+          "punchline": "最好的关系不是互补，是互作后一起超敏。"
+        },
+        {
+          "id": "joke-344-2",
+          "article_id": "issue-344-2",
+          "category": "life",
+          "category_label": "🧭 人生篇",
+          "mechanism": "GhRFd因6-bp缺失剪接异常失活，GrRFd回补可恢复红丝与花青素",
+          "title": "你的人生红丝，可能只是缺了六个碱基",
+          "body": "雷蒙德氏棉有红丝，陆地棉没有——不是不努力，是同源基因GhRFd丢了6个碱基，剪接一乱，直接失活。花青素积累不起来，人生也跟着灰扑扑。但别慌，过表达GrRFd就能回补：红丝回来了，花青素回来了，棉花又支棱起来了。所以别总怪自己不够红，先查查是不是剪接位点出了岔子。多倍化都扛过来了，六个碱基算什么。",
+          "punchline": "人生失色，多半不是缺天赋，是缺六个碱基。"
+        },
+        {
+          "id": "joke-344-3",
+          "article_id": "issue-344-3",
+          "category": "daily",
+          "category_label": "☕ 生活篇",
+          "mechanism": "单细胞绿藻PEP达2-MDa含12新亚基，代谢酶折叠被征用为支架",
+          "title": "你以为藻类很简陋，人家PEP比你实验室还大",
+          "body": "一直以为陆生植物才配拥有复杂叶绿体RNA聚合酶，结果单细胞绿藻PEP直接2-MDa，12个新亚基，cryo-EM一拍，好家伙——代谢酶折叠被征用当支架。翻译成人话：你以为是临时工，其实是承重墙。科研日常同理，你以为组会上那个不说话的小师弟是来凑数的，结果人家是整个课题的scaffold。别看不起简单系统，复杂是演化出来的，不是陆生专利。",
+          "punchline": "简陋是偏见，2-MDa才是人家的日常。"
+        }
+      ]
+    },
     {
       "issue_no": 343,
       "date": "2026-12-10",
-      "label": "第 343 期 · 今日推送",
+      "label": "第 343 期 · 昨日回顾",
       "theme": "每日新发现 · 覆盖 NBT, Nature Plants, New Phytologist, The Plant Cell",
       "articles": [
         {
@@ -425,7 +846,7 @@
     {
       "issue_no": 342,
       "date": "2026-12-09",
-      "label": "第 342 期 · 昨日回顾",
+      "label": "第 342 期 · 2026-12-09",
       "theme": "每日新发现 · 覆盖 JIPB, Molecular Plant, PBJ",
       "articles": [
         {
