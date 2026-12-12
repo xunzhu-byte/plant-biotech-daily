@@ -1,12 +1,437 @@
 {
   "site_name": "植生前沿 · PlantBiotech Daily",
   "tagline": "以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送",
-  "updated_at": "2026-12-11T20:10:04+08:00",
+  "updated_at": "2026-12-12T20:23:49+08:00",
   "issues": [
+    {
+      "issue_no": 345,
+      "date": "2026-12-12",
+      "label": "第 345 期 · 今日推送",
+      "theme": "每日新发现 · 覆盖 Nature Plants, Plant Comm, Plant Physiology, The Plant Cell",
+      "articles": [
+        {
+          "id": "issue-345-1",
+          "is_lead": true,
+          "journal_id": "nat_plants",
+          "journal_abbr": "Nature Plants",
+          "journal_name": "Nature Plants",
+          "tier": "top",
+          "track_id": "ai",
+          "track_label": "AI与智能育种",
+          "pub_date": "2026-12-11",
+          "doi": "10.1038/s41477-026-02477-4",
+          "pmid": "43173261",
+          "url": "https://doi.org/10.1038/s41477-026-02477-4",
+          "title_en": "Manipulating pollination timing modulates BABY BOOM-mediated parthenogenesis in wheat.",
+          "authors": "Shuwei Guo, Zilin Liu, Hongshuo Wang, Zihao Li",
+          "institution": "Frontiers Science Center for Molecular Design Breeding (MOE), State Key Laboratory of Maiz",
+          "read_min": 4,
+          "title_zh": "授粉时机调控让小麦孤雌生殖效率从8%跃升至54%：TaBBM1A可控双单倍体育种新路线",
+          "one_liner": "在小麦卵细胞中异位表达TaBBM1A触发高效孤雌生殖，通过调控授粉时机将单倍体诱导率从8.38%提升至53.96%，且籽粒败育极少。",
+          "background": "小麦双单倍体育种依赖小麦-玉米杂交，但受基因型限制且需幼胚拯救；基于tapla/tamtl突变体的体内单倍体诱导则籽粒败育率高、诱导率低。如何实现基因型独立、高诱导率且低败育的单倍体生产，是小麦高效育种的关键瓶颈。",
+          "research_design": "作者假设卵细胞中异位表达BBM类转录因子可绕过受精触发孤雌生殖。以TaBBM1A为候选，构建卵细胞特异性表达载体转化小麦，系统评估单倍体诱导率与籽粒败育；进一步发现授粉时机是关键变量，通过调整授粉时间窗口实现诱导率大幅提升，形成可控的BBM孤雌生殖路线。",
+          "methods": [
+            "以小麦为材料，构建卵细胞特异性启动子驱动TaBBM1A的表达载体，稳定转化获得转基因株系。",
+            "通过流式细胞术、根尖染色体计数和分子标记鉴定单倍体，统计单倍体诱导率与籽粒败育率。",
+            "设置不同授粉时间点（提前/延迟/自交对照），量化授粉时机对TaBBM1A介导孤雌生殖效率的影响。",
+            "结合荧光显微观察与胚胎学分析，评估未受精卵细胞发育及胚乳形成状态。"
+          ],
+          "key_results": [
+            "卵细胞异位表达TaBBM1A可触发孤雌生殖，产生单倍体，且籽粒败育率极低，优于tapla/tamtl突变体路线。",
+            "授粉时机显著调控TaBBM1A介导的单倍体诱导，汇总诱导率从8.38%提升至53.96%。",
+            "该路线不依赖小麦-玉米杂交，避免了基因型依赖和幼胚拯救步骤。",
+            "可控的BBM孤雌生殖体系为小麦双单倍体育种提供了高效、低败育的新途径。"
+          ],
+          "findings": [
+            "卵细胞异位表达TaBBM1A可触发孤雌生殖，产生单倍体，且籽粒败育率极低，优于tapla/tamtl突变体路线。",
+            "授粉时机显著调控TaBBM1A介导的单倍体诱导，汇总诱导率从8.38%提升至53.96%。",
+            "该路线不依赖小麦-玉米杂交，避免了基因型依赖和幼胚拯救步骤。",
+            "可控的BBM孤雌生殖体系为小麦双单倍体育种提供了高效、低败育的新途径。"
+          ],
+          "discussion": [
+            "TaBBM1A在卵细胞中触发孤雌生殖的分子机制尚待解析，其与受精信号及胚乳发育的互作需进一步验证。",
+            "与tapla/tamtl突变体相比，该路线败育率低、诱导率高，但授粉时机依赖性强，田间操作窗口需精准控制。",
+            "转基因表达体系在商业化育种中面临监管与公众接受度挑战，未来需探索非转基因递送或基因编辑替代方案。"
+          ],
+          "prospect": "该可控BBM孤雌生殖路线可显著加速小麦双单倍体育种进程，降低基因型限制和幼胚拯救成本。通过优化授粉时机与表达调控，有望拓展至其他禾谷类作物，推动高效单倍体育种平台产业化。",
+          "applications": [
+            {
+              "type": "biotech_combo",
+              "badge": "🧬 技术联用",
+              "title": "TaBBM1A与基因编辑精准育种联用",
+              "detail": "将TaBBM1A孤雌生殖体系与CRISPR/Cas9基因编辑结合，在单倍体阶段直接编辑目标基因，实现一步法纯合突变体创制，缩短育种周期。"
+            },
+            {
+              "type": "cross_discipline",
+              "badge": "⚗️ 跨学科碰撞",
+              "title": "AI表型组学指导授粉时机优化",
+              "detail": "利用AI图像识别与传感器监测小麦开花状态，精准预测最佳授粉窗口，结合TaBBM1A体系实现单倍体诱导率的最大化与自动化。"
+            },
+            {
+              "type": "new_tech",
+              "badge": "🚀 新技术孵化",
+              "title": "可控孤雌生殖双单倍体育种平台",
+              "detail": "基于TaBBM1A与授粉时机调控，开发可调控的孤雌生殖诱导系，构建不依赖杂交、低败育的小麦双单倍体育种平台，拓展至其他作物。"
+            }
+          ],
+          "metrics": [
+            "诱导率提升6.4倍",
+            "籽粒败育率极低",
+            "无需幼胚拯救"
+          ],
+          "tags": [
+            "小麦",
+            "孤雌生殖",
+            "TaBBM1A",
+            "双单倍体育种"
+          ]
+        },
+        {
+          "id": "issue-345-2",
+          "is_lead": false,
+          "journal_id": "plant_physiol",
+          "journal_abbr": "Plant Physiology",
+          "journal_name": "Plant Physiology",
+          "tier": "top",
+          "track_id": "editing",
+          "track_label": "基因编辑与递送",
+          "pub_date": "2026-12-11",
+          "doi": "10.1093/plphys/kiag911",
+          "pmid": "43171312",
+          "url": "https://doi.org/10.1093/plphys/kiag911",
+          "title_en": "Genome-wide association study unveils members of multigene families controlling seminal root number in maize.",
+          "authors": "Louai Rishmawi, Colette Tournaire-Roux, Emilie Montes, Marie-Rose N Thiaw",
+          "institution": "IPSiM, Institute for Plant Sciences of Montpellier, Univ Montpellier, CNRS, INRAE, Montpel",
+          "read_min": 3,
+          "title_zh": "GWAS解锁玉米种子根数调控新基因：ZmEXO70与扩张蛋白簇的功能分化",
+          "one_liner": "全基因组关联分析定位20个玉米种子根数QTL，通过突变体和CRISPR验证ZmEXO70负调控种子根形成且不影响根系水力，并揭示扩张蛋白基因簇已发生功能分化。",
+          "background": "谷类作物胚根系由主根和多个种子根组成，种子根数目（SRN）的自然变异支撑作物对逆境的适应，但玉米中调控SRN的遗传基础和多基因家族成员的贡献尚不清楚，制约根系构型精准改良。",
+          "research_design": "作者利用Dent玉米自然群体开展GWAS定位SRN相关QTL，从候选区间锁定ZmEXO70及五个扩张蛋白基因，借助插入突变体和CRISPR-Cas9编辑逐一解析单基因功能，结合根系水力表型区分种子根形成与水分传导，逻辑上从关联信号推进到基因功能验证。",
+          "methods": [
+            "以Dent玉米自然群体为材料开展SRN表型考察与全基因组关联分析，定位20个数量性状位点。",
+            "构建ZmEXO70及扩张蛋白基因的插入突变体，并利用CRISPR-Cas9基因组编辑创制敲除株系。",
+            "对突变体进行种子根数目统计与胚根系水力测定，区分根形成与水分传导功能。",
+            "对第5染色体128.5 kb扩张蛋白基因簇进行序列比对与单基因突变表型分析，评估功能冗余与分化。"
+          ],
+          "key_results": [
+            "GWAS在Dent玉米群体中鉴定到20个与种子根数目相关的QTL，为后续候选基因筛选提供位点基础。",
+            "ZmEXO70突变体分析表明该基因是种子根形成的有力负调控因子，且不干扰胚根系水力。",
+            "ZmEXPA29、ZmEXPA38、ZmEXPA37、ZmEXPA30位于第5染色体128.5 kb簇内，氨基酸序列一致性至少96%。",
+            "ZmEXPA30失活对SRN无影响，而ZmEXPA29单独负调控种子根形成，显示该扩张蛋白簇虽近期进化但已功能分化。"
+          ],
+          "findings": [
+            "GWAS在Dent玉米群体中鉴定到20个与种子根数目相关的QTL，为后续候选基因筛选提供位点基础。",
+            "ZmEXO70突变体分析表明该基因是种子根形成的有力负调控因子，且不干扰胚根系水力。",
+            "ZmEXPA29、ZmEXPA38、ZmEXPA37、ZmEXPA30位于第5染色体128.5 kb簇内，氨基酸序列一致性至少96%。",
+            "ZmEXPA30失活对SRN无影响，而ZmEXPA29单独负调控种子根形成，显示该扩张蛋白簇虽近期进化但已功能分化。"
+          ],
+          "discussion": [
+            "研究将SRN调控从关联信号推进到具体多基因家族成员，ZmEXO70与ZmEXPA29的负调控作用为根系构型改良提供靶点。",
+            "扩张蛋白簇高度冗余却伴随关键基因的育性或活力必需性，部分单突变和多重突变无法获得，提示功能分化与剂量效应并存。",
+            "候选基因不影响根系水力，意味着SRN与水分传导可解耦调控，但田间逆境下的净效应及多基因聚合仍需验证。"
+          ],
+          "prospect": "该研究为玉米根系构型精准设计提供了ZmEXO70和ZmEXPA29等可编辑靶点，有望通过基因编辑微调种子根数目以增强苗期抗逆性，并推动多基因家族功能分化研究与根系表型育种平台结合。",
+          "applications": [
+            {
+              "type": "biotech_combo",
+              "badge": "🧬 技术联用",
+              "title": "CRISPR编辑叠加根系表型组筛选",
+              "detail": "将ZmEXO70与ZmEXPA29编辑与高通量根系表型组平台联用，在玉米种质中快速聚合SRN有利等位，加速根系构型育种。"
+            },
+            {
+              "type": "cross_discipline",
+              "badge": "⚗️ 跨学科碰撞",
+              "title": "AI蛋白设计与扩张蛋白簇解析",
+              "detail": "借助AI结构预测解析扩张蛋白簇96%同源成员的功能分化界面，指导设计只调控SRN而不影响育性的精准编辑策略。"
+            },
+            {
+              "type": "new_tech",
+              "badge": "🚀 新技术孵化",
+              "title": "SRN模块化编辑育种平台",
+              "detail": "基于ZmEXO70负调控模块开发玉米种子根数目可调编辑平台，结合根系水力解耦特性，孵化抗逆根系构型工程化产品。"
+            }
+          ],
+          "metrics": [
+            "定位20个SRN相关QTL",
+            "扩张蛋白簇128.5 kb",
+            "序列一致性≥96%"
+          ],
+          "tags": [
+            "玉米种子根数",
+            "GWAS",
+            "CRISPR-Cas9",
+            "扩张蛋白基因簇"
+          ]
+        },
+        {
+          "id": "issue-345-3",
+          "is_lead": false,
+          "journal_id": "plant_comm",
+          "journal_abbr": "Plant Comm",
+          "journal_name": "Plant Communications",
+          "tier": "top",
+          "track_id": "editing",
+          "track_label": "基因编辑与递送",
+          "pub_date": "2026-12-11",
+          "doi": "10.1016/j.xplc.2026.102253",
+          "pmid": "43177741",
+          "url": "https://doi.org/10.1016/j.xplc.2026.102253",
+          "title_en": "A transcriptome-small RNA atlas reveals stage-specific regulation of miR394 by KN1 and ZmLAX2-BA1 underlying spatiotemporal initiation of ear meristem in maize.",
+          "authors": "Binbin Hu, Lifeng Wang, Qing Jiang, Liya Liu",
+          "institution": "State Key Laboratory of Forage Breeding-by-Design and Utilization, Institute of Botany, Ch",
+          "read_min": 3,
+          "title_zh": "玉米穗腋生分生组织时空起始新机制：KN1与ZmLAX2/BA1拮抗调控miR394的转录组-小RNA图谱解析",
+          "one_liner": "构建玉米腋生组织72库mRNA-小RNA图谱，揭示KN1抑制、ZmLAX2/BA1激活miR394时空表达，经ZmLCR1调控腋生分生组织起始与穗发育。",
+          "background": "玉米穗源于特定叶腋的腋生分生组织（AM），其起始机制长期不明。现有研究多聚焦单一基因或静态表达谱，缺乏整合mRNA与小RNA的时空动态图谱，难以解析miRNA模块与转录因子协同调控AM起始的分子逻辑，制约高产品种精准设计。",
+          "research_design": "作者构建覆盖发育阶段与叶位的72个腋生组织配对mRNA-小RNA表达图谱，通过共表达网络锁定AM起始相关miRNA模块，聚焦miR394-ZmLCR互逆表达；利用CRISPR-Cas9单突变体与target mimic敲低系验证功能冗余，结合分子互作实验解析KN1与ZmLAX2/BA1对MIR394启动子的拮抗调控，建立时空特异调控通路。",
+          "methods": [
+            "以玉米不同发育阶段和叶位的腋生组织为材料，构建72个文库的配对mRNA与小RNA测序图谱，开展共表达网络与miRNA-mRNA互作分析。",
+            "利用CRISPR-Cas9获得miR394a/b单突变体及双突变体，并通过target mimic构建miR394家族敲低转基因系，评估AM数目与穗发育表型。",
+            "采用启动子结合实验（如EMSA/ChIP）验证KN1对MIR394启动子的结合与转录抑制，利用蛋白互作实验（如Y2H/Co-IP）检测ZmLAX2与BA1互作。",
+            "通过组织特异表达分析及遗传材料表型量化，关联ZmLAX2/BA1-miR394-ZmLCR1通路与AM起始的时空特异性。"
+          ],
+          "key_results": [
+            "成功构建包含72个文库的玉米腋生组织mRNA-小RNA配对表达图谱，鉴定出与AM起始相关的miRNA共表达模块，并发现miR394s与靶基因ZmLCR呈显著负相关表达模式。",
+            "CRISPR-Cas9获得的miR394a/b单突变体及双突变体分析表明miR394a与miR394b功能冗余；抑制miR394s导致AM形成减少、穗发育延迟，而敲除靶基因ZmLCR未显著改变AM数目。",
+            "分子证据显示KN1结合MIR394启动子并在幼嫩叶腋抑制其转录以维持分生组织细胞；ZmLAX2与BA1互作，在较老叶腋激活MIR394表达以促进AM起始。",
+            "研究确立KN1-ZmLAX2/BA1-miR394-ZmLCR1调控通路，揭示时空特异转录因子与miRNA模块协同控制玉米腋生分生组织起始。"
+          ],
+          "findings": [
+            "成功构建包含72个文库的玉米腋生组织mRNA-小RNA配对表达图谱，鉴定出与AM起始相关的miRNA共表达模块，并发现miR394s与靶基因ZmLCR呈显著负相关表达模式。",
+            "CRISPR-Cas9获得的miR394a/b单突变体及双突变体分析表明miR394a与miR394b功能冗余；抑制miR394s导致AM形成减少、穗发育延迟，而敲除靶基因ZmLCR未显著改变AM数目。",
+            "分子证据显示KN1结合MIR394启动子并在幼嫩叶腋抑制其转录以维持分生组织细胞；ZmLAX2与BA1互作，在较老叶腋激活MIR394表达以促进AM起始。",
+            "研究确立KN1-ZmLAX2/BA1-miR394-ZmLCR1调控通路，揭示时空特异转录因子与miRNA模块协同控制玉米腋生分生组织起始。"
+          ],
+          "discussion": [
+            "该研究将miRNA模块与转录因子拮抗调控整合为AM起始的时空开关，深化了对玉米穗发育可塑性的理解，但ZmLCR1下游效应及miR394其他靶标对AM的贡献仍需解析。",
+            "与既往单基因研究相比，图谱策略提供了系统视角，但突变体表型仅为AM数目减少而非完全缺失，暗示存在并行通路；田间环境下该通路的稳定性与产量效应尚待验证。",
+            "KN1与ZmLAX2/BA1在叶腋时空上的拮抗模型主要基于分子互作与表达关联，直接遗传互作证据及生长素运输与miR394的反馈回路仍是未来需厘清的问题。"
+          ],
+          "prospect": "该研究鉴定的时空特异基因模块为玉米穗行数/穗长的高产育种提供了精准分子靶点。通过精细调控MIR394或其上游转录因子在特定叶腋的表达窗口，有望优化AM起始数目与穗发育进程，结合基因编辑与全基因组选择可加速耐密高产新品种培育。",
+          "applications": [
+            {
+              "type": "biotech_combo",
+              "badge": "🧬 技术联用",
+              "title": "CRISPR编辑MIR394启动子叠加全基因组选择",
+              "detail": "利用CRISPR-Cas9精准编辑MIR394启动子中KN1或ZmLAX2/BA1结合元件，创制叶腋特异表达等位系，结合全基因组选择聚合高产穗型位点，加速育种进程。"
+            },
+            {
+              "type": "cross_discipline",
+              "badge": "⚗️ 跨学科碰撞",
+              "title": "AI预测miRNA-转录因子时空调控网络",
+              "detail": "基于该72库图谱训练深度学习模型，预测不同叶位与发育阶段miRNA-靶基因互作及转录因子结合，指导理性设计AM起始表达模块，缩短验证周期。"
+            },
+            {
+              "type": "new_tech",
+              "badge": "🚀 新技术孵化",
+              "title": "叶腋特异miRNA开关育种平台",
+              "detail": "基于MIR394启动子与KN1/ZmLAX2/BA1调控元件开发叶腋时空特异表达开关，构建可精细调控AM起始的合成生物学工具包，用于玉米穗型定向改良。"
+            }
+          ],
+          "metrics": [
+            "72个配对mRNA-小RNA文库",
+            "miR394a/b功能冗余",
+            "KN1-ZmLAX2/BA1-miR394-ZmLCR1通路"
+          ],
+          "tags": [
+            "玉米穗发育",
+            "腋生分生组织",
+            "miR394",
+            "时空转录调控"
+          ]
+        },
+        {
+          "id": "issue-345-4",
+          "is_lead": false,
+          "journal_id": "plant_cell",
+          "journal_abbr": "The Plant Cell",
+          "journal_name": "The Plant Cell",
+          "tier": "top",
+          "track_id": "ai",
+          "track_label": "AI与智能育种",
+          "pub_date": "2026-12-12",
+          "doi": "10.1093/plcell/koag384",
+          "pmid": "43177791",
+          "url": "https://doi.org/10.1093/plcell/koag384",
+          "title_en": "Protein O-Glucosylation in Plants: Identification of AtPoGluT1 and Chemoproteomic Profiling Its O-Glucoproteins in Arabidopsis.",
+          "authors": "Xiaochen Jia, Xianshuang Wang, Jingru Chen, Junjie Liu",
+          "institution": "Dalian Engineering Research Center for Carbohydrate Agricultural Preparations, Dalian Tech",
+          "read_min": 3,
+          "title_zh": "植物蛋白O-葡萄糖基化首获证实：AtPoGluT1鉴定与化学蛋白质组学全景绘制",
+          "one_liner": "该研究首次在拟南芥中鉴定出植物蛋白O-葡萄糖基转移酶AtPoGluT1，并利用化学酶法标记与化学蛋白质组学绘制了数百个O-葡萄糖基化蛋白图谱，填补了植物糖生物学的重要空白。",
+          "background": "蛋白O-葡萄糖基化是一种将葡萄糖共价连接到蛋白质上的翻译后修饰，在动物和酵母中参与细胞活力与应激响应等关键过程。然而，植物中是否存在该修饰、由哪个酶催化、底物谱如何，长期悬而未决，成为植物糖生物学领域的核心瓶颈。该问题的解答对理解植物发育调控与糖信号网络具有重要意义。",
+          "research_design": "作者从拟南芥基因组中筛选候选糖基转移酶入手，锁定AtPoGluT1并验证其以UDP-Glc为供体的O-葡萄糖基转移酶活性。随后构建突变体进行表型分析，确认该修饰对植物正常生长发育的必要性。巧妙利用AtPoGluT1对非天然糖供体UDP-6AzGlc的化学酶活性，结合EndoCC-N180H内源蛋白分析，实现底物谱的化学蛋白质组学全景解析。",
+          "methods": [
+            "以拟南芥为材料，鉴定并克隆AtPoGluT1基因，通过体外酶活实验验证其以UDP-Glc为糖供体的O-葡萄糖基转移酶活性。",
+            "构建AtPoGluT1突变体，进行生长发育表型分析，评估O-葡萄糖基化稳态对植株生长与发育的影响。",
+            "利用AtPoGluT1对UDP-6AzGlc的化学酶活性进行标记，结合化学蛋白质组学富集与质谱鉴定潜在O-葡萄糖基化底物蛋白。",
+            "采用EndoCC-N180H对内源O-葡萄糖基化蛋白进行分析，与化学蛋白质组学结果相互印证，明确底物谱。"
+          ],
+          "key_results": [
+            "鉴定出拟南芥首个蛋白O-葡萄糖基转移酶AtPoGluT1，其特异性利用UDP-Glc作为糖供体，在体外和植物体内均表现出O-葡萄糖基转移酶活性。",
+            "AtPoGluT1突变体表型分析表明，AtPoGluT1介导的O-葡萄糖基化稳态对植物正常生长和发育至关重要。",
+            "AtPoGluT1对UDP-6AzGlc具有化学酶活性，借此开展化学蛋白质组学分析，结合EndoCC-N180H内源分析，首次在植物中鉴定出数百个O-葡萄糖基化蛋白。",
+            "这些O-葡萄糖基化蛋白参与多种生物学过程，表明蛋白O-葡萄糖基化在拟南芥中具有广泛的生物学功能。"
+          ],
+          "findings": [
+            "鉴定出拟南芥首个蛋白O-葡萄糖基转移酶AtPoGluT1，其特异性利用UDP-Glc作为糖供体，在体外和植物体内均表现出O-葡萄糖基转移酶活性。",
+            "AtPoGluT1突变体表型分析表明，AtPoGluT1介导的O-葡萄糖基化稳态对植物正常生长和发育至关重要。",
+            "AtPoGluT1对UDP-6AzGlc具有化学酶活性，借此开展化学蛋白质组学分析，结合EndoCC-N180H内源分析，首次在植物中鉴定出数百个O-葡萄糖基化蛋白。",
+            "这些O-葡萄糖基化蛋白参与多种生物学过程，表明蛋白O-葡萄糖基化在拟南芥中具有广泛的生物学功能。"
+          ],
+          "discussion": [
+            "该研究首次证实植物中存在蛋白O-葡萄糖基化，并鉴定出首个植物O-葡萄糖基转移酶，填补了植物糖生物学长期空白，为理解植物糖基化修饰网络提供了新维度。",
+            "化学酶法标记策略巧妙利用AtPoGluT1对非天然糖供体的宽泛性，实现了底物谱的高效解析，为植物糖基转移酶底物鉴定提供了可推广的技术范式。",
+            "研究仍存在局限：AtPoGluT1的具体底物偏好性、O-葡萄糖基化修饰的生理调控机制及田间条件下的功能贡献尚待深入验证。"
+          ],
+          "prospect": "该发现为植物糖生物学开辟了新方向。AtPoGluT1及其底物谱可应用于作物抗逆与生长发育调控的分子育种，化学酶法标记策略可拓展至其他植物糖基转移酶的底物鉴定，推动植物糖基化工程与智能育种技术发展。",
+          "applications": [
+            {
+              "type": "biotech_combo",
+              "badge": "🧬 技术联用",
+              "title": "O-葡萄糖基化工程与基因编辑联用",
+              "detail": "将AtPoGluT1介导的O-葡萄糖基化通路与CRISPR/Cas9基因编辑结合，精准改造作物中关键底物蛋白的糖基化位点，调控其稳定性与功能，实现生长发育与抗逆性的协同改良。"
+            },
+            {
+              "type": "cross_discipline",
+              "badge": "⚗️ 跨学科碰撞",
+              "title": "化学蛋白质组学与AI底物预测融合",
+              "detail": "利用本研究产生的数百个O-葡萄糖基化蛋白数据训练机器学习模型，结合化学酶法标记的底物谱，预测植物糖基转移酶的底物特异性，加速植物糖基化网络的系统解析。"
+            },
+            {
+              "type": "new_tech",
+              "badge": "🚀 新技术孵化",
+              "title": "植物O-葡萄糖基化标记与检测平台",
+              "detail": "基于AtPoGluT1对UDP-6AzGlc的化学酶活性和EndoCC-N180H内源分析，开发植物O-葡萄糖基化修饰的标准化检测与富集试剂盒，为植物糖生物学研究提供通用工具。"
+            }
+          ],
+          "metrics": [
+            "首次鉴定植物O-葡萄糖基转移酶",
+            "绘制数百个O-葡萄糖基化蛋白图谱",
+            "化学酶法标记策略"
+          ],
+          "tags": [
+            "蛋白O-葡萄糖基化",
+            "AtPoGluT1",
+            "化学蛋白质组学",
+            "植物糖生物学"
+          ]
+        },
+        {
+          "id": "issue-345-5",
+          "is_lead": false,
+          "journal_id": "plant_cell",
+          "journal_abbr": "The Plant Cell",
+          "journal_name": "The Plant Cell",
+          "tier": "top",
+          "track_id": "synbio",
+          "track_label": "合成生物学与代谢",
+          "pub_date": "2026-12-12",
+          "doi": "10.1093/plcell/koag386",
+          "pmid": "43177782",
+          "url": "https://doi.org/10.1093/plcell/koag386",
+          "title_en": "ERF109 coordinates chilling-induced root meristem cell death and post-stress recovery.",
+          "authors": "Lina Zhao, Ning Li, Ziqi Qiao, Yongqi Cui",
+          "institution": "State Key Laboratory of Plant Environmental Resilience, Frontiers Science Center for Molec",
+          "read_min": 3,
+          "title_zh": "CPK28-ERF109-MYB15模块： chilling胁迫下根尖分生区细胞死亡与恢复的双相调控开关",
+          "one_liner": "发现CPK28磷酸化ERF109促其降解以限制冷胁迫下根尖分生区细胞死亡，而胁迫解除后ERF109转而激活细胞周期基因CYCB1;1驱动分生区再激活，揭示同一转录因子在胁迫与恢复期的双相功能。",
+          "background": "低温胁迫严重抑制根尖分生区活性并限制植物生长，但分生区细胞死亡与胁迫后生长恢复如何协调尚不清楚。AP2/ERF家族转录因子在逆境响应中作用广泛，然而其蛋白稳定性调控及在分生区命运决定中的双相功能缺乏系统解析。解析这一机制对理解植物发育可塑性与胁迫适应性的整合至关重要。",
+          "research_design": "作者以拟南芥根尖为材料，从冷胁迫诱导的分生区细胞死亡表型切入，通过遗传筛选锁定AP2/ERF转录因子ERF109。核心假说为ERF109受钙依赖蛋白激酶CPK28磷酸化修饰调控蛋白稳定性，并在胁迫期与恢复期发挥阶段特异性功能。研究沿“激酶-转录因子-下游靶基因”逻辑主线，结合遗传互作、磷酸化位点验证与转录激活分析，定义CPK28-ERF109-MYB15调控模块，并验证ERF109对细胞周期基因CYCB1;1的激活在恢复期的作用。",
+          "methods": [
+            "以拟南芥根尖为实验材料，构建ERF109、CPK28、MYB15相关突变体与转基因株系，通过遗传上位性分析确定CPK28-ERF109-MYB15的调控顺序。",
+            "利用体外/体内磷酸化实验与26S蛋白酶体抑制剂处理，验证CPK28对ERF109的磷酸化修饰及其促降解机制。",
+            "采用染色质免疫共沉淀、电泳迁移率变动分析或转录激活实验，验证ERF109对MYB15和CYCB1;1的直接转录调控。",
+            "通过冷胁迫处理与恢复期时间序列表型分析，结合分生区细胞死亡检测与根尖生长恢复定量，评估各基因型在胁迫期与恢复期的差异。"
+          ],
+          "key_results": [
+            "鉴定AP2/ERF转录因子ERF109为冷胁迫诱导根尖分生区细胞死亡的关键正调控因子，ERF109功能缺失显著减轻冷胁迫下的分生区细胞死亡。",
+            "钙依赖蛋白激酶CPK28直接磷酸化ERF109，并通过26S蛋白酶体途径促进其降解，从而在冷胁迫期间限制ERF109积累及ERF109依赖的细胞死亡。",
+            "ERF109直接激活MYB15转录以促进分生区细胞死亡；遗传与分子分析将ERF109置于CPK28下游、MYB15上游，定义CPK28-ERF109-MYB15调控模块。",
+            "胁迫解除后，ERF109促进细胞周期相关基因CYCB1;1表达，驱动分生区再激活与生长恢复，揭示ERF109在胁迫期与恢复期的阶段依赖性双重功能。"
+          ],
+          "findings": [
+            "鉴定AP2/ERF转录因子ERF109为冷胁迫诱导根尖分生区细胞死亡的关键正调控因子，ERF109功能缺失显著减轻冷胁迫下的分生区细胞死亡。",
+            "钙依赖蛋白激酶CPK28直接磷酸化ERF109，并通过26S蛋白酶体途径促进其降解，从而在冷胁迫期间限制ERF109积累及ERF109依赖的细胞死亡。",
+            "ERF109直接激活MYB15转录以促进分生区细胞死亡；遗传与分子分析将ERF109置于CPK28下游、MYB15上游，定义CPK28-ERF109-MYB15调控模块。",
+            "胁迫解除后，ERF109促进细胞周期相关基因CYCB1;1表达，驱动分生区再激活与生长恢复，揭示ERF109在胁迫期与恢复期的阶段依赖性双重功能。"
+          ],
+          "discussion": [
+            "该研究揭示磷酸化依赖的ERF109蛋白周转机制，将钙信号与转录因子稳定性偶联，为理解胁迫信号与发育可塑性整合提供新节点；但磷酸化位点的生理贡献及CPK28上游钙信号来源仍需进一步解析。",
+            "ERF109在同一细胞中兼具促死亡与促恢复的双相功能，其阶段转换的分子开关（如磷酸化状态、互作因子或下游靶基因切换）尚待阐明，是否存在恢复期特异性辅因子值得关注。",
+            "CPK28-ERF109-MYB15模块目前基于拟南芥根尖验证，在作物中的保守性、田间低温波动下的适用性及对产量性状的贡献仍需跨物种与田间试验检验。"
+          ],
+          "prospect": "该发现为作物耐冷育种提供了可操作的分子靶点：通过精细调控ERF109蛋白稳定性或阶段特异性活性，有望在减轻冷胁迫下根尖分生区损伤的同时增强胁迫后生长恢复能力。模块中CPK28磷酸化位点与MYB15下游网络可纳入分子标记辅助选择，结合基因编辑微调ERF109表达时序，为低温地区作物苗期根系建成与稳产提供新策略。",
+          "applications": [
+            {
+              "type": "biotech_combo",
+              "badge": "🧬 技术联用",
+              "title": "磷酸化位点编辑与耐冷育种联用",
+              "detail": "利用碱基编辑或同源重组精准修饰ERF109的CPK28磷酸化位点，构建降解速率可调的等位基因，与耐冷QTL聚合育种联用，实现胁迫期限死亡、恢复期促再生的时序优化。"
+            },
+            {
+              "type": "cross_discipline",
+              "badge": "⚗️ 跨学科碰撞",
+              "title": "蛋白降解动力学与AI预测碰撞",
+              "detail": "结合AI蛋白结构预测与磷酸化降解 motif 建模，预测ERF109在作物中的磷酸化调控节点；联合微流控根尖培养与活体成像，高通量解析不同低温波动下的蛋白周转与分生区恢复动力学。"
+            },
+            {
+              "type": "new_tech",
+              "badge": "🚀 新技术孵化",
+              "title": "阶段特异性启动子驱动恢复开关",
+              "detail": "基于ERF109双相功能开发胁迫解除诱导型启动子驱动ERF109或CYCB1;1的表达回路，构建“冷后恢复加速”工程根系平台，用于育苗基质或根际促生菌协同的低温恢复产品。"
+            }
+          ],
+          "metrics": [
+            "CPK28-ERF109-MYB15模块",
+            "磷酸化促降解",
+            "双相功能开关"
+          ],
+          "tags": [
+            "低温胁迫",
+            "根尖分生区",
+            "蛋白磷酸化降解",
+            "发育可塑性"
+          ]
+        }
+      ],
+      "jokes": [
+        {
+          "id": "joke-345-1",
+          "article_id": "issue-345-1",
+          "category": "love",
+          "category_label": "💘 爱情篇",
+          "mechanism": "TaBBM1A异位表达触发孤雌生殖，授粉时机调控使单倍体诱导率从8%升至54%",
+          "title": "恋爱就像孤雌生殖：不等花粉也能结果，只是效率感人",
+          "body": "以前我以为爱情必须双亲本杂交，直到TaBBM1A告诉我：卵细胞自己也能启动胚胎程序。问题是，8.38%的诱导率意味着你主动出击一百次，只有八次能成——剩下九十一次都在等一个不来的花粉管。后来学会了调控授粉时机，成功率飙到53.96%，籽粒败育还极少。翻译成人话：不是你不够好，是你出手的窗口期太窄。",
+          "punchline": "爱情不是等风来，是掐着点异位表达。"
+        },
+        {
+          "id": "joke-345-2",
+          "article_id": "issue-345-2",
+          "category": "life",
+          "category_label": "🧭 人生篇",
+          "mechanism": "ZmEXO70负调控种子根数且不影响水力，扩张蛋白基因簇功能分化",
+          "title": "人生建议：别卷根的数量，保住水力才是核心竞争力",
+          "body": "GWAS扫了20个QTL，终于定位到ZmEXO70——它负调控种子根数。敲掉它，根多了，但你猜怎么着？根系水力一点没变。就像你朋友圈好友加了三百个，真正能借到钱的还是那俩。更扎心的是扩张蛋白基因簇已经功能分化了：同一家族，有的负责伸长，有的纯属陪跑。人生不是堆数量，是分化出不可替代的那一簇。",
+          "punchline": "根多不等于吸水多，人脉广不等于有人帮。"
+        },
+        {
+          "id": "joke-345-3",
+          "article_id": "issue-345-3",
+          "category": "daily",
+          "category_label": "☕ 生活篇",
+          "mechanism": "KN1抑制、ZmLAX2/BA1激活miR394，经ZmLCR1调控腋生分生组织起始",
+          "title": "科研日常：你的课题启动，全靠KN1按住不该长的分生组织",
+          "body": "构建了72个库的mRNA-小RNA图谱，就为了看清腋生分生组织啥时候冒头。结论是：KN1负责踩刹车，ZmLAX2和BA1负责踩油门，两边拮抗着调miR394，再经ZmLCR1决定分生组织起不起。这不就是组会现场吗——导师（KN1）拼命抑制你乱开新方向，合作者（BA1）疯狂激活新idea，最后miR394在中间传话，ZmLCR1拍板：这个课题，起。",
+          "punchline": "课题能不能长出来，取决于谁在踩刹车谁在踩油门。"
+        }
+      ]
+    },
     {
       "issue_no": 344,
       "date": "2026-12-11",
-      "label": "第 344 期 · 今日推送",
+      "label": "第 344 期 · 昨日回顾",
       "theme": "每日新发现 · 覆盖 Molecular Plant, Nature Plants, PBJ",
       "articles": [
         {
@@ -427,7 +852,7 @@
     {
       "issue_no": 343,
       "date": "2026-12-10",
-      "label": "第 343 期 · 昨日回顾",
+      "label": "第 343 期 · 2026-12-10",
       "theme": "每日新发现 · 覆盖 NBT, Nature Plants, New Phytologist, The Plant Cell",
       "articles": [
         {

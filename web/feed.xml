@@ -5,7 +5,42 @@
     <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
     <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:10:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:23:49 +0000</lastBuildDate>
+    <item>
+      <title>[Nature Plants] 授粉时机调控让小麦孤雌生殖效率从8%跃升至54%：TaBBM1A可控双单倍体育种新路线</title>
+      <link>https://doi.org/10.1038/s41477-026-02477-4</link>
+      <guid isPermaLink="false">10.1038/s41477-026-02477-4</guid>
+      <description>在小麦卵细胞中异位表达TaBBM1A触发高效孤雌生殖，通过调控授粉时机将单倍体诱导率从8.38%提升至53.96%，且籽粒败育极少。 — 原文：Manipulating pollination timing modulates BABY BOOM-mediated parthenogenesis in wheat.</description>
+      <category>AI与智能育种</category>
+    </item>
+    <item>
+      <title>[Plant Physiology] GWAS解锁玉米种子根数调控新基因：ZmEXO70与扩张蛋白簇的功能分化</title>
+      <link>https://doi.org/10.1093/plphys/kiag911</link>
+      <guid isPermaLink="false">10.1093/plphys/kiag911</guid>
+      <description>全基因组关联分析定位20个玉米种子根数QTL，通过突变体和CRISPR验证ZmEXO70负调控种子根形成且不影响根系水力，并揭示扩张蛋白基因簇已发生功能分化。 — 原文：Genome-wide association study unveils members of multigene families controlling seminal root number in maize.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[Plant Comm] 玉米穗腋生分生组织时空起始新机制：KN1与ZmLAX2/BA1拮抗调控miR394的转录组-小RNA图谱解析</title>
+      <link>https://doi.org/10.1016/j.xplc.2026.102253</link>
+      <guid isPermaLink="false">10.1016/j.xplc.2026.102253</guid>
+      <description>构建玉米腋生组织72库mRNA-小RNA图谱，揭示KN1抑制、ZmLAX2/BA1激活miR394时空表达，经ZmLCR1调控腋生分生组织起始与穗发育。 — 原文：A transcriptome-small RNA atlas reveals stage-specific regulation of miR394 by KN1 and ZmLAX2-BA1 underlying spatiotemporal initiation of ear meristem in maize.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[The Plant Cell] 植物蛋白O-葡萄糖基化首获证实：AtPoGluT1鉴定与化学蛋白质组学全景绘制</title>
+      <link>https://doi.org/10.1093/plcell/koag384</link>
+      <guid isPermaLink="false">10.1093/plcell/koag384</guid>
+      <description>该研究首次在拟南芥中鉴定出植物蛋白O-葡萄糖基转移酶AtPoGluT1，并利用化学酶法标记与化学蛋白质组学绘制了数百个O-葡萄糖基化蛋白图谱，填补了植物糖生物学的重要空白。 — 原文：Protein O-Glucosylation in Plants: Identification of AtPoGluT1 and Chemoproteomic Profiling Its O-Glucoproteins in Arabidopsis.</description>
+      <category>AI与智能育种</category>
+    </item>
+    <item>
+      <title>[The Plant Cell] CPK28-ERF109-MYB15模块： chilling胁迫下根尖分生区细胞死亡与恢复的双相调控开关</title>
+      <link>https://doi.org/10.1093/plcell/koag386</link>
+      <guid isPermaLink="false">10.1093/plcell/koag386</guid>
+      <description>发现CPK28磷酸化ERF109促其降解以限制冷胁迫下根尖分生区细胞死亡，而胁迫解除后ERF109转而激活细胞周期基因CYCB1;1驱动分生区再激活，揭示同一转录因子在胁迫与恢复期的双相功能。 — 原文：ERF109 coordinates chilling-induced root meristem cell death and post-stress recovery.</description>
+      <category>合成生物学与代谢</category>
+    </item>
     <item>
       <title>[PBJ] HIR3-OLP9互作模块：玉米水稻广谱抗病新通路与分子育种框架</title>
       <link>https://doi.org/10.1111/pbi.70815</link>
