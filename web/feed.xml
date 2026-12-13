@@ -5,7 +5,42 @@
     <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
     <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:23:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:05:50 +0000</lastBuildDate>
+    <item>
+      <title>[The Plant Cell] 抗坏血酸不止是抗氧化剂：多组学揭示其作为代谢信号重塑拟南芥基因表达、翻译与DNA甲基化</title>
+      <link>https://doi.org/10.1093/plcell/koag388</link>
+      <guid isPermaLink="false">10.1093/plcell/koag388</guid>
+      <description>多组学分析表明抗坏血酸在拟南芥中作为代谢信号，调控转录、翻译、DNA甲基化与光合作用，并鉴定出甲硫氨酸合成酶1为其候选结合蛋白。 — 原文：A Systems Biology dissection of the Ascorbate-Mediated Response in Arabidopsis.</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[The Plant Cell] 番茄SlYABBY2b整合光温信号调控下胚轴伸长与产量</title>
+      <link>https://doi.org/10.1093/plcell/koag389</link>
+      <guid isPermaLink="false">10.1093/plcell/koag389</guid>
+      <description>番茄C2C2锌指蛋白SlYABBY2b作为光温信号枢纽，通过抑制SlDELLA调控下胚轴伸长，其突变产生半矮化并增产表型。 — 原文：The C2C2 zinc finger protein SlYABBY2b mediates photothermal signaling to control hypocotyl elongation and yield in tomato.</description>
+      <category>发育与高效再生</category>
+    </item>
+    <item>
+      <title>[JIPB] 植物细胞外囊泡：绿色纳米载体如何重塑作物保护与生产的可持续未来</title>
+      <link>https://doi.org/10.1111/jipb.70480</link>
+      <guid isPermaLink="false">10.1111/jipb.70480</guid>
+      <description>系统综述植物源囊泡样纳米颗粒（PDVLNs）作为天然脂质双层纳米载体，在核酸、农药、生物刺激素等活性物质递送中的生物学基础与农业应用前景。 — 原文：Plant extracellular vesicles: Green nanocarriers for sustainable crop protection and production.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[Molecular Plant] 线粒体新枢纽D3：破解水稻稻瘟病广谱抗性的代谢开关</title>
+      <link>https://doi.org/10.1016/j.molp.2026.12.004</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.12.004</guid>
+      <description>研究发现线粒体蛋白D3通过调控能量代谢与活性氧平衡，赋予水稻对稻瘟病的广谱抗性，为抗病育种提供新靶点。 — 原文：D3 takes a mitochondrial route to rice blast resistance.</description>
+      <category>抗逆与广谱免疫</category>
+    </item>
+    <item>
+      <title>[Molecular Plant] 突破表观遗传屏障：BABY BOOM介导的孤雌生殖效率提升新策略</title>
+      <link>https://doi.org/10.1016/j.molp.2026.12.005</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.12.005</guid>
+      <description>研究发现BABY BOOM介导的孤雌生殖受表观遗传屏障限制，通过靶向去甲基化或组蛋白修饰可显著提高单倍体诱导效率，为作物育种提供新路径。 — 原文：Overcoming the Epigenetic Barrier to BABY BOOM-mediated Parthenogenesis.</description>
+      <category>基因编辑与递送</category>
+    </item>
     <item>
       <title>[Nature Plants] 授粉时机调控让小麦孤雌生殖效率从8%跃升至54%：TaBBM1A可控双单倍体育种新路线</title>
       <link>https://doi.org/10.1038/s41477-026-02477-4</link>
