@@ -5,7 +5,42 @@
     <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
     <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 13 Dec 2026 10:05:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 10:53:51 +0000</lastBuildDate>
+    <item>
+      <title>[Molecular Plant] AI破解植物HAK转运蛋白ATP/ADP结合域，开启钾营养智能育种新范式</title>
+      <link>https://doi.org/10.1016/j.molp.2026.12.002</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.12.002</guid>
+      <description>利用AI结构预测与进化分析，首次在植物HAK钾转运蛋白中发现全新ATP/ADP结合域，揭示能量调控钾吸收的分子机制，为智能设计高钾效作物提供靶点。 — 原文：AI-guided discovery of a novel ATP/ADP binding domain in plant HAK transporters.</description>
+      <category>AI与智能育种</category>
+    </item>
+    <item>
+      <title>[Molecular Plant] 转录与转录后双重调控OsNHX2：液泡膜转运体掌控水稻细胞内K+积累以决定耐寒性</title>
+      <link>https://doi.org/10.1016/j.molp.2026.10.002</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.10.002</guid>
+      <description>该研究揭示水稻液泡膜Na+/H+反向转运体OsNHX2受转录与转录后双重调控，通过控制细胞内K+积累增强耐寒性，为耐寒水稻分子育种提供新靶点。 — 原文：Transcriptional and post-transcriptional regulation of OsNHX2 encoding a tonoplast-localized transporter controls intracellular K+ accumulation to regulate cold tolerance in rice</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[Molecular Plant] 番茄10基因硝酸盐转运蛋白簇TANG协同调控果实甜度与大小</title>
+      <link>https://doi.org/10.1016/j.molp.2026.09.004</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.09.004</guid>
+      <description>发现番茄10个硝酸盐转运蛋白基因组成的TANG基因簇，通过调控氮素分配同时决定果实糖分积累与体积，为高产优质番茄育种提供新靶点。 — 原文：The TANG cluster comprising 10 nitrate transporter genes controls fruit sweetness and size in tomato</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[Molecular Plant] SAPK10-RISBZ1-ABT轴驱动胚乳向胚ABA转运，破解水稻穗发芽抗性难题</title>
+      <link>https://doi.org/10.1016/j.molp.2026.09.017</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.09.017</guid>
+      <description>揭示水稻胚乳至胚的ABA转运新通路SAPK10-RISBZ1-ABT，通过增强胚中ABA积累显著提升穗发芽抗性，为抗穗发芽育种提供新靶点。 — 原文：An SAPK10-RISBZ1-ABT axis promotes endosperm-to-embryo ABA transport to enhance pre-harvest sprouting tolerance in rice</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[Molecular Plant] 水稻几丁质免疫信号新枢纽：OsCERK1招募RLCK185激活MAPK级联反应</title>
+      <link>https://doi.org/10.1016/j.molp.2026.10.015</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.10.015</guid>
+      <description>该研究鉴定出水稻受体样胞质激酶RLCK185是OsCERK1介导几丁质感知与免疫信号转导的关键下游元件，揭示了水稻模式触发免疫中MAPK级联激活的分子机制。 — 原文：OsCERK1-Mediated Chitin Perception and Immune Signaling Requires Receptor-like Cytoplasmic Kinase 185 to Activate an MAPK Cascade in Rice.</description>
+      <category>基因编辑与递送</category>
+    </item>
     <item>
       <title>[The Plant Cell] 抗坏血酸不止是抗氧化剂：多组学揭示其作为代谢信号重塑拟南芥基因表达、翻译与DNA甲基化</title>
       <link>https://doi.org/10.1093/plcell/koag388</link>
@@ -313,48 +348,6 @@
       <guid isPermaLink="false">10.1111/nph.71272</guid>
       <description>首次在主粮作物水稻中系统证实纯 AI 生成的新型核酸酶 OpenCRISPR-1 兼具高效敲除、碱基编辑与引导编辑全能活性。 — 原文：AI-designed OpenCRISPR-1 performs robust knockout, base editing, and prime editing in rice</description>
       <category>AI与智能育种</category>
-    </item>
-    <item>
-      <title>[NBT] NBT 新工具：PIVOT 单细胞高通量筛选平台，一张烟草叶片即可解码植物高度冗余信号网络</title>
-      <link>https://doi.org/10.1038/s41587-026-03094-4</link>
-      <guid isPermaLink="false">10.1038/s41587-026-03094-4</guid>
-      <description>巧用病毒超感染排斥效应确保单细胞仅表达单个文库基因，结合细胞表面工程表型标签快速分选，把数年的整株筛选浓缩到一片叶子里。 — 原文：A single-cell screening platform accelerates functional genetics in plants</description>
-      <category>AI与智能育种</category>
-    </item>
-    <item>
-      <title>[NBT] 不降产的三界广谱抗病！定向改造免疫受体 RLP23 C 端，跨物种赋能番茄、水稻与杨树</title>
-      <link>https://doi.org/10.1038/s41587-025-02858-8</link>
-      <guid isPermaLink="false">10.1038/s41587-025-02858-8</guid>
-      <description>破解植物表面模式识别受体（PRR）跨物种异源表达兼容性密码，改造 RLP23 C 端即赋予多种作物对细菌、真菌和卵菌的广谱稳产抗病。 — 原文：Engineered pattern recognition receptors enhance broad-spectrum plant resistance</description>
-      <category>抗逆与广谱免疫</category>
-    </item>
-    <item>
-      <title>[PBJ] 烟草叶片变身“抗癌药工厂”！定向进化紫杉醇乙酰转移酶 ICM9-6 活性暴增 16.4 倍</title>
-      <link>https://doi.org/10.1111/pbi.70566</link>
-      <guid isPermaLink="false">10.1111/pbi.70566</guid>
-      <description>虚拟设计叠加定向进化获得高活性突变酶 ICM9-6，在本氏烟底盘耦合真菌糖苷水解酶高效转化非天然底物，刷新植物合成紫杉醇产量纪录。 — 原文：Engineering of 10-Deacetylbaccatin III-10-β-O-Acetyltransferase From Taxus Species for Efficient Acetylating Non-Natural Substrates Into Taxol in Nicotiana benthamiana</description>
-      <category>合成生物学与代谢</category>
-    </item>
-    <item>
-      <title>[Plant Physiology] 9 周拿下可遗传大豆编辑株！WUS2 + IPT 发育调控因子实现无激素、免筛选直接诱导成芽</title>
-      <link>https://doi.org/10.1093/plphys/kiaf640</link>
-      <guid isPermaLink="false">10.1093/plphys/kiaf640</guid>
-      <description>在生长中的大豆植株共表达 WUS2 与 IPT 直接从头诱导再生芽，无需外源激素与抗生素筛选，转化率最高 22.3%，可遗传编辑率达 20%。 — 原文：Developmental regulators enable rapid and efficient soybean transformation and CRISPR-mediated genome editing</description>
-      <category>发育与高效再生</category>
-    </item>
-    <item>
-      <title>[Plant Physiology] 让任意草莓实现“四季开花结果”！CRISPR 精准敲除四套亚基因组 TFL1 重现持续开花性状</title>
-      <link>https://doi.org/10.1093/plphys/kiag684</link>
-      <guid isPermaLink="false">10.1093/plphys/kiag684</guid>
-      <description>通过单倍型基因组与 k-mer GWAS 解析八倍体草莓四季开花位点机制，证实敲除全部 4 套亚基因组 TFL1 即可将季节性品种一键改造为长日照四季草莓。 — 原文：CRISPR editing of TERMINAL FLOWER 1 recapitulates perpetual flowering in strawberry, mimicking repression by the PERPETUAL FLOWERING locus</description>
-      <category>从头驯化与产量</category>
-    </item>
-    <item>
-      <title>[Nature Plants] CRISPR 多基因叠加从头驯化冬季新作物菥蓂，打造“两年三熟”低碳航空燃料油料底盘</title>
-      <link>https://doi.org/10.1038/s41477-025-02202-7</link>
-      <guid isPermaLink="false">10.1038/s41477-025-02202-7</guid>
-      <description>通过 CRISPR 精准叠加 MYB28/MYC3/TT8 等关键驯化基因突变，把耐寒野生草本菥蓂改造成“双低”高产冬季油料作物，且不影响主粮轮作。 — 原文：Creating a new oilseed crop, pennycress, by combining key domestication traits using CRISPR genome editing</description>
-      <category>从头驯化与产量</category>
     </item>
   </channel>
 </rss>

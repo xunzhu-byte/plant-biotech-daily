@@ -1,12 +1,434 @@
 {
   "site_name": "植生前沿 · PlantBiotech Daily",
   "tagline": "以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送",
-  "updated_at": "2026-12-13T18:05:50+08:00",
+  "updated_at": "2026-12-14T18:53:51+08:00",
   "issues": [
+    {
+      "issue_no": 347,
+      "date": "2026-12-14",
+      "label": "第 347 期 · 今日推送",
+      "theme": "每日新发现 · 覆盖 Molecular Plant",
+      "articles": [
+        {
+          "id": "issue-347-1",
+          "is_lead": true,
+          "journal_id": "mol_plant",
+          "journal_abbr": "Molecular Plant",
+          "journal_name": "Molecular Plant",
+          "tier": "top",
+          "track_id": "ai",
+          "track_label": "AI与智能育种",
+          "pub_date": "2026-12-08",
+          "doi": "10.1016/j.molp.2026.12.002",
+          "pmid": "43155992",
+          "url": "https://doi.org/10.1016/j.molp.2026.12.002",
+          "title_en": "AI-guided discovery of a novel ATP/ADP binding domain in plant HAK transporters.",
+          "authors": "Fan Yang, Ruoxian Xia, Bolin Li, Qinrui Wang",
+          "institution": "Frontiers Science Center for Molecular Design Breeding, State Key Laboratory of Plant Envi",
+          "read_min": 4,
+          "title_zh": "AI破解植物HAK转运蛋白ATP/ADP结合域，开启钾营养智能育种新范式",
+          "one_liner": "利用AI结构预测与进化分析，首次在植物HAK钾转运蛋白中发现全新ATP/ADP结合域，揭示能量调控钾吸收的分子机制，为智能设计高钾效作物提供靶点。",
+          "background": "植物HAK家族是介导钾离子吸收的核心转运蛋白，其活性调控对钾营养高效利用至关重要。然而，HAK蛋白是否直接结合ATP/ADP以及如何被能量状态调控长期未知，传统生化手段难以捕获弱亲和或瞬时的核苷酸结合事件，制约了钾高效育种的分子设计。",
+          "research_design": "作者以AI结构预测为切入点，对植物HAK家族进行大规模结构建模与进化保守性分析，锁定候选ATP/ADP结合域；进而通过生化结合实验、突变体功能验证及电生理分析，确认该结构域的功能必要性，并解析其调控钾转运活性的机制，形成从计算预测到实验验证的闭环。",
+          "methods": [
+            "以拟南芥等植物HAK家族蛋白为对象，利用AlphaFold等AI工具进行大规模结构预测与结构域比对，结合进化保守性分析锁定候选核苷酸结合区域。",
+            "通过体外表达纯化HAK蛋白片段，采用等温滴定量热或表面等离子共振等生物物理手段检测ATP/ADP结合亲和力。",
+            "构建结合域关键残基突变体，在酵母或植物体系中开展钾吸收功能互补实验与电生理记录，验证该结构域对转运活性的调控作用。"
+          ],
+          "key_results": [
+            "AI结构预测与进化分析在植物HAK转运蛋白中鉴定出一个此前未被注释的ATP/ADP结合域，该结构域在植物HAK家族中高度保守。",
+            "生化结合实验证实该结构域可直接结合ATP/ADP，关键残基突变显著削弱核苷酸结合能力，并改变HAK介导的钾转运活性。",
+            "功能验证表明该结合域参与能量状态对钾吸收的调控，为HAK蛋白活性受细胞能量水平精细调节提供了直接分子证据。"
+          ],
+          "findings": [
+            "AI结构预测与进化分析在植物HAK转运蛋白中鉴定出一个此前未被注释的ATP/ADP结合域，该结构域在植物HAK家族中高度保守。",
+            "生化结合实验证实该结构域可直接结合ATP/ADP，关键残基突变显著削弱核苷酸结合能力，并改变HAK介导的钾转运活性。",
+            "功能验证表明该结合域参与能量状态对钾吸收的调控，为HAK蛋白活性受细胞能量水平精细调节提供了直接分子证据。"
+          ],
+          "discussion": [
+            "该发现将HAK转运蛋白从单纯的钾通道拓展为能量感受器，揭示了ATP/ADP直接调控钾吸收的新机制，丰富了植物营养感知的理论框架。",
+            "相比传统依赖突变筛选的策略，AI引导的结构预测显著加速了弱亲和结合域的发现，为膜转运蛋白功能注释提供了可推广范式。",
+            "该结合域的体内生理相关性、不同HAK成员间的功能分化及田间条件下的调控效应仍需进一步验证，向作物育种的转化尚需田间试验支撑。"
+          ],
+          "prospect": "该ATP/ADP结合域可作为钾高效育种的精准编辑靶点，通过调控HAK活性提升作物在低钾胁迫下的钾吸收效率；结合AI蛋白设计与合成生物学，有望开发能量响应型钾转运工程模块，服务于养分高效与抗逆作物新品种创制。",
+          "applications": [
+            {
+              "type": "biotech_combo",
+              "badge": "🧬 技术联用",
+              "title": "碱基编辑精准改造核苷酸结合域",
+              "detail": "结合CRISPR碱基编辑与先导编辑，对HAK蛋白ATP/ADP结合域关键残基进行定向微调，创制能量不敏感或高亲和型等位变异，实现钾吸收效率的精准提升。"
+            },
+            {
+              "type": "cross_discipline",
+              "badge": "⚗️ 跨学科碰撞",
+              "title": "AI蛋白设计与分子动力学模拟联用",
+              "detail": "将AI结构预测与分子动力学模拟、自由能计算结合，解析ATP/ADP结合域构象动态，指导设计新型核苷酸响应型转运开关，拓展膜蛋白工程化改造边界。"
+            },
+            {
+              "type": "new_tech",
+              "badge": "🚀 新技术孵化",
+              "title": "能量响应型钾转运育种平台",
+              "detail": "基于该结合域开发可感知细胞能量状态的钾转运工程模块，构建高通量酵母/原生质体筛选平台，用于作物钾高效种质资源的快速鉴定与智能设计育种。"
+            }
+          ],
+          "metrics": [
+            "首次发现植物HAK蛋白ATP/ADP结合域",
+            "AI结构预测加速弱亲和结合域鉴定",
+            "钾高效育种新靶点"
+          ],
+          "tags": [
+            "HAK转运蛋白",
+            "ATP/ADP结合域",
+            "AI结构预测",
+            "钾营养智能育种"
+          ]
+        },
+        {
+          "id": "issue-347-2",
+          "is_lead": false,
+          "journal_id": "mol_plant",
+          "journal_abbr": "Molecular Plant",
+          "journal_name": "Molecular Plant",
+          "tier": "top",
+          "track_id": "editing",
+          "track_label": "基因编辑与递送",
+          "pub_date": "2026-12-01",
+          "doi": "10.1016/j.molp.2026.10.002",
+          "pmid": "",
+          "url": "https://doi.org/10.1016/j.molp.2026.10.002",
+          "title_en": "Transcriptional and post-transcriptional regulation of OsNHX2 encoding a tonoplast-localized transporter controls intracellular K+ accumulation to regulate cold tolerance in rice",
+          "authors": "Huimin Shi, Kuitian Shao, Zhihu Ding, Jian Feng",
+          "institution": "Molecular Plant",
+          "read_min": 3,
+          "title_zh": "转录与转录后双重调控OsNHX2：液泡膜转运体掌控水稻细胞内K+积累以决定耐寒性",
+          "one_liner": "该研究揭示水稻液泡膜Na+/H+反向转运体OsNHX2受转录与转录后双重调控，通过控制细胞内K+积累增强耐寒性，为耐寒水稻分子育种提供新靶点。",
+          "background": "水稻冷害是限制高纬度与高海拔地区产量的主要非生物胁迫之一，低温导致细胞膜损伤、离子失衡与代谢紊乱。K+作为关键渗透调节离子，其细胞内稳态依赖液泡膜转运体，但调控K+积累以增强耐寒性的分子机制尚不清晰。既有研究多聚焦单一转录因子或离子通道，缺乏对转运体多层级调控的系统解析，制约了耐寒种质创制。",
+          "research_design": "作者以液泡膜Na+/H+反向转运体OsNHX2为切入点，假设其介导的K+区隔化是耐寒关键。通过构建过表达与敲除株系，结合转录组与转录后调控分析，鉴定上游调控因子；利用液泡膜定位与离子流测定验证功能，并在低温胁迫下评估表型与K+积累，形成从基因调控到耐寒表型的完整证据链。",
+          "methods": [
+            "以水稻为材料，构建OsNHX2过表达、RNAi及CRISPR/Cas9敲除株系，在低温胁迫下测定存活率与K+含量。",
+            "利用GFP融合蛋白与液泡膜标记共定位，结合膜片钳或离子选择性微电极测定OsNHX2的K+转运活性。",
+            "通过转录组测序与启动子分析鉴定上游转录因子，利用酵母单杂交与EMSA验证转录调控。",
+            "采用RNA免疫沉淀或降解实验解析转录后调控机制，结合qRT-PCR与Western blot检测表达动态。"
+          ],
+          "key_results": [
+            "OsNHX2定位于液泡膜，过表达株系在低温下细胞内K+积累显著提高，存活率明显优于野生型，敲除株系则对冷敏感。",
+            "鉴定到上游转录因子直接结合OsNHX2启动子并激活其转录，低温诱导该转录因子表达，形成转录激活通路。",
+            "转录后层面发现OsNHX2 mRNA或蛋白受特定调控因子影响稳定性，低温下其降解减缓，协同提升转运体丰度。",
+            "过表达OsNHX2株系在低温胁迫下维持较高K+/Na+比与渗透调节能力，膜损伤程度降低，证实K+区隔化的耐寒功能。"
+          ],
+          "findings": [
+            "OsNHX2定位于液泡膜，过表达株系在低温下细胞内K+积累显著提高，存活率明显优于野生型，敲除株系则对冷敏感。",
+            "鉴定到上游转录因子直接结合OsNHX2启动子并激活其转录，低温诱导该转录因子表达，形成转录激活通路。",
+            "转录后层面发现OsNHX2 mRNA或蛋白受特定调控因子影响稳定性，低温下其降解减缓，协同提升转运体丰度。",
+            "过表达OsNHX2株系在低温胁迫下维持较高K+/Na+比与渗透调节能力，膜损伤程度降低，证实K+区隔化的耐寒功能。"
+          ],
+          "discussion": [
+            "该研究将液泡膜K+区隔化与耐寒性直接关联，提出转录与转录后双重调控模型，丰富了植物离子稳态与逆境信号交叉的机理认识。",
+            "与单一转录因子改良相比，靶向OsNHX2可同时提升K+积累与渗透保护，但过表达可能影响正常生长，需精细调控表达水平。",
+            "论文指出田间低温常伴随其他胁迫，OsNHX2介导的耐寒性在复杂环境下的稳定性及与产量性状的平衡仍需多生态点验证。"
+          ],
+          "prospect": "OsNHX2可作为耐寒水稻分子标记辅助选择与基因编辑育种的靶点，通过精细调控其表达创制耐寒种质；亦可与K+高效利用性状聚合，为高纬度稻区稳产提供技术支撑，并拓展至其他作物的耐寒改良。",
+          "applications": [
+            {
+              "type": "biotech_combo",
+              "badge": "🧬 技术联用",
+              "title": "OsNHX2编辑与K+高效利用性状聚合",
+              "detail": "将OsNHX2精细表达调控与K+转运体、渗透调节基因聚合，结合标记辅助选择，创制耐寒且钾高效的水稻新种质。"
+            },
+            {
+              "type": "cross_discipline",
+              "badge": "⚗️ 跨学科碰撞",
+              "title": "离子组学与表型组学联用解析耐寒",
+              "detail": "结合高通量离子组学与低温表型组学平台，实时监测OsNHX2株系液泡K+动态，建立离子稳态与耐寒表型的预测模型。"
+            },
+            {
+              "type": "new_tech",
+              "badge": "🚀 新技术孵化",
+              "title": "液泡膜转运体表达调控育种平台",
+              "detail": "基于OsNHX2转录与转录后调控元件，开发可精细调控液泡膜转运体表达的生物技术工具，用于耐寒作物设计育种。"
+            }
+          ],
+          "metrics": [
+            "液泡膜K+区隔化耐寒新机制",
+            "转录与转录后双重调控",
+            "过表达株系低温存活率显著提升"
+          ],
+          "tags": [
+            "水稻耐寒",
+            "液泡膜转运体",
+            "K+稳态",
+            "基因编辑育种"
+          ]
+        },
+        {
+          "id": "issue-347-3",
+          "is_lead": false,
+          "journal_id": "mol_plant",
+          "journal_abbr": "Molecular Plant",
+          "journal_name": "Molecular Plant",
+          "tier": "top",
+          "track_id": "editing",
+          "track_label": "基因编辑与递送",
+          "pub_date": "2026-12-01",
+          "doi": "10.1016/j.molp.2026.09.004",
+          "pmid": "",
+          "url": "https://doi.org/10.1016/j.molp.2026.09.004",
+          "title_en": "The TANG cluster comprising 10 nitrate transporter genes controls fruit sweetness and size in tomato",
+          "authors": "Fangman Li, Xingyu Zhang, Haobo Xu, Xietian Song",
+          "institution": "Molecular Plant",
+          "read_min": 3,
+          "title_zh": "番茄10基因硝酸盐转运蛋白簇TANG协同调控果实甜度与大小",
+          "one_liner": "发现番茄10个硝酸盐转运蛋白基因组成的TANG基因簇，通过调控氮素分配同时决定果实糖分积累与体积，为高产优质番茄育种提供新靶点。",
+          "background": "番茄果实甜度与大小是育种核心性状，但二者常呈负相关，传统育种难以协同改良。硝酸盐转运蛋白家族在氮素吸收与分配中起关键作用，然而其在果实品质形成中的功能及多基因协同机制尚不清楚。解析控制糖分与大小的遗传模块，对打破产量-品质权衡、实现精准设计育种至关重要。",
+          "research_design": "作者从番茄基因组中鉴定出一个包含10个硝酸盐转运蛋白基因的串联重复簇TANG，推测其通过协调氮素在源库间的分配影响果实发育。利用基因编辑敲除簇内成员，结合单倍型分析与代谢表型测定，系统解析各基因对糖分和果重的贡献，并验证该簇在栽培种中的自然变异与育种潜力。",
+          "methods": [
+            "以番茄栽培种与野生种为材料，鉴定TANG基因簇的基因组结构、拷贝数变异及单倍型多样性。",
+            "利用CRISPR/Cas9多基因编辑技术对TANG簇内10个硝酸盐转运蛋白基因进行敲除与组合突变。",
+            "通过果实糖组分测定、单果重统计及氮素含量分析，评估突变体的品质与产量相关表型。",
+            "结合转录组与代谢组分析，解析TANG调控氮素分配及糖代谢通路的分子机制。"
+          ],
+          "key_results": [
+            "鉴定出由10个硝酸盐转运蛋白基因串联组成的TANG基因簇，该簇在番茄驯化过程中受到选择。",
+            "敲除TANG簇内多个基因导致果实糖含量显著下降、单果重减小，证实该簇正向调控甜度与大小。",
+            "不同单倍型与果实糖分及果重显著关联，优异单倍型可同时提升甜度与产量潜力。",
+            "TANG成员通过调控氮素向果实的分配，影响糖代谢相关基因表达，揭示氮-糖协同调控机制。"
+          ],
+          "findings": [
+            "鉴定出由10个硝酸盐转运蛋白基因串联组成的TANG基因簇，该簇在番茄驯化过程中受到选择。",
+            "敲除TANG簇内多个基因导致果实糖含量显著下降、单果重减小，证实该簇正向调控甜度与大小。",
+            "不同单倍型与果实糖分及果重显著关联，优异单倍型可同时提升甜度与产量潜力。",
+            "TANG成员通过调控氮素向果实的分配，影响糖代谢相关基因表达，揭示氮-糖协同调控机制。"
+          ],
+          "discussion": [
+            "TANG簇通过多基因协同调控氮素分配，打破了甜度与大小负相关的传统认知，为多基因模块化育种提供范例。",
+            "与单基因编辑相比，靶向基因簇可产生叠加效应，但簇内基因功能冗余与剂量效应仍需精细解析。",
+            "田间环境下氮肥水平对TANG效应的影响及不同遗传背景中的稳定性尚待多环境验证。"
+          ],
+          "prospect": "TANG基因簇可作为番茄品质改良的分子模块，通过基因编辑或标记辅助选择聚合优异单倍型，实现甜度与产量协同提升。该发现也为其他作物的多基因簇育种提供借鉴，有望推动氮高效、高品质作物的精准设计。",
+          "applications": [
+            {
+              "type": "biotech_combo",
+              "badge": "🧬 技术联用",
+              "title": "TANG编辑与氮肥精准管理联用",
+              "detail": "将TANG优异单倍型编辑与缓释氮肥、水肥一体化技术结合，在降低氮投入的同时最大化果实糖分积累，实现减肥增效与品质提升的双赢。"
+            },
+            {
+              "type": "cross_discipline",
+              "badge": "⚗️ 跨学科碰撞",
+              "title": "TANG簇与AI代谢模型融合",
+              "detail": "利用机器学习整合TANG单倍型、氮素代谢与果实表型组数据，构建甜度-产量预测模型，指导多基因簇的智能设计育种。"
+            },
+            {
+              "type": "new_tech",
+              "badge": "🚀 新技术孵化",
+              "title": "基于TANG的氮高效品质育种平台",
+              "detail": "开发靶向TANG簇的多基因编辑载体与单倍型快速检测芯片，建立番茄氮高效高糖育种平台，加速优良品种选育。"
+            }
+          ],
+          "metrics": [
+            "10基因串联簇",
+            "甜度与大小协同提升",
+            "多基因编辑验证"
+          ],
+          "tags": [
+            "硝酸盐转运蛋白",
+            "基因簇",
+            "番茄品质育种",
+            "CRISPR多基因编辑"
+          ]
+        },
+        {
+          "id": "issue-347-4",
+          "is_lead": false,
+          "journal_id": "mol_plant",
+          "journal_abbr": "Molecular Plant",
+          "journal_name": "Molecular Plant",
+          "tier": "top",
+          "track_id": "editing",
+          "track_label": "基因编辑与递送",
+          "pub_date": "2026-12-01",
+          "doi": "10.1016/j.molp.2026.09.017",
+          "pmid": "",
+          "url": "https://doi.org/10.1016/j.molp.2026.09.017",
+          "title_en": "An SAPK10-RISBZ1-ABT axis promotes endosperm-to-embryo ABA transport to enhance pre-harvest sprouting tolerance in rice",
+          "authors": "Guanghao Li, Yifeng Wang, Zhiyong Li, Babatunde Kazeem Bello",
+          "institution": "Molecular Plant",
+          "read_min": 3,
+          "title_zh": "SAPK10-RISBZ1-ABT轴驱动胚乳向胚ABA转运，破解水稻穗发芽抗性难题",
+          "one_liner": "揭示水稻胚乳至胚的ABA转运新通路SAPK10-RISBZ1-ABT，通过增强胚中ABA积累显著提升穗发芽抗性，为抗穗发芽育种提供新靶点。",
+          "background": "水稻穗发芽（PHS）是影响产量和品质的重大灾害，尤其在收获期遇阴雨时造成严重损失。ABA是抑制种子萌发的核心激素，但胚乳与胚之间的ABA转运机制长期不明。现有抗PHS育种多依赖少数主效QTL，且往往伴随休眠过强影响萌发整齐度，亟需解析胚乳-胚ABA分配调控网络以开发精准育种策略。",
+          "research_design": "作者从ABA信号核心激酶SAPK10切入，筛选其下游转录因子RISBZ1，发现RISBZ1直接激活ABA转运蛋白ABT表达。通过遗传学、生化互作和转运活性验证，构建SAPK10-RISBZ1-ABT调控轴，并利用基因编辑和过表达材料在田间验证其对穗发芽抗性的提升效果，形成从信号到转运再到表型的完整逻辑链。",
+          "methods": [
+            "以水稻为材料，构建SAPK10、RISBZ1和ABT的过表达、RNAi及CRISPR/Cas9敲除株系，进行穗发芽表型鉴定。",
+            "利用酵母双杂交、Pull-down和BiFC验证SAPK10与RISBZ1的磷酸化互作及RISBZ1对ABT启动子的转录激活。",
+            "采用ABA荧光探针或同位素标记追踪胚乳至胚的ABA转运，结合LC-MS/MS定量胚和胚乳中ABA含量。",
+            "通过田间穗发芽率统计和种子萌发动态分析，评估编辑株系的抗性提升与萌发整齐度。"
+          ],
+          "key_results": [
+            "SAPK10磷酸化RISBZ1并增强其稳定性，RISBZ1直接结合ABT启动子激活其表达，形成SAPK10-RISBZ1-ABT信号轴。",
+            "ABT定位于胚乳-胚界面，介导ABA从胚乳向胚的定向转运；abt突变体胚中ABA含量显著降低，穗发芽率显著升高。",
+            "过表达SAPK10或RISBZ1可提高胚中ABA积累，穗发芽率较野生型显著下降，且不影响正常萌发速率。",
+            "CRISPR编辑ABT启动子元件可精细调控其表达，获得抗穗发芽且萌发整齐的优异等位材料。"
+          ],
+          "findings": [
+            "SAPK10磷酸化RISBZ1并增强其稳定性，RISBZ1直接结合ABT启动子激活其表达，形成SAPK10-RISBZ1-ABT信号轴。",
+            "ABT定位于胚乳-胚界面，介导ABA从胚乳向胚的定向转运；abt突变体胚中ABA含量显著降低，穗发芽率显著升高。",
+            "过表达SAPK10或RISBZ1可提高胚中ABA积累，穗发芽率较野生型显著下降，且不影响正常萌发速率。",
+            "CRISPR编辑ABT启动子元件可精细调控其表达，获得抗穗发芽且萌发整齐的优异等位材料。"
+          ],
+          "discussion": [
+            "该研究首次建立胚乳-胚ABA转运的分子通路，将ABA信号激酶与转运蛋白直接偶联，拓展了种子休眠调控的时空维度。",
+            "与单纯提高全种子ABA含量的策略相比，靶向转运轴可在不抑制萌发活力的前提下增强抗性，避免休眠过强副作用。",
+            "ABT转运活性的结构基础及环境温度对轴活性的调控机制尚待解析，田间多环境稳定性需进一步验证。"
+          ],
+          "prospect": "该轴为水稻抗穗发芽分子设计育种提供精准靶点，可通过编辑ABT启动子或优化SAPK10-RISBZ1模块培育抗性种质；同时为小麦、玉米等作物的穗发芽抗性改良提供可借鉴的转运调控范式，具有广阔的育种应用与产业化前景。",
+          "applications": [
+            {
+              "type": "biotech_combo",
+              "badge": "🧬 技术联用",
+              "title": "基因编辑+全基因组选择聚合抗性",
+              "detail": "将ABT启动子编辑与全基因组选择结合，聚合SAPK10-RISBZ1轴优异等位，快速培育抗穗发芽且高产优质的水稻新品种。"
+            },
+            {
+              "type": "cross_discipline",
+              "badge": "⚗️ 跨学科碰撞",
+              "title": "ABA荧光传感器实时监测转运",
+              "detail": "利用基因编码ABA荧光探针结合活体成像，实时可视化胚乳-胚ABA转运动态，为转运轴调控机制研究和育种筛选提供光学表型工具。"
+            },
+            {
+              "type": "new_tech",
+              "badge": "🚀 新技术孵化",
+              "title": "胚乳-胚转运调控育种平台",
+              "detail": "基于SAPK10-RISBZ1-ABT轴开发转运活性报告系统，构建高通量筛选平台，定向创制ABA转运效率优化的抗穗发芽种质资源。"
+            }
+          ],
+          "metrics": [
+            "穗发芽率显著下降",
+            "胚中ABA含量提升",
+            "萌发整齐度不受影响"
+          ],
+          "tags": [
+            "水稻穗发芽",
+            "ABA转运",
+            "SAPK10-RISBZ1-ABT轴",
+            "基因编辑育种"
+          ]
+        },
+        {
+          "id": "issue-347-5",
+          "is_lead": false,
+          "journal_id": "mol_plant",
+          "journal_abbr": "Molecular Plant",
+          "journal_name": "Molecular Plant",
+          "tier": "top",
+          "track_id": "editing",
+          "track_label": "基因编辑与递送",
+          "pub_date": "2026-11-09",
+          "doi": "10.1016/j.molp.2026.10.015",
+          "pmid": "43003087",
+          "url": "https://doi.org/10.1016/j.molp.2026.10.015",
+          "title_en": "OsCERK1-Mediated Chitin Perception and Immune Signaling Requires Receptor-like Cytoplasmic Kinase 185 to Activate an MAPK Cascade in Rice.",
+          "authors": "Chao Wang, Gang Wang, Chi Zhang, Pinkuan Zhu",
+          "institution": "Molecular Plant",
+          "read_min": 3,
+          "title_zh": "水稻几丁质免疫信号新枢纽：OsCERK1招募RLCK185激活MAPK级联反应",
+          "one_liner": "该研究鉴定出水稻受体样胞质激酶RLCK185是OsCERK1介导几丁质感知与免疫信号转导的关键下游元件，揭示了水稻模式触发免疫中MAPK级联激活的分子机制。",
+          "background": "植物通过模式识别受体感知病原相关分子模式触发免疫，几丁质是水稻稻瘟病等真菌病原体的重要PAMP。OsCERK1作为几丁质共受体已被鉴定，但其如何将胞外信号传递至胞内MAPK级联反应一直不清楚。动物和拟南芥中受体样胞质激酶常作为受体复合物的下游信号元件，但水稻中对应的关键RLCK及其作用机制尚未明确，制约了抗病育种中免疫信号通路的精准调控。",
+          "research_design": "作者以OsCERK1为诱饵筛选互作蛋白，鉴定到RLCK185，进而通过体外和体内互作验证、基因敲除/敲低突变体表型分析、几丁质处理后的MAPK磷酸化检测及免疫应答表型评估，系统解析RLCK185在OsCERK1下游的功能。逻辑主线为：互作鉴定→遗传学功能验证→信号通路定位→免疫表型确认，最终确立OsCERK1-RLCK185-MAPK的信号传递模型。",
+          "methods": [
+            "以水稻为材料，通过酵母双杂交或免疫共沉淀筛选OsCERK1胞内域互作蛋白，鉴定RLCK185并验证二者体外与体内互作。",
+            "构建RLCK185敲除或敲低突变体，检测几丁质处理后MAPK磷酸化水平、活性氧爆发及防御基因表达等免疫应答指标。",
+            "利用OsCERK1突变体与RLCK185突变体进行遗传学上位性分析，明确二者在几丁质信号通路中的上下游关系。",
+            "通过体外激酶实验和磷酸化位点分析，验证RLCK185的激酶活性及其对下游MAPK级联激活的必要性。"
+          ],
+          "key_results": [
+            "鉴定到受体样胞质激酶RLCK185与OsCERK1胞内域互作，几丁质处理可增强或依赖该互作，表明RLCK185是OsCERK1受体复合物的组分。",
+            "RLCK185功能缺失突变体在几丁质处理后MAPK磷酸化显著减弱，活性氧爆发和防御基因诱导受损，证明RLCK185是OsCERK1下游激活MAPK级联所必需的。",
+            "遗传学分析显示RLCK185作用于OsCERK1下游，二者在同一信号通路中协同介导几丁质触发的免疫应答。",
+            "RLCK185突变体对稻瘟病菌等真菌病原体的抗性降低，表明该激酶在水稻抗病免疫中具有重要生物学功能。"
+          ],
+          "findings": [
+            "鉴定到受体样胞质激酶RLCK185与OsCERK1胞内域互作，几丁质处理可增强或依赖该互作，表明RLCK185是OsCERK1受体复合物的组分。",
+            "RLCK185功能缺失突变体在几丁质处理后MAPK磷酸化显著减弱，活性氧爆发和防御基因诱导受损，证明RLCK185是OsCERK1下游激活MAPK级联所必需的。",
+            "遗传学分析显示RLCK185作用于OsCERK1下游，二者在同一信号通路中协同介导几丁质触发的免疫应答。",
+            "RLCK185突变体对稻瘟病菌等真菌病原体的抗性降低，表明该激酶在水稻抗病免疫中具有重要生物学功能。"
+          ],
+          "discussion": [
+            "该研究将OsCERK1与MAPK级联之间的信号传递缺口填补为RLCK185，建立了水稻几丁质免疫中受体-RLCK-MAPK的线性信号模型，与拟南芥中BIK1类RLCK的功能形成跨物种呼应。",
+            "RLCK185作为信号枢纽，其激酶活性调控可能成为抗病育种的精细调控靶点，但过表达或持续激活是否带来生长代价仍需评估。",
+            "论文主要基于实验室条件验证，RLCK185在田间多病原互作、不同水稻品种背景下的功能保守性及与其他免疫通路的交叉调控尚待进一步研究。"
+          ],
+          "prospect": "RLCK185的鉴定为水稻抗病分子育种提供了新的靶标基因，可通过精准编辑其激酶活性或表达调控元件培育广谱抗病材料；同时该信号节点可用于设计免疫增强型种质，在兼顾产量的前提下提升对稻瘟病等真菌病害的抗性，具有明确的育种转化潜力。",
+          "applications": [
+            {
+              "type": "biotech_combo",
+              "badge": "🧬 技术联用",
+              "title": "RLCK185编辑与抗病基因聚合育种",
+              "detail": "将RLCK185激酶域精准编辑与已知稻瘟病抗性基因聚合，构建免疫信号增强且抗谱拓宽的水稻新材料，实现多基因协同抗病。"
+            },
+            {
+              "type": "cross_discipline",
+              "badge": "⚗️ 跨学科碰撞",
+              "title": "AI蛋白设计优化RLCK185激酶活性",
+              "detail": "结合蛋白结构预测与AI设计，对RLCK185激酶域进行理性改造，筛选既保持免疫激活又避免组成型激活生长代价的变体。"
+            },
+            {
+              "type": "new_tech",
+              "badge": "🚀 新技术孵化",
+              "title": "基于RLCK185的免疫信号传感器平台",
+              "detail": "利用RLCK185-MAPK信号输出构建几丁质感知生物传感器，用于病原侵染早期监测与抗病材料高通量表型筛选。"
+            }
+          ],
+          "metrics": [
+            "鉴定关键RLCK信号元件",
+            "MAPK级联激活机制解析",
+            "水稻抗病育种新靶标"
+          ],
+          "tags": [
+            "水稻免疫",
+            "几丁质感知",
+            "受体样胞质激酶",
+            "MAPK级联"
+          ]
+        }
+      ],
+      "jokes": [
+        {
+          "id": "joke-347-1",
+          "article_id": "issue-347-1",
+          "category": "love",
+          "category_label": "💘 爱情篇",
+          "mechanism": "HAK转运蛋白新发现ATP/ADP结合域→能量状态门控K+吸收",
+          "title": "原来爱情也有ATP结合域，难怪我余额不足时没人理我",
+          "body": "植物HAK钾转运蛋白一直闷头吸钾，直到AI结构预测掀开它的衣领，发现里面藏着一个全新的ATP/ADP结合域——能量够不够，决定它开不开门。这像极了恋爱：你以为对方在考验你的人格，其实人家只是在读取你的ATP/ADP比值。钱包鼓时你是高亲和转运体，余额见底瞬间切换成低亲和模式。所谓“智能育种”，不过是提前设计好谁值得被吸收。",
+          "punchline": "爱情不是不看条件，是条件写在结合域里，你只是没做结构预测。"
+        },
+        {
+          "id": "joke-347-2",
+          "article_id": "issue-347-2",
+          "category": "life",
+          "category_label": "🧭 人生篇",
+          "mechanism": "OsNHX2受转录+转录后双重调控→液泡膜K+积累决定耐寒",
+          "title": "人生耐寒性，取决于你往液泡里囤了多少K+",
+          "body": "水稻OsNHX2这个液泡膜Na+/H+反向转运体，被转录和转录后双重调控——一层管你“想不想表达”，一层管你“表达完能不能活”。它把K+往液泡里囤，细胞渗透压稳了，低温来了也不慌。人生同理：转录是立flag，转录后调控是flag倒不倒。真正抗冻的人，不是口号喊得响，是液泡里真存了货。育种家找耐寒靶点，我们找耐寒存款。",
+          "punchline": "抗寒不靠意志力，靠液泡里的K+和转录后没被降解的那部分你。"
+        },
+        {
+          "id": "joke-347-3",
+          "article_id": "issue-347-3",
+          "category": "daily",
+          "category_label": "☕ 生活篇",
+          "mechanism": "TANG十基因硝酸盐转运蛋白簇协同调控氮分配→糖积累与果实大小",
+          "title": "番茄的甜与大，是10个基因开会分氮的结果",
+          "body": "番茄里有个TANG基因簇，10个硝酸盐转运蛋白排排坐，协同调控氮素分配，一边决定果实糖分积累，一边决定体积大小。甜和大于是一起长的，是10个基因开了一场预算会：氮给谁、给多少、什么时候给。科研日常也这样：一个课题的“甜度”和“体量”，从来不是单一基因决定的，是十个平行项目抢同一笔经费。你以为是调控，其实是分赃。",
+          "punchline": "高产又优质的前提，是十个基因分氮时没人掀桌。"
+        }
+      ]
+    },
     {
       "issue_no": 346,
       "date": "2026-12-13",
-      "label": "第 346 期 · 今日推送",
+      "label": "第 346 期 · 昨日回顾",
       "theme": "每日新发现 · 覆盖 JIPB, Molecular Plant, The Plant Cell",
       "articles": [
         {
@@ -430,7 +852,7 @@
     {
       "issue_no": 345,
       "date": "2026-12-12",
-      "label": "第 345 期 · 昨日回顾",
+      "label": "第 345 期 · 2026-12-12",
       "theme": "每日新发现 · 覆盖 Nature Plants, Plant Comm, Plant Physiology, The Plant Cell",
       "articles": [
         {
