@@ -5,7 +5,42 @@
     <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
     <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:53:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:53:59 +0000</lastBuildDate>
+    <item>
+      <title>[Nature Plants] Nature Plants | 小麦条锈菌AvrYr7基因克隆：序列与表达变异驱动Yr7免疫逃逸的分子机制</title>
+      <link>https://doi.org/10.1038/s41477-026-02481-8</link>
+      <guid isPermaLink="false">10.1038/s41477-026-02481-8</guid>
+      <description>首次克隆小麦条锈菌无毒基因AvrYr7，揭示其与Yr7蛋白直接互作，并发现6个等位变异通过非同义突变、转座子插入和表达多态性逃逸识别的进化路径。 — 原文：The polymorphic wheat stripe rust effector gene AvrYr7 evades Yr7 recognition through sequence and expression variation.</description>
+      <category>抗逆与广谱免疫</category>
+    </item>
+    <item>
+      <title>[PBJ] 内质网相关降解E2/E3模块OsUBC11-OsGP78双向调控水稻抗病与产量的权衡</title>
+      <link>https://doi.org/10.1111/pbi.70811</link>
+      <guid isPermaLink="false">10.1111/pbi.70811</guid>
+      <description>水稻ERAD相关E2/E3复合体OsUBC11-OsGP78通过泛素化降解免疫负调控因子OsPti1a和粒型正调控因子OsPPKL2，实现抗稻瘟病与产量的双向权衡调控。 — 原文：An ERAD-Related E2/E3 Pair Regulates the Trade-Off Between Immunity and Yield in Rice.</description>
+      <category>抗逆与广谱免疫</category>
+    </item>
+    <item>
+      <title>[Plant Physiology] 内质网应激转录因子OsbZIP39通过OsSPX2负调控水稻磷稳态，Hap3单倍型实现磷高效育种</title>
+      <link>https://doi.org/10.1093/plphys/kiag918</link>
+      <guid isPermaLink="false">10.1093/plphys/kiag918</guid>
+      <description>揭示内质网应激响应因子OsbZIP39直接激活OsSPX2抑制磷吸收与转运，敲除或替换为Hap3可提升磷转运效率且不牺牲产量，为磷高效水稻育种提供新靶点。 — 原文：Endoplasmic Reticulum Stress-Responsive Regulator OsbZIP39 Maintains Phosphate Homeostasis by Regulating OsSPX2 in Rice.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[Nature Plants] 表观遗传与生长素信号交汇：重塑植物胚胎发育的分子新机制</title>
+      <link>https://doi.org/10.1038/s41477-026-02516-0</link>
+      <guid isPermaLink="false">10.1038/s41477-026-02516-0</guid>
+      <description>该研究揭示表观遗传修饰与生长素信号通路在植物胚胎发生中的协同调控机制，为作物胚胎发育工程与精准育种提供了全新分子靶点。 — 原文：Epigenetics meets auxin to shape embryogenesis.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[JIPB] pRCA-FISH：多轮杂交点亮玉米穗发育空间转录图谱，精准注释单细胞未知细胞类型</title>
+      <link>https://doi.org/10.1111/jipb.70486</link>
+      <guid isPermaLink="false">10.1111/jipb.70486</guid>
+      <description>该研究改造组织预处理与杂交流程，建立高灵敏植物RCA-FISH方法，实现玉米穗28个标记基因空间定位，并验证scRNA-seq细胞类型与共表达网络。 — 原文：pRCA-FISH facilitates multiplex visualization of spatial transcript patterns in plant tissues.</description>
+      <category>AI与智能育种</category>
+    </item>
     <item>
       <title>[Molecular Plant] AI破解植物HAK转运蛋白ATP/ADP结合域，开启钾营养智能育种新范式</title>
       <link>https://doi.org/10.1016/j.molp.2026.12.002</link>
@@ -320,34 +355,6 @@
       <guid isPermaLink="false">10.1093/plcell/koag379</guid>
       <description>揭示 SUMO E3 连接酶 SIZ1 修饰种子发育核心转录因子 LEC2 并招募组蛋白去甲基化酶 JMJ30 激活储藏物质合成的分子模块。 — 原文：SIZ1-mediated SUMOylation of LEC2 enhances seed filling by JMJ30-dependent transcriptional activation in Arabidopsis</description>
       <category>从头驯化与产量</category>
-    </item>
-    <item>
-      <title>[NBT] NBT 里程碑：工程化 R2Tg 反转录转座子实现 5 kb 大片段 DNA 定点插入植物基因组，效率达 Cas9-HDR 的 30 倍</title>
-      <link>https://doi.org/10.1038/s41587-026-03197-y</link>
-      <guid isPermaLink="false">10.1038/s41587-026-03197-y</guid>
-      <description>改造禽类 R2Tg 反转录转座子复合体与 RNA 模板，在拟南芥、本氏烟与番茄中高效定点插入 2.2–5 kb 完整基因片段至多拷贝 rDNA 安全港。 — 原文：Optimized R2 retroelement complexes for DNA insertion into plant genomes</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[Nature Plants] 双子叶引导编辑效率飙至 81.3%！GmPEplus 与 CMMPE 实现大豆多基因可遗传精准编辑</title>
-      <link>https://doi.org/10.1038/s41477-026-02315-7</link>
-      <guid isPermaLink="false">10.1038/s41477-026-02315-7</guid>
-      <description>针对双子叶作物大豆 PE 效率低下的顽疾，五重工程化升级打造 GmPEplus 并联合 Csy4 实现多达 12 基因同步引导编辑。 — 原文：Efficient prime editors for heritable multiplex precision genome editing in soybean</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[Nature Plants] 彻底告别组培与转基因！TRV 病毒递送超小型工程酶 eTnpBc 实现 89% 后代可遗传编辑</title>
-      <link>https://doi.org/10.1038/s41477-026-02237-4</link>
-      <guid isPermaLink="false">10.1038/s41477-026-02237-4</guid>
-      <description>将高活性进化版超小型核酸酶 eTnpBc 装入烟草脆裂病毒（TRV），直接侵染即可获得高达 90% 系统叶编辑率与 89% 后代突变表型。 — 原文：High-efficiency, transgene-free plant genome editing by viral delivery of an engineered TnpB</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[New Phytologist] 打破 Cas9 专利壁垒！生成式 AI 从头设计的开源蛋白 OpenCRISPR-1 在水稻中实现敲除、BE 与 PE 三合一</title>
-      <link>https://doi.org/10.1111/nph.71272</link>
-      <guid isPermaLink="false">10.1111/nph.71272</guid>
-      <description>首次在主粮作物水稻中系统证实纯 AI 生成的新型核酸酶 OpenCRISPR-1 兼具高效敲除、碱基编辑与引导编辑全能活性。 — 原文：AI-designed OpenCRISPR-1 performs robust knockout, base editing, and prime editing in rice</description>
-      <category>AI与智能育种</category>
     </item>
   </channel>
 </rss>
