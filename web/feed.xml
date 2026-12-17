@@ -5,7 +5,42 @@
     <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
     <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:14:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:23:04 +0000</lastBuildDate>
+    <item>
+      <title>[PBJ] CRISPR编辑TAGL1与天然rin突变体F1杂交：杂合效应协同延长番茄货架期且不损果实品质</title>
+      <link>https://doi.org/10.1111/pbi.70792</link>
+      <guid isPermaLink="false">10.1111/pbi.70792</guid>
+      <description>通过CRISPR编辑TAGL1与天然rin突变体构建F1杂交种，利用双基因杂合效应显著延长番茄货架期，同时保持果实品质不受影响。 — 原文：Harnessing CRISPR-Edited TAGL1 and Natural rin Mutants in F1 Hybrids Extends Tomato Shelf Life Through Combined Heterozygous Effects Without Compromising Fruit Quality.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[Nature Plants] 冷冻电镜捕获叶绿体核糖体天然动态：2.1Å解析翻译延伸九种中间态，揭示植物特有结构特征</title>
+      <link>https://doi.org/10.1038/s41477-026-02495-2</link>
+      <guid isPermaLink="false">10.1038/s41477-026-02495-2</guid>
+      <description>首次以2.1-3.0Å冷冻电镜解析烟草叶绿体70S核糖体活跃翻译的九种延伸中间态，揭示保守催化核心与叶绿体及物种特异性结构修饰的协同机制。 — 原文：Capturing native ribosome structural dynamics with cryo-EM reveals plant-specific features of protein synthesis in the chloroplast.</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[New Phytologist] 杨树单细胞图谱绘制茎尖表皮全景，锁定毛状体特异启动子赋能细胞类型靶向代谢工程</title>
+      <link>https://doi.org/10.1111/nph.71791</link>
+      <guid isPermaLink="false">10.1111/nph.71791</guid>
+      <description>构建杨树717茎尖单细胞转录组图谱，解析表皮异质性并鉴定毛状体特异基因与启动子，为木本植物细胞类型靶向代谢工程提供数据驱动工具。 — 原文：A comprehensive epidermal map from a poplar single‐cell shoot atlas reveals new trichome‐specific genes</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[Plant Physiology] 百年回望：植物损伤再生的激素与转录调控网络——从ERF115到WOX家族的分化逻辑</title>
+      <link>https://doi.org/10.1093/plphys/kiag923</link>
+      <guid isPermaLink="false">10.1093/plphys/kiag923</guid>
+      <description>这篇百年综述系统梳理了植物损伤后从头器官发生与组织修复的激素-转录调控机制，重点解析ERF115、ESR1与WOX家族成员在再生响应中的分工与特异性。 — 原文：To live by yourself or connected with your neighbors: regulatory mechanisms underlying wound-induced regeneration in plants.</description>
+      <category>发育与高效再生</category>
+    </item>
+    <item>
+      <title>[The Plant Cell] 从基因垃圾场到金矿：植物内含子介导的转录与表观遗传调控新图景</title>
+      <link>https://doi.org/10.1093/plcell/koag391</link>
+      <guid isPermaLink="false">10.1093/plcell/koag391</guid>
+      <description>综述系统梳理植物内含子作为顺式调控元件与表观遗传平台的双重角色，提出内含子内四类启动子模型，颠覆“垃圾DNA”传统认知。 — 原文：From junkyard to gold mine: The intricate genetic and epigenetic regulation mediated by plant introns.</description>
+      <category>基因编辑与递送</category>
+    </item>
     <item>
       <title>[Nature Plants] Nature Plants | 小麦条锈菌AvrYr7基因克隆：序列与表达变异驱动Yr7免疫逃逸的分子机制</title>
       <link>https://doi.org/10.1038/s41477-026-02481-8</link>
@@ -320,41 +355,6 @@
       <guid isPermaLink="false">10.1016/j.molp.2026.12.001</guid>
       <description>首次在大豆中鉴定出由上游开放阅读框（uORF）编码的固氮增效微肽 NPE1，协调根瘤碳源分解与氮同化，显著提升生物固氮效率。 — 原文：An uORF-encoded micropeptide enhances root nodule carbon catabolism and nitrogen assimilation for efficient nitrogen fixation in soybean</description>
       <category>合成生物学与代谢</category>
-    </item>
-    <item>
-      <title>[NBT] NBT 重磅：遗传密码扩展让植物“发号施令”，按需合成非天然氨基酸精准控制根际有益菌</title>
-      <link>https://doi.org/10.1038/s41587-026-03360-5</link>
-      <guid isPermaLink="false">10.1038/s41587-026-03360-5</guid>
-      <description>仅需在植物中引入单个合成酶基因产生非天然氨基酸 OMY，即可作为专属化学暗号按需开启土壤工程菌的蛋白合成与促生功能。 — 原文：Genetic code expansion enables plant-directed control of bacterial activity</description>
-      <category>合成生物学与代谢</category>
-    </item>
-    <item>
-      <title>[Nature Plants] 喷一喷实现“温控基因开关”！中国农科院开发热力学编程金纳米棒递送温度响应型 miRNA</title>
-      <link>https://doi.org/10.1038/s41477-026-02472-9</link>
-      <guid isPermaLink="false">10.1038/s41477-026-02472-9</guid>
-      <description>利用核酸双链熔解温度精确编程金纳米棒载体，无损叶面喷施即可让水稻与拟南芥在设定温度阈值自动释放 miRNA 沉默靶基因。 — 原文：Thermodynamically programmed nanodelivery system enables temperature-encoded microRNA gene regulation in plants</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[PBJ] 转座子 × CRISPR 强强联合：新一代 TAHITI 系统实现高频率、低疤痕植物靶位点定向整合</title>
-      <link>https://doi.org/10.1111/pbi.70795</link>
-      <guid isPermaLink="false">10.1111/pbi.70795</guid>
-      <description>改造 Pong/mPing 转座系统并用 CRISPR-Cas 替代其 DNA 切割功能，结合编码区内含子化与热激优化，大幅提升靶向整合精度并压低脱靶插入。 — 原文：Higher Frequency and Precision of Target Site Integration Using TAHITI</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[NBT] 朱健康院士等 NBT 重磅发声：低碳低甲烷水稻已临近落地，全球农业亟需加速部署</title>
-      <link>https://doi.org/10.1038/s41587-026-03277-z</link>
-      <guid isPermaLink="false">10.1038/s41587-026-03277-z</guid>
-      <description>围绕稻田甲烷减排与碳中和目标，系统剖析通过分子育种与基因编辑培育高产低甲烷排放水稻的最新突破与全球推广路线。 — 原文：Low-methane rice is near - the world should deploy it</description>
-      <category>从头驯化与产量</category>
-    </item>
-    <item>
-      <title>[The Plant Cell] 翻译后修饰偶联表观染色质重塑！SIZ1 介导 LEC2 类泛素化协同 JMJ30 驱动种子高效灌浆</title>
-      <link>https://doi.org/10.1093/plcell/koag379</link>
-      <guid isPermaLink="false">10.1093/plcell/koag379</guid>
-      <description>揭示 SUMO E3 连接酶 SIZ1 修饰种子发育核心转录因子 LEC2 并招募组蛋白去甲基化酶 JMJ30 激活储藏物质合成的分子模块。 — 原文：SIZ1-mediated SUMOylation of LEC2 enhances seed filling by JMJ30-dependent transcriptional activation in Arabidopsis</description>
-      <category>从头驯化与产量</category>
     </item>
   </channel>
 </rss>
