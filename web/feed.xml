@@ -5,7 +5,42 @@
     <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
     <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:23:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:32:27 +0000</lastBuildDate>
+    <item>
+      <title>[New Phytologist] ARID-HMG蛋白CsFS2通过乙烯-生长素互作网络调控黄瓜果实伸长</title>
+      <link>https://doi.org/10.1111/nph.71838</link>
+      <guid isPermaLink="false">10.1111/nph.71838</guid>
+      <description>鉴定ARID-HMG蛋白CsFS2为黄瓜果实伸长正调控因子，揭示其通过直接结合CsERF1A与CsPIN7启动子协调乙烯与生长素稳态的转录调控机制。 — 原文：The ARID-HMG protein CsFS2 regulates cucumber fruit elongation in association with ethylene and auxin.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[JIPB] 从保守模块到网络重连：陆生植物根系发育程序的演化与可塑性全景</title>
+      <link>https://doi.org/10.1111/jipb.70489</link>
+      <guid isPermaLink="false">10.1111/jipb.70489</guid>
+      <description>系统区分调控因子的保守与其空间部署、网络连接及发育输出的保守，构建跨陆生植物根系发育比较框架，并展望单细胞、空间组学与基因编辑驱动的非模式植物根系研究。 — 原文：Developmental modules shaping plant root systems: Conserved and divergent genetic networks across land plants.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[Nature Plants] 当基因编辑也会犯错：Nature Plants呼吁正视CRISPR脱靶与编辑误差的科学价值</title>
+      <link>https://doi.org/10.1038/s41477-026-02523-1</link>
+      <guid isPermaLink="false">10.1038/s41477-026-02523-1</guid>
+      <description>该文以评论视角重新审视基因编辑中的“错误”——脱靶与意外编辑并非单纯的失败，而是揭示编辑机制、推动精准育种与安全监管的关键科学线索。 — 原文：To err is scientific</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[Molecular Plant] 四套无缺口杂草基因组+WeedOmics多组学平台：杂草研究进入“完整基因组”时代</title>
+      <link>https://doi.org/10.1016/j.molp.2026.12.008</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.12.008</guid>
+      <description>构建四个杂草物种的无缺口端粒到端粒基因组并整合多组学资源WeedOmics，为杂草抗药性机制解析与精准防控提供一站式数据底座。 — 原文：Four gap-free weed genome assemblies and WeedOmics: an integrated multi-omics resource for weed research.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[Plant Physiology] 番茄不定根单细胞图谱揭示LEA3标记的维管程序与DOF11调控轴</title>
+      <link>https://doi.org/10.1093/plphys/kiag936</link>
+      <guid isPermaLink="false">10.1093/plphys/kiag936</guid>
+      <description>构建番茄不定根7,248细胞单细胞转录组图谱，结合原生质体与细胞核双轨验证，锁定LEA3为维管柱富集模块枢纽、DOF11为其上游激活因子，为作物不定根发生提供细胞分辨率资源。 — 原文：Single-cell atlas of vascular-associated programs in tomato adventitious root formation.</description>
+      <category>AI与智能育种</category>
+    </item>
     <item>
       <title>[PBJ] CRISPR编辑TAGL1与天然rin突变体F1杂交：杂合效应协同延长番茄货架期且不损果实品质</title>
       <link>https://doi.org/10.1111/pbi.70792</link>
@@ -320,41 +355,6 @@
       <guid isPermaLink="false">10.1038/s41477-026-02457-8</guid>
       <description>发现天然ZmDGK4等位基因通过内质网定位的磷脂酸信号加速玉米籽粒脱水，且不牺牲产量，为快速脱水玉米育种提供关键靶点。 — 原文：A natural ZmDGK4 allele accelerates maize grain dehydration via endoplasmic-reticulum-localized phosphatidic acid signalling.</description>
       <category>从头驯化与产量</category>
-    </item>
-    <item>
-      <title>[Nature Plants] 麦类作物无融合生殖破冰！马普所在大麦中成功工程化 MiMe 克隆配子与孤雌生殖</title>
-      <link>https://doi.org/10.1038/s41477-026-02468-5</link>
-      <guid isPermaLink="false">10.1038/s41477-026-02468-5</guid>
-      <description>将水稻中成熟的 MiMe + BBM1 合成无融合生殖路线首次拓展至大麦（麦类作物），为小麦/大麦杂种优势“一劳永逸”固定打开大门。 — 原文：Engineering unreduced clonal gametes and parthenogenesis towards apomixis in barley</description>
-      <category>发育与高效再生</category>
-    </item>
-    <item>
-      <title>[PBJ] 水稻减数分裂重组率直接翻倍！王克剑/王春团队过表达 HEI10 打破连锁累赘加速杂交育种</title>
-      <link>https://doi.org/10.1111/pbi.70799</link>
-      <guid isPermaLink="false">10.1111/pbi.70799</guid>
-      <description>通过在水稻中过表达促重组 E3 连接酶基因 HEI10，将减数分裂交叉互换频率提升至约 2 倍，大幅拓宽染色单体单倍型多样性。 — 原文：Doubling Meiotic Crossovers by Overexpressing HEI10 in Rice to Enhance Chromatid Haplotype Diversity for Hybrid Breeding</description>
-      <category>从头驯化与产量</category>
-    </item>
-    <item>
-      <title>[PBJ] 告别感病基因“一刀切”敲除！陈剑平团队系统勾勒作物 S 基因网络精准重编程抗病路线图</title>
-      <link>https://doi.org/10.1111/pbi.70787</link>
-      <guid isPermaLink="false">10.1111/pbi.70787</guid>
-      <description>深入剖析感病基因（S 基因）敲除引发多效性减产的根源，提出从单基因敲除迈向顺式元件微调与感病网络精准重编程的新范式。 — 原文：From Susceptibility Gene Knockout to Precision Rewiring of Susceptibility Networks in Crop Disease Resistance</description>
-      <category>抗逆与广谱免疫</category>
-    </item>
-    <item>
-      <title>[Molecular Plant] 图深度学习直连复杂性状！DeepTAN 架构实现多尺度性状感知基因网络推理与候选基因优先排序</title>
-      <link>https://doi.org/10.1016/j.molp.2026.11.016</link>
-      <guid isPermaLink="false">10.1016/j.molp.2026.11.016</guid>
-      <description>针对高维植物多组学数据稀疏且难以关联表型的痛点，提出图深度学习框架 DeepTAN，精准锁定复杂农艺性状核心功能基因。 — 原文：DeepTAN: A graph-based deep learning architecture for trait-aware gene network inference and functional gene prioritization</description>
-      <category>AI与智能育种</category>
-    </item>
-    <item>
-      <title>[Molecular Plant] 挖掘基因组“暗物质”！大豆 uORF 编码微肽 NPE1 协同增强根瘤碳代谢与高效共生固氮</title>
-      <link>https://doi.org/10.1016/j.molp.2026.12.001</link>
-      <guid isPermaLink="false">10.1016/j.molp.2026.12.001</guid>
-      <description>首次在大豆中鉴定出由上游开放阅读框（uORF）编码的固氮增效微肽 NPE1，协调根瘤碳源分解与氮同化，显著提升生物固氮效率。 — 原文：An uORF-encoded micropeptide enhances root nodule carbon catabolism and nitrogen assimilation for efficient nitrogen fixation in soybean</description>
-      <category>合成生物学与代谢</category>
     </item>
   </channel>
 </rss>
