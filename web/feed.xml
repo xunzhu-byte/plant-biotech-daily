@@ -5,7 +5,42 @@
     <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
     <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 19 Dec 2026 02:23:46 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 02:01:22 +0000</lastBuildDate>
+    <item>
+      <title>[The Plant Cell] 毛白杨环剥再生新机制：HAM1-WOX4-DELLA模块整合激素信号指挥维管干细胞重建</title>
+      <link>https://doi.org/10.1093/plcell/koag385</link>
+      <guid isPermaLink="false">10.1093/plcell/koag385</guid>
+      <description>揭示毛白杨形成层再生中PtoHAM1a受生长素诱导并与PtoWOX4a形成转录复合体驱动维管干细胞再生，而赤霉素抑制因子PtoGAI竞争性结合PtoHAM1a破坏该复合体，构成整合激素信号的PtoWOX4-PtoHAM1-PtoGAI调控模块。 — 原文：HAM1 interacts with WOX4 and DELLA to orchestrate vascular stem cell regeneration in Populus.</description>
+      <category>发育与高效再生</category>
+    </item>
+    <item>
+      <title>[The Plant Cell] 甘蓝型油菜BnaA03.DAR2启动子12-bp缺失通过赤霉素合成调控粒重</title>
+      <link>https://doi.org/10.1093/plcell/koag378</link>
+      <guid isPermaLink="false">10.1093/plcell/koag378</guid>
+      <description>GWAS锁定BnaA03.DAR2启动子12-bp缺失，该变异上调基因表达并借DAR2-TCP9-GA20ox3模块提升赤霉素与细胞扩展，使千粒重平均增加35.54%而不改变角果数与每角粒数。 — 原文：Natural variation in BnaA03.DAR2 promoter modulates seed weight by regulating GA biosynthesis in Brassica napus.</description>
+      <category>从头驯化与产量</category>
+    </item>
+    <item>
+      <title>[The Plant Cell] 大豆结瘤固氮怕盐？ABA-GmABI5-GmLSH3-GmNIN模块揭示盐胁迫抑制共生固氮的分子开关</title>
+      <link>https://doi.org/10.1093/plcell/koag392</link>
+      <guid isPermaLink="false">10.1093/plcell/koag392</guid>
+      <description>该研究鉴定出大豆转录因子GmLSH3与核心共生调控因子GmNIN互作协同激活结瘤固氮基因，并揭示盐胁迫通过ABA-GmABI5级联直接抑制GmLSH3转录，从而削弱共生固氮的完整信号通路。 — 原文：A NIN-LSH3 transcriptional module couples salt stress signaling with symbiotic nitrogen fixation in soybean.</description>
+      <category>抗逆与广谱免疫</category>
+    </item>
+    <item>
+      <title>[The Plant Cell] 番茄Pto激酶演化自MLR受体：磷酸化AvrPtoB Ser335解离Prf免疫复合体并逃逸泛素化降解</title>
+      <link>https://doi.org/10.1093/plcell/koag394</link>
+      <guid isPermaLink="false">10.1093/plcell/koag394</guid>
+      <description>揭示番茄Pto通过磷酸化细菌效应子AvrPtoB的Ser335位点触发Prf免疫复合体解离，并阐明其由MLR受体丢失胞外域及两个关键氨基酸替换获得稳定性的演化机制。 — 原文：Pto evolved from malectin-like RLKs phosphorylates AvrPtoB to promote Prf-mediated immunity in Solanum pimpinellifolium.</description>
+      <category>抗逆与广谱免疫</category>
+    </item>
+    <item>
+      <title>[The Plant Cell] AtMYBL3-GLK1-ORE1三元调控模块：叶绿体功能与叶片衰老转录重编程的分子枢纽</title>
+      <link>https://doi.org/10.1093/plcell/koag393</link>
+      <guid isPermaLink="false">10.1093/plcell/koag393</guid>
+      <description>拟南芥MYB类转录因子AtMYBL3通过抑制GLK1并激活ORE1，构建三元调控模块，将叶绿体稳态与叶片衰老转录程序精准耦合，保障开花与生殖发育。 — 原文：A regulatory triad of AtMYBL3, GLK1, and ORE1 integrates chloroplast function with transcriptional control of leaf senescence.</description>
+      <category>合成生物学与代谢</category>
+    </item>
     <item>
       <title>[PBJ] 香蕉MaWRKY72-MabHLH93-MaGH3.8模块整合生长素稳态协调株高与枯萎病抗性</title>
       <link>https://doi.org/10.1111/pbi.70810</link>
@@ -319,41 +354,6 @@
       <link>https://doi.org/10.1093/plcell/koag373</link>
       <guid isPermaLink="false">10.1093/plcell/koag373</guid>
       <description>发现 alveolate 藻类 Chromera velia 不依赖异淀粉酶、仅靠真核糖原代谢酶即可完成淀粉多晶糖结晶与颗粒聚集的全新机制。 — 原文：A new pathway for starch polysaccharide crystallisation in Chromera velia.</description>
-      <category>合成生物学与代谢</category>
-    </item>
-    <item>
-      <title>[PBJ] 应用基因组学策略精准锁定因果突变：为作物育种装上“因果导航”</title>
-      <link>https://doi.org/10.1111/pbi.70812</link>
-      <guid isPermaLink="false">10.1111/pbi.70812</guid>
-      <description>提出一套应用基因组学策略，系统甄别GWAS候选基因中的因果突变，突破分子标记不精准的育种瓶颈，加速作物改良。 — 原文：An Applied Genomics Strategy to Identify Causal Mutations in Candidate Genes for Accelerating Crop Breeding.</description>
-      <category>AI与智能育种</category>
-    </item>
-    <item>
-      <title>[PBJ] 红藻MAA合成基因簇融合保守却功能分化：酵母异源合成porphyra-334达229 mg/L</title>
-      <link>https://doi.org/10.1111/pbi.70805</link>
-      <guid isPermaLink="false">10.1111/pbi.70805</guid>
-      <description>红藻江蓠科MAA合成基因以mysAB-mysCD融合簇保守存在，但种间产物偏好分化，基于此在酵母中实现porphyra-334 229 mg/L异源合成。 — 原文：Conserved Fused mysAB-mysCD Gene Clusters Reveal Mycosporine-Like Amino Acid Pathway Divergence in Gracilariaceae.</description>
-      <category>合成生物学与代谢</category>
-    </item>
-    <item>
-      <title>[Molecular Plant] 线粒体与质体间的代谢穿梭：关键转运蛋白如何统筹碳氮代谢</title>
-      <link>https://doi.org/10.1016/j.molp.2026.10.019</link>
-      <guid isPermaLink="false">10.1016/j.molp.2026.10.019</guid>
-      <description>系统梳理线粒体与质体间已确证底物的转运蛋白，揭示碳骨架与氮素跨细胞器交换的分子基础，为植物代谢工程提供靶点清单。 — 原文：Metabolic shuttles between mitochondria and plastids: Roles of key transporters in coordinating carbon-nitrogen metabolism.</description>
-      <category>合成生物学与代谢</category>
-    </item>
-    <item>
-      <title>[JIPB] AI设计蛋白OpenCRISPR-1在水稻中实现高效可遗传基因编辑</title>
-      <link>https://doi.org/10.1111/jipb.70481</link>
-      <guid isPermaLink="false">10.1111/jipb.70481</guid>
-      <description>首次在水稻中验证AI从头设计的OpenCRISPR-1蛋白，编辑效率媲美Cas9且可遗传，为作物基因编辑提供全新工具。 — 原文：The computationally designed OpenCRISPR-1 supports efficient and heritable genome editing in rice.</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[Molecular Plant] Rising Stars 2026 | 王伟团队解码植物应激颗粒与生物钟的时空对话</title>
-      <link>https://doi.org/10.1016/j.molp.2026.11.005</link>
-      <guid isPermaLink="false">10.1016/j.molp.2026.11.005</guid>
-      <description>北京大学王伟教授系统揭示植物通过应激颗粒快速感知环境胁迫与生物钟时序调控的双层适应机制，并发现RBP47B直接结合酚类化感物质触发应激颗粒组装的新通路。 — 原文：Rising stars in plant sciences 2026 and a 5-year summary.</description>
       <category>合成生物学与代谢</category>
     </item>
   </channel>
