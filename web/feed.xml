@@ -5,7 +5,42 @@
     <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
     <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 02:01:22 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:23:59 +0000</lastBuildDate>
+    <item>
+      <title>[New Phytologist] SirenScan揭示被子植物生殖siren RNA保守存在与演化分化：从睡莲到银杏的跨物种表观遗传图谱</title>
+      <link>https://doi.org/10.1111/nph.71845</link>
+      <guid isPermaLink="false">10.1111/nph.71845</guid>
+      <description>开发标准化计算流程SirenScan，首次系统证实siren RNA是被子植物胚珠保守特征，但其表达优势、转座子家族与顺式调控基序呈谱系特异性分化，揭示RNA聚合酶IV靶向机制的演化多样性。 — 原文：SirenScan reveals the conserved presence of siren RNAs and their evolutionary diversification across angiosperms.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[Molecular Plant] 工程化结构表型组学：从基因编辑到可预测的植物设计新范式</title>
+      <link>https://doi.org/10.1016/j.molp.2026.12.009</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.12.009</guid>
+      <description>该文提出工程化结构表型组学框架，将基因编辑、结构生物学与高通量表型组学整合，推动植物设计从经验试错走向可预测的理性工程。 — 原文：Engineering-informed structural phenomics: Toward predictive plant design.</description>
+      <category>AI与智能育种</category>
+    </item>
+    <item>
+      <title>[Molecular Plant] 叶绿体里的“无膜细胞器”：生物分子凝聚体如何重塑光合作用与基因编辑新战场</title>
+      <link>https://doi.org/10.1016/j.molp.2026.12.010</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.12.010</guid>
+      <description>系统梳理叶绿体生物分子凝聚体的形成机制、生理功能与开放问题，为光合工程与叶绿体基因编辑提供全新理论框架与操作靶点。 — 原文：Biomolecular condensates in chloroplasts: emerging roles and open questions.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[Plant Comm] 高光谱+显微CT多模态表型组学解析甜高粱茎秆糖分遗传架构与育种靶点</title>
+      <link>https://doi.org/10.1016/j.xplc.2026.102257</link>
+      <guid isPermaLink="false">10.1016/j.xplc.2026.102257</guid>
+      <description>整合高光谱成像与X射线显微CT构建甜高粱茎秆糖分多模态表型框架，定位负调控基因Dry与果皮面积基因FUT1，揭示12个候选基因优良单倍型聚合及从驯化弱选择到育种强选择的演化轨迹。 — 原文：A multimodal phenotyping framework reveals genomic architecture of stem sugar traits in sweet sorghum.</description>
+      <category>AI与智能育种</category>
+    </item>
+    <item>
+      <title>[Plant Comm] DeepASMM：深度学习量化植物顺式调控基序自主性与上下文协同效应，赋能玉米智能设计育种</title>
+      <link>https://doi.org/10.1016/j.xplc.2026.102259</link>
+      <guid isPermaLink="false">10.1016/j.xplc.2026.102259</guid>
+      <description>DeepASMM通过神经网络前向传播扰动分析，同时量化基序的自主功能与序列上下文协同效应，在多种物种和组织中优于五种现有方法，鉴定出BZR1、EIL3、SACD1等基因的调控基序并经双荧光素酶实验验证，为玉米精准基因组编辑提供可靠分子靶点。 — 原文：DeepASMM: a deep learning framework for quantifying motif autonomy and contextual synergy in plant cis-regulatory sequences.</description>
+      <category>AI与智能育种</category>
+    </item>
     <item>
       <title>[The Plant Cell] 毛白杨环剥再生新机制：HAM1-WOX4-DELLA模块整合激素信号指挥维管干细胞重建</title>
       <link>https://doi.org/10.1093/plcell/koag385</link>
@@ -320,41 +355,6 @@
       <guid isPermaLink="false">10.1038/s41477-026-02504-4</guid>
       <description>研究发现光信号通过调控BABY BOOM基因表达影响小麦单倍体诱导效率，为优化小麦双单倍体育种技术提供新靶点。 — 原文：‘Light’ tunes BABY BOOM in wheat</description>
       <category>抗逆与广谱免疫</category>
-    </item>
-    <item>
-      <title>[Nature Plants] 叶绿体核糖体的进化密码：从蓝细菌到陆生植物的结构重塑与翻译调控新解</title>
-      <link>https://doi.org/10.1038/s41477-026-02470-x</link>
-      <guid isPermaLink="false">10.1038/s41477-026-02470-x</guid>
-      <description>整合结构、蛋白质组与生物信息学分析，揭示叶绿体核糖体在光合谱系演化中起始翻译区域保守、肽链出口隧道重塑及rRNA修饰位点增减，修正其进化历史。 — 原文：Conservation and evolution of the ribosome across the photosynthetic lineage.</description>
-      <category>合成生物学与代谢</category>
-    </item>
-    <item>
-      <title>[NBT] 植物根系启发的新型生物胶水：无需缝合即可修复血管</title>
-      <link>https://doi.org/10.1038/s41587-026-03419-3</link>
-      <guid isPermaLink="false">10.1038/s41587-026-03419-3</guid>
-      <description>受植物根系结构启发，开发出可快速粘附湿润血管表面的生物胶水，为无缝合血管修复提供新方案。 — 原文：Plant-root-inspired bioadhesives for fixing blood vessels.</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[Nature Plants] 罂粟属隐藏的自交不亲和系统被揭示：一个被忽视的物种屏障与育种新靶点</title>
-      <link>https://doi.org/10.1038/s41477-026-02515-1</link>
-      <guid isPermaLink="false">10.1038/s41477-026-02515-1</guid>
-      <description>在罂粟属中发现一个此前未被识别的自交不亲和系统，为理解植物交配系统演化与打破远缘杂交障碍提供了全新基因靶点。 — 原文：A hidden SI system in Papaver.</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[New Phytologist] AI结构预测重塑植物免疫：从受体-效应子互作建模到理性设计广谱抗病</title>
-      <link>https://doi.org/10.1111/nph.71772</link>
-      <guid isPermaLink="false">10.1111/nph.71772</guid>
-      <description>系统综述AI结构预测、蛋白互作建模与计算蛋白设计如何加速植物免疫受体-效应子配对发现、激活机制解析及合成抗病受体工程化。 — 原文：Computational biology for plant immunity: from structure prediction and protein-protein interactions to bioengineered disease resistance.</description>
-      <category>抗逆与广谱免疫</category>
-    </item>
-    <item>
-      <title>[The Plant Cell] 无需异淀粉酶也能结晶？Chromera velia揭示淀粉颗粒组装新通路</title>
-      <link>https://doi.org/10.1093/plcell/koag373</link>
-      <guid isPermaLink="false">10.1093/plcell/koag373</guid>
-      <description>发现 alveolate 藻类 Chromera velia 不依赖异淀粉酶、仅靠真核糖原代谢酶即可完成淀粉多晶糖结晶与颗粒聚集的全新机制。 — 原文：A new pathway for starch polysaccharide crystallisation in Chromera velia.</description>
-      <category>合成生物学与代谢</category>
     </item>
   </channel>
 </rss>
