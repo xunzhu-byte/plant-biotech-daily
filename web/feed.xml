@@ -5,7 +5,42 @@
     <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
     <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:23:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:00:19 +0000</lastBuildDate>
+    <item>
+      <title>[Plant Comm] 自噬网络：作物生长、发育与抗逆性的翻译靶点</title>
+      <link>https://doi.org/10.1016/j.xplc.2026.102260</link>
+      <guid isPermaLink="false">10.1016/j.xplc.2026.102260</guid>
+      <description>基于498项作物自噬研究的文献计量分析，系统梳理自噬基因功能分化、调控网络与病原博弈，提出以合成生物学工程化自噬培育高抗高产作物的路线图。 — 原文：Autophagy networks as translational targets for crop growth, development and resilience.</description>
+      <category>抗逆与广谱免疫</category>
+    </item>
+    <item>
+      <title>[New Phytologist] PhyscoTron植物芯片平台：利用细胞膨压实现小立碗藓单细胞精准化学递送与实时追踪</title>
+      <link>https://doi.org/10.1111/nph.71827</link>
+      <guid isPermaLink="false">10.1111/nph.71827</guid>
+      <description>开发基于微流控的Plant-on-Chip平台PhyscoTron，利用细胞膨压密封处理通道，在小立碗藓丝状体单细胞水平实现高时空分辨率的化学物质局部递送与活体响应追踪。 — 原文：The PhyscoTron : a Plant‐on‐Chip platform for single‐cell studies in Physcomitrium patens</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[New Phytologist] TropiRAD：首个热带亚热带根系扰动响应数据库，整合214项研究165个根系变量</title>
+      <link>https://doi.org/10.1111/nph.71854</link>
+      <guid isPermaLink="false">10.1111/nph.71854</guid>
+      <description>系统整合23国214项研究、165个根系变量，构建首个热带亚热带根系扰动响应数据库TropiRAD，为植被模型补上地下碳分配盲区。 — 原文：TropiRAD: a database of tropical and subtropical root characteristics across disturbance contexts.</description>
+      <category>AI与智能育种</category>
+    </item>
+    <item>
+      <title>[New Phytologist] 植物根系粗细决定菌根伙伴选择：粗根植物招募远距离探索型AM真菌实现功能互补</title>
+      <link>https://doi.org/10.1111/nph.71840</link>
+      <guid isPermaLink="false">10.1111/nph.71840</guid>
+      <description>通过多隔室盆栽移植实验首次直接证明，粗根植物招募的丛枝菌根真菌产生更多根外菌丝并探索更远土壤，且菌丝产量与植物生物量正相关，揭示植物-真菌功能互补的选择机制。 — 原文：Trait complementarity and partner selection in plant-mycorrhizal symbioses.</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[JIPB] 大豆花叶病毒VPg蛋白拆解m6A甲基转移酶复合体，瓦解油菜素内酯抗病毒免疫</title>
+      <link>https://doi.org/10.1111/jipb.70491</link>
+      <guid isPermaLink="false">10.1111/jipb.70491</guid>
+      <description>SMV编码的VPg蛋白直接结合并拆解宿主m6A甲基转移酶复合体GmMTA-GmFIP37，降低GmCYP90D1的m6A修饰与转录稳定性，抑制BR合成与抗病毒免疫，揭示病毒靶向表观转录组的新机制。 — 原文：Soybean mosaic virus antagonizes host antiviral resistance by disrupting the m6A methyltransferase complex.</description>
+      <category>抗逆与广谱免疫</category>
+    </item>
     <item>
       <title>[New Phytologist] SirenScan揭示被子植物生殖siren RNA保守存在与演化分化：从睡莲到银杏的跨物种表观遗传图谱</title>
       <link>https://doi.org/10.1111/nph.71845</link>
@@ -320,41 +355,6 @@
       <guid isPermaLink="false">10.1093/plcell/koag386</guid>
       <description>发现CPK28磷酸化ERF109促其降解以限制冷胁迫下根尖分生区细胞死亡，而胁迫解除后ERF109转而激活细胞周期基因CYCB1;1驱动分生区再激活，揭示同一转录因子在胁迫与恢复期的双相功能。 — 原文：ERF109 coordinates chilling-induced root meristem cell death and post-stress recovery.</description>
       <category>合成生物学与代谢</category>
-    </item>
-    <item>
-      <title>[PBJ] HIR3-OLP9互作模块：玉米水稻广谱抗病新通路与分子育种框架</title>
-      <link>https://doi.org/10.1111/pbi.70815</link>
-      <guid isPermaLink="false">10.1111/pbi.70815</guid>
-      <description>发现HIR3与OLP9互作激活超敏反应，赋予玉米抗粗缩病及穗腐病、水稻抗黑条矮缩病的广谱抗性，为禾本科作物抗病育种提供新靶点。 — 原文：HIR3 Promotes Broad-Spectrum Disease Resistance in Maize and Rice by Interacting With OLP9 to Induce Hypersensitivity.</description>
-      <category>抗逆与广谱免疫</category>
-    </item>
-    <item>
-      <title>[PBJ] 棉花多倍化中红丝丢失之谜：GrRFd回补'ATAACA'缺失重塑花丝花青素积累</title>
-      <link>https://doi.org/10.1111/pbi.70798</link>
-      <guid isPermaLink="false">10.1111/pbi.70798</guid>
-      <description>研究克隆了雷蒙德氏棉红丝基因GrRFd，揭示其同源基因GhRFd因6-bp缺失导致剪接异常而失活，过表达GrRFd可恢复陆地棉红丝与花青素积累。 — 原文：Gossypium raimondii GrRFd Restores Red Filaments in Cotton by Complementing the 'ATAACA' Deletion.</description>
-      <category>合成生物学与代谢</category>
-    </item>
-    <item>
-      <title>[Nature Plants] 2-MDa叶绿体RNA聚合酶结构揭示演化复杂性新机制：不是陆生植物专利</title>
-      <link>https://doi.org/10.1038/s41477-026-02469-4</link>
-      <guid isPermaLink="false">10.1038/s41477-026-02469-4</guid>
-      <description>单细胞绿藻PEP竟比陆生植物更大，达2-MDa含12个新亚基， cryo-EM结构揭示代谢酶折叠被征用为支架，挑战陆生化驱动复杂性的传统观点。 — 原文：The structure of a 2-MDa chloroplast RNA polymerase reveals unexpected evolutionary complexity</description>
-      <category>合成生物学与代谢</category>
-    </item>
-    <item>
-      <title>[Molecular Plant] 遮荫下的氮饥饿密码：ERF4-HDAC转录抑制模块关闭NRT1.1硝酸盐吸收通道</title>
-      <link>https://doi.org/10.1016/j.molp.2026.12.003</link>
-      <guid isPermaLink="false">10.1016/j.molp.2026.12.003</guid>
-      <description>揭示遮荫通过乙烯-EIN3-ERF4-HDAC级联抑制NRT1.1转录，限制根系硝酸盐吸收，并在玉米中保守存在，为密植作物氮效率改良提供靶点。 — 原文：Shade limits nitrate uptake through ERF4-dependent repression of NRT1.1 in Arabidopsis and maize.</description>
-      <category>合成生物学与代谢</category>
-    </item>
-    <item>
-      <title>[Nature Plants] 光调控BABY BOOM：小麦单倍体育种效率提升新策略</title>
-      <link>https://doi.org/10.1038/s41477-026-02504-4</link>
-      <guid isPermaLink="false">10.1038/s41477-026-02504-4</guid>
-      <description>研究发现光信号通过调控BABY BOOM基因表达影响小麦单倍体诱导效率，为优化小麦双单倍体育种技术提供新靶点。 — 原文：‘Light’ tunes BABY BOOM in wheat</description>
-      <category>抗逆与广谱免疫</category>
     </item>
   </channel>
 </rss>
