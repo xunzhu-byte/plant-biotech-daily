@@ -5,7 +5,42 @@
     <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
     <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:00:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:28:54 +0000</lastBuildDate>
+    <item>
+      <title>[Plant Comm] 可编程MYB枢纽：从信号整合中心到作物适应性工程化设计</title>
+      <link>https://doi.org/10.1016/j.xplc.2026.102263</link>
+      <guid isPermaLink="false">10.1016/j.xplc.2026.102263</guid>
+      <description>该文提出将MYB转录因子重新定义为整合环境、激素与发育信号的可编程枢纽，并构建DBTL工程循环，以结构域置换、诱导电路、CRISPRa/i与AI设计替代简单过表达，实现复杂农艺性状的精准调控。 — 原文：Programmable MYB Hubs: Engineering Drivers of Plant Adaptability.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[New Phytologist] 农化诱导型基因开关：基于甲氧虫酰肼的Cas9与Cre合成转录因子系统实现植物代谢与发育的时序编程</title>
+      <link>https://doi.org/10.1111/nph.71856</link>
+      <guid isPermaLink="false">10.1111/nph.71856</guid>
+      <description>利用农用杀虫剂甲氧虫酰肼（MF）作为诱导剂，构建EcR融合的Cas9合成转录因子与Cre重组酶控制系统，经根部施用即可全株系统性诱导内源基因与多基因代谢/发育通路的时序调控。 — 原文：Agrochemical-responsive gene expression control systems for modulating plant development and metabolism.</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[New Phytologist] 海岛全菌异养植物不“缺伙伴”：基因组与菌群宏条形码揭示菌根共生谱系特异性重塑</title>
+      <link>https://doi.org/10.1111/nph.71829</link>
+      <guid isPermaLink="false">10.1111/nph.71829</guid>
+      <description>日本全菌异养植物Sciaphila secundiflora复合群中，海岛谱系并未出现AM真菌伙伴贫化，而是与大陆姐妹谱系共享优势真菌但相对丰度发生谱系特异性偏移，表明专性共生植物可凭广泛分布真菌完成海岛定殖。 — 原文：Oceanic-island lineages of mycoheterotrophic Sciaphila host diverse and lineage-specific arbuscular mycorrhizal fungal assemblages.</description>
+      <category>AI与智能育种</category>
+    </item>
+    <item>
+      <title>[JIPB] GmNFYA-GmMYB521转录模块激活成花素基因，揭示大豆光周期开花驯化新机制</title>
+      <link>https://doi.org/10.1111/jipb.70485</link>
+      <guid isPermaLink="false">10.1111/jipb.70485</guid>
+      <description>鉴定GmNFYA与GmMYB521组成转录复合体直接激活GmFT2a/GmFT5a促进大豆开花，启动子单倍型分型揭示纬度适应性驯化轨迹，为广适高产育种提供新靶点。 — 原文：A GmNFYA-GmMYB521 transcriptional module promotes photoperiodic flowering in soybean.</description>
+      <category>从头驯化与产量</category>
+    </item>
+    <item>
+      <title>[JIPB] 从细胞类型到细胞状态：植物单细胞与空间转录组技术跃迁及智能育种新图景</title>
+      <link>https://doi.org/10.1111/jipb.70492</link>
+      <guid isPermaLink="false">10.1111/jipb.70492</guid>
+      <description>系统梳理植物单细胞/单核与空间转录组技术原理与进展，提出从细胞类型鉴定走向功能状态解析、从计算推断走向实验验证、从单器官图谱走向跨器官跨物种整合的三大转向与四大优先方向。 — 原文：Plant single-cell and spatial transcriptomics: Technological advances, expanding applications, and future perspectives.</description>
+      <category>AI与智能育种</category>
+    </item>
     <item>
       <title>[Plant Comm] 自噬网络：作物生长、发育与抗逆性的翻译靶点</title>
       <link>https://doi.org/10.1016/j.xplc.2026.102260</link>
@@ -320,41 +355,6 @@
       <guid isPermaLink="false">10.1016/j.molp.2026.12.005</guid>
       <description>研究发现BABY BOOM介导的孤雌生殖受表观遗传屏障限制，通过靶向去甲基化或组蛋白修饰可显著提高单倍体诱导效率，为作物育种提供新路径。 — 原文：Overcoming the Epigenetic Barrier to BABY BOOM-mediated Parthenogenesis.</description>
       <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[Nature Plants] 授粉时机调控让小麦孤雌生殖效率从8%跃升至54%：TaBBM1A可控双单倍体育种新路线</title>
-      <link>https://doi.org/10.1038/s41477-026-02477-4</link>
-      <guid isPermaLink="false">10.1038/s41477-026-02477-4</guid>
-      <description>在小麦卵细胞中异位表达TaBBM1A触发高效孤雌生殖，通过调控授粉时机将单倍体诱导率从8.38%提升至53.96%，且籽粒败育极少。 — 原文：Manipulating pollination timing modulates BABY BOOM-mediated parthenogenesis in wheat.</description>
-      <category>AI与智能育种</category>
-    </item>
-    <item>
-      <title>[Plant Physiology] GWAS解锁玉米种子根数调控新基因：ZmEXO70与扩张蛋白簇的功能分化</title>
-      <link>https://doi.org/10.1093/plphys/kiag911</link>
-      <guid isPermaLink="false">10.1093/plphys/kiag911</guid>
-      <description>全基因组关联分析定位20个玉米种子根数QTL，通过突变体和CRISPR验证ZmEXO70负调控种子根形成且不影响根系水力，并揭示扩张蛋白基因簇已发生功能分化。 — 原文：Genome-wide association study unveils members of multigene families controlling seminal root number in maize.</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[Plant Comm] 玉米穗腋生分生组织时空起始新机制：KN1与ZmLAX2/BA1拮抗调控miR394的转录组-小RNA图谱解析</title>
-      <link>https://doi.org/10.1016/j.xplc.2026.102253</link>
-      <guid isPermaLink="false">10.1016/j.xplc.2026.102253</guid>
-      <description>构建玉米腋生组织72库mRNA-小RNA图谱，揭示KN1抑制、ZmLAX2/BA1激活miR394时空表达，经ZmLCR1调控腋生分生组织起始与穗发育。 — 原文：A transcriptome-small RNA atlas reveals stage-specific regulation of miR394 by KN1 and ZmLAX2-BA1 underlying spatiotemporal initiation of ear meristem in maize.</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[The Plant Cell] 植物蛋白O-葡萄糖基化首获证实：AtPoGluT1鉴定与化学蛋白质组学全景绘制</title>
-      <link>https://doi.org/10.1093/plcell/koag384</link>
-      <guid isPermaLink="false">10.1093/plcell/koag384</guid>
-      <description>该研究首次在拟南芥中鉴定出植物蛋白O-葡萄糖基转移酶AtPoGluT1，并利用化学酶法标记与化学蛋白质组学绘制了数百个O-葡萄糖基化蛋白图谱，填补了植物糖生物学的重要空白。 — 原文：Protein O-Glucosylation in Plants: Identification of AtPoGluT1 and Chemoproteomic Profiling Its O-Glucoproteins in Arabidopsis.</description>
-      <category>AI与智能育种</category>
-    </item>
-    <item>
-      <title>[The Plant Cell] CPK28-ERF109-MYB15模块： chilling胁迫下根尖分生区细胞死亡与恢复的双相调控开关</title>
-      <link>https://doi.org/10.1093/plcell/koag386</link>
-      <guid isPermaLink="false">10.1093/plcell/koag386</guid>
-      <description>发现CPK28磷酸化ERF109促其降解以限制冷胁迫下根尖分生区细胞死亡，而胁迫解除后ERF109转而激活细胞周期基因CYCB1;1驱动分生区再激活，揭示同一转录因子在胁迫与恢复期的双相功能。 — 原文：ERF109 coordinates chilling-induced root meristem cell death and post-stress recovery.</description>
-      <category>合成生物学与代谢</category>
     </item>
   </channel>
 </rss>
