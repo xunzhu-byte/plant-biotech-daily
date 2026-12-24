@@ -5,7 +5,42 @@
     <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
     <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 03:28:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:33:34 +0000</lastBuildDate>
+    <item>
+      <title>[PBJ] 本氏烟草中苄基异喹啉生物碱的模块化从头合成：从黄连素到多骨架BIA的底盘重构</title>
+      <link>https://doi.org/10.1111/pbi.70816</link>
+      <guid isPermaLink="false">10.1111/pbi.70816</guid>
+      <description>通过模块化代谢工程在本氏烟草中重构苄基异喹啉生物碱通路，优化前体供应与限速酶，实现黄连素及多种BIA骨架的从头合成。 — 原文：De Novo Biosynthesis of Benzylisoquinoline Alkaloids in Nicotiana benthamiana.</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[PBJ] 烟草BY-2细胞工厂产出人源IDUA酶，首证植物源酶替代疗法可穿透血脑屏障改善MPS I小鼠神经与运动表型</title>
+      <link>https://doi.org/10.1111/pbi.70814</link>
+      <guid isPermaLink="false">10.1111/pbi.70814</guid>
+      <description>利用烟草BY-2悬浮细胞分泌表达人α-L-艾杜糖醛酸酶，纯度&gt;95%、回收率53%，在IDUA敲除小鼠中显著提升肝脾脑酶活并改善运动与形态，首次提供植物源hIDUA体内疗效证据。 — 原文：Tobacco BY-2 Cell-Derived IDUA Corrects IDUA Deficiency in a Mouse Model of MPS I.</description>
+      <category>AI与智能育种</category>
+    </item>
+    <item>
+      <title>[Plant Physiology] 小RNA结合蛋白La加持PE系统：拟南芥先导编辑效率最高提升58倍，突破NG PAM与片段替换瓶颈</title>
+      <link>https://doi.org/10.1093/plphys/kiag954</link>
+      <guid isPermaLink="false">10.1093/plphys/kiag954</guid>
+      <description>通过引入小RNA结合蛋白La并抑制内源RDR6，构建PE-At优化系统，在拟南芥稳定株系中实现2至58倍编辑效率提升，并拓展至NG PAM靶点及34 bp插入与51 bp替换。 — 原文：Development and application of prime editors assisted by the small RNA-binding protein La in Arabidopsis.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[Molecular Plant] 杨树ASX激酶拮抗PXY-SERK复合体组装，精准限制形成层增殖以协调木质部分化</title>
+      <link>https://doi.org/10.1016/j.molp.2026.12.012</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.12.012</guid>
+      <description>杨树中鉴定出受体激酶ASX，通过配体敏感方式拮抗PXY-SERK复合体组装，将TDIF肽信号与生长素稳态整合，精确限制形成层增殖并促进木质部分化。 — 原文：The receptor-like kinase ASX antagonizes PXY-SERK complex assembly to restrict cambial proliferation in Populus.</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[PBJ] 启动子编辑OsACCase：水稻抗除草剂不付生长代价的精准调控新范式</title>
+      <link>https://doi.org/10.1111/pbi.70819</link>
+      <guid isPermaLink="false">10.1111/pbi.70819</guid>
+      <description>通过启动子编辑精细调控水稻乙酰辅酶A羧化酶基因OsACCase表达，获得广谱除草剂抗性且不牺牲产量与生长，为作物抗逆育种提供无负效应的精准调控策略。 — 原文：Promoter Editing of OsACCase Yields Herbicide-Tolerant Rice Without Growth Trade-Offs.</description>
+      <category>抗逆与广谱免疫</category>
+    </item>
     <item>
       <title>[Plant Comm] 可编程MYB枢纽：从信号整合中心到作物适应性工程化设计</title>
       <link>https://doi.org/10.1016/j.xplc.2026.102263</link>
@@ -319,41 +354,6 @@
       <link>https://doi.org/10.1016/j.molp.2026.10.015</link>
       <guid isPermaLink="false">10.1016/j.molp.2026.10.015</guid>
       <description>该研究鉴定出水稻受体样胞质激酶RLCK185是OsCERK1介导几丁质感知与免疫信号转导的关键下游元件，揭示了水稻模式触发免疫中MAPK级联激活的分子机制。 — 原文：OsCERK1-Mediated Chitin Perception and Immune Signaling Requires Receptor-like Cytoplasmic Kinase 185 to Activate an MAPK Cascade in Rice.</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[The Plant Cell] 抗坏血酸不止是抗氧化剂：多组学揭示其作为代谢信号重塑拟南芥基因表达、翻译与DNA甲基化</title>
-      <link>https://doi.org/10.1093/plcell/koag388</link>
-      <guid isPermaLink="false">10.1093/plcell/koag388</guid>
-      <description>多组学分析表明抗坏血酸在拟南芥中作为代谢信号，调控转录、翻译、DNA甲基化与光合作用，并鉴定出甲硫氨酸合成酶1为其候选结合蛋白。 — 原文：A Systems Biology dissection of the Ascorbate-Mediated Response in Arabidopsis.</description>
-      <category>合成生物学与代谢</category>
-    </item>
-    <item>
-      <title>[The Plant Cell] 番茄SlYABBY2b整合光温信号调控下胚轴伸长与产量</title>
-      <link>https://doi.org/10.1093/plcell/koag389</link>
-      <guid isPermaLink="false">10.1093/plcell/koag389</guid>
-      <description>番茄C2C2锌指蛋白SlYABBY2b作为光温信号枢纽，通过抑制SlDELLA调控下胚轴伸长，其突变产生半矮化并增产表型。 — 原文：The C2C2 zinc finger protein SlYABBY2b mediates photothermal signaling to control hypocotyl elongation and yield in tomato.</description>
-      <category>发育与高效再生</category>
-    </item>
-    <item>
-      <title>[JIPB] 植物细胞外囊泡：绿色纳米载体如何重塑作物保护与生产的可持续未来</title>
-      <link>https://doi.org/10.1111/jipb.70480</link>
-      <guid isPermaLink="false">10.1111/jipb.70480</guid>
-      <description>系统综述植物源囊泡样纳米颗粒（PDVLNs）作为天然脂质双层纳米载体，在核酸、农药、生物刺激素等活性物质递送中的生物学基础与农业应用前景。 — 原文：Plant extracellular vesicles: Green nanocarriers for sustainable crop protection and production.</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[Molecular Plant] 线粒体新枢纽D3：破解水稻稻瘟病广谱抗性的代谢开关</title>
-      <link>https://doi.org/10.1016/j.molp.2026.12.004</link>
-      <guid isPermaLink="false">10.1016/j.molp.2026.12.004</guid>
-      <description>研究发现线粒体蛋白D3通过调控能量代谢与活性氧平衡，赋予水稻对稻瘟病的广谱抗性，为抗病育种提供新靶点。 — 原文：D3 takes a mitochondrial route to rice blast resistance.</description>
-      <category>抗逆与广谱免疫</category>
-    </item>
-    <item>
-      <title>[Molecular Plant] 突破表观遗传屏障：BABY BOOM介导的孤雌生殖效率提升新策略</title>
-      <link>https://doi.org/10.1016/j.molp.2026.12.005</link>
-      <guid isPermaLink="false">10.1016/j.molp.2026.12.005</guid>
-      <description>研究发现BABY BOOM介导的孤雌生殖受表观遗传屏障限制，通过靶向去甲基化或组蛋白修饰可显著提高单倍体诱导效率，为作物育种提供新路径。 — 原文：Overcoming the Epigenetic Barrier to BABY BOOM-mediated Parthenogenesis.</description>
       <category>基因编辑与递送</category>
     </item>
   </channel>
