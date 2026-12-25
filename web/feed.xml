@@ -5,7 +5,42 @@
     <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
     <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 03:33:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 03:16:38 +0000</lastBuildDate>
+    <item>
+      <title>[PBJ] 微针贴片实现种子无损基因分型：免研磨DNA提取为育种加速</title>
+      <link>https://doi.org/10.1111/pbi.70817</link>
+      <guid isPermaLink="false">10.1111/pbi.70817</guid>
+      <description>该研究开发基于微针的种子无损DNA提取技术，无需破坏种子即可完成基因分型，为高通量育种筛选与种质资源保护提供新工具。 — 原文：Correction to 'Non-Destructive Seed Genotyping via Microneedle-Based DNA Extraction'.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[PBJ] 杨树多胺合成新机制：PagSAMDC4a调控干旱下导管分化与抗逆生长平衡</title>
+      <link>https://doi.org/10.1111/pbi.70823</link>
+      <guid isPermaLink="false">10.1111/pbi.70823</guid>
+      <description>该研究揭示杨树S-腺苷甲硫氨酸脱羧酶PagSAMDC4a通过调控多胺合成影响木质部导管分化，为干旱条件下兼顾抗逆与生长的林木分子育种提供关键靶点。 — 原文：Correction to 'PagSAMDC4a-Mediated Polyamine Synthesis Regulate Vessel Differentiation Under Drought Stress Conditions in Poplar'.</description>
+      <category>抗逆与广谱免疫</category>
+    </item>
+    <item>
+      <title>[Molecular Plant] N端融合HNH结构域：破解Type V Cas12核酸酶编辑效率瓶颈的通用策略</title>
+      <link>https://doi.org/10.1016/j.molp.2026.12.013</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.12.013</guid>
+      <description>通过在Type V Cas12核酸酶N端融合HNH结构域，显著提升多种Cas12家族成员的基因组编辑效率，为植物基因编辑工具优化提供模块化通用方案。 — 原文：Enhancing the editing efficiency of Type V Cas12 nucleases via N-terminal fusion of an HNH domain.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[The Plant Cell] 染色质重塑因子ZmASI3通过缩短开花吐丝间隔保障玉米干旱下产量稳定</title>
+      <link>https://doi.org/10.1093/plcell/koag398</link>
+      <guid isPermaLink="false">10.1093/plcell/koag398</guid>
+      <description>鉴定出SHPRH亚家族染色质重塑因子ZmASI3，通过降低ERF与HSP位点染色质可及性、抑制其表达来缩短干旱下开花吐丝间隔，敲除下游靶点ZmHSP18C或ZmERF112可提升田间干旱产量。 — 原文：Chromatin Remodeler ZmASI3 Sustains Maize Yield Stability under Drought Stress.</description>
+      <category>抗逆与广谱免疫</category>
+    </item>
+    <item>
+      <title>[New Phytologist] 欧拉示性数变换赋能植物形态深度学习：从四百万标本叶形分类到叶脉预测</title>
+      <link>https://doi.org/10.1111/nph.71848</link>
+      <guid isPermaLink="false">10.1111/nph.71848</guid>
+      <description>用拓扑数据分析中的欧拉示性数变换将植物二维轮廓转为图像化表示，结合CNN实现百万级标本叶形分类，并首次从叶片几何预测葡萄叶脉结构。 — 原文：The Euler Characteristic Transform enables classification of complex plant shapes and prediction of leaf venation from blade geometry.</description>
+      <category>AI与智能育种</category>
+    </item>
     <item>
       <title>[PBJ] 本氏烟草中苄基异喹啉生物碱的模块化从头合成：从黄连素到多骨架BIA的底盘重构</title>
       <link>https://doi.org/10.1111/pbi.70816</link>
@@ -320,41 +355,6 @@
       <guid isPermaLink="false">10.1111/jipb.70486</guid>
       <description>该研究改造组织预处理与杂交流程，建立高灵敏植物RCA-FISH方法，实现玉米穗28个标记基因空间定位，并验证scRNA-seq细胞类型与共表达网络。 — 原文：pRCA-FISH facilitates multiplex visualization of spatial transcript patterns in plant tissues.</description>
       <category>AI与智能育种</category>
-    </item>
-    <item>
-      <title>[Molecular Plant] AI破解植物HAK转运蛋白ATP/ADP结合域，开启钾营养智能育种新范式</title>
-      <link>https://doi.org/10.1016/j.molp.2026.12.002</link>
-      <guid isPermaLink="false">10.1016/j.molp.2026.12.002</guid>
-      <description>利用AI结构预测与进化分析，首次在植物HAK钾转运蛋白中发现全新ATP/ADP结合域，揭示能量调控钾吸收的分子机制，为智能设计高钾效作物提供靶点。 — 原文：AI-guided discovery of a novel ATP/ADP binding domain in plant HAK transporters.</description>
-      <category>AI与智能育种</category>
-    </item>
-    <item>
-      <title>[Molecular Plant] 转录与转录后双重调控OsNHX2：液泡膜转运体掌控水稻细胞内K+积累以决定耐寒性</title>
-      <link>https://doi.org/10.1016/j.molp.2026.10.002</link>
-      <guid isPermaLink="false">10.1016/j.molp.2026.10.002</guid>
-      <description>该研究揭示水稻液泡膜Na+/H+反向转运体OsNHX2受转录与转录后双重调控，通过控制细胞内K+积累增强耐寒性，为耐寒水稻分子育种提供新靶点。 — 原文：Transcriptional and post-transcriptional regulation of OsNHX2 encoding a tonoplast-localized transporter controls intracellular K+ accumulation to regulate cold tolerance in rice</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[Molecular Plant] 番茄10基因硝酸盐转运蛋白簇TANG协同调控果实甜度与大小</title>
-      <link>https://doi.org/10.1016/j.molp.2026.09.004</link>
-      <guid isPermaLink="false">10.1016/j.molp.2026.09.004</guid>
-      <description>发现番茄10个硝酸盐转运蛋白基因组成的TANG基因簇，通过调控氮素分配同时决定果实糖分积累与体积，为高产优质番茄育种提供新靶点。 — 原文：The TANG cluster comprising 10 nitrate transporter genes controls fruit sweetness and size in tomato</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[Molecular Plant] SAPK10-RISBZ1-ABT轴驱动胚乳向胚ABA转运，破解水稻穗发芽抗性难题</title>
-      <link>https://doi.org/10.1016/j.molp.2026.09.017</link>
-      <guid isPermaLink="false">10.1016/j.molp.2026.09.017</guid>
-      <description>揭示水稻胚乳至胚的ABA转运新通路SAPK10-RISBZ1-ABT，通过增强胚中ABA积累显著提升穗发芽抗性，为抗穗发芽育种提供新靶点。 — 原文：An SAPK10-RISBZ1-ABT axis promotes endosperm-to-embryo ABA transport to enhance pre-harvest sprouting tolerance in rice</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[Molecular Plant] 水稻几丁质免疫信号新枢纽：OsCERK1招募RLCK185激活MAPK级联反应</title>
-      <link>https://doi.org/10.1016/j.molp.2026.10.015</link>
-      <guid isPermaLink="false">10.1016/j.molp.2026.10.015</guid>
-      <description>该研究鉴定出水稻受体样胞质激酶RLCK185是OsCERK1介导几丁质感知与免疫信号转导的关键下游元件，揭示了水稻模式触发免疫中MAPK级联激活的分子机制。 — 原文：OsCERK1-Mediated Chitin Perception and Immune Signaling Requires Receptor-like Cytoplasmic Kinase 185 to Activate an MAPK Cascade in Rice.</description>
-      <category>基因编辑与递送</category>
     </item>
   </channel>
 </rss>
