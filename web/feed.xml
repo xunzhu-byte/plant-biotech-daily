@@ -5,7 +5,42 @@
     <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
     <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 25 Dec 2026 03:16:38 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 03:11:39 +0000</lastBuildDate>
+    <item>
+      <title>[Molecular Plant] 第四届树木基因组学、生理学与分子育种国际研讨会会议报告：基因编辑与递送技术驱动木本植物精准育种新范式</title>
+      <link>https://doi.org/10.1016/j.molp.2026.12.014</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.12.014</guid>
+      <description>会议报告系统梳理树木基因组学、生理学与分子育种前沿进展，重点聚焦基因编辑与递送技术在木本植物中的突破性应用与产业化路径。 — 原文：Meeting report on the 4th International Symposium on Tree Genomics, Physiology and Molecular Breeding.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[Plant Comm] 小麦DNA病毒CP转录本m6A修饰加速降解：宿主表观转录组精准限制病毒积累</title>
+      <link>https://doi.org/10.1016/j.xplc.2026.102264</link>
+      <guid isPermaLink="false">10.1016/j.xplc.2026.102264</guid>
+      <description>利用GLORI-seq在单核苷酸分辨率下鉴定小麦矮缩病毒CP转录本A1121位点m6A修饰，揭示宿主甲基转移酶TaMTA通过加速病毒mRNA降解限制DNA病毒积累。 — 原文：N6-methyladenosine modification in the CP transcript of a plant DNA virus accelerates its decay to restrict viral accumulation in wheat.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[New Phytologist] 云杉并非浅根吸水：三年同位素数据揭示深层土壤水贡献超八成</title>
+      <link>https://doi.org/10.1111/nph.71873</link>
+      <guid isPermaLink="false">10.1111/nph.71873</guid>
+      <description>连续三年稳定水同位素与贝叶斯混合模型证明，亚高山挪威云杉主要依赖50–70 cm深层土壤水，而非传统认为的0–10 cm表层，颠覆了云杉浅根吸水认知并揭示其干旱脆弱性。 — 原文：Deep soil water as a dominant source for spruce water uptake in a subalpine forest: evidence from multiyear isotope data</description>
+      <category>抗逆与广谱免疫</category>
+    </item>
+    <item>
+      <title>[Plant Physiology] 茶树多酚氧化酶被胁迫“剪开”后启动茶黄素信号，重塑植物应激感知新范式</title>
+      <link>https://doi.org/10.1093/plphys/kiag924</link>
+      <guid isPermaLink="false">10.1093/plphys/kiag924</guid>
+      <description>茶树叶绿体多酚氧化酶（PPO）在逆境下经低pH依赖的蛋白水解激活，将儿茶素氧化为茶黄素（TF3G），后者通过HSP90触发类UPR内质网应激与PCD信号，揭示PPO作为保守胁迫感受器的新机制。 — 原文：Stress-induced activation of Polyphenol oxidase triggers an oxidized flavonoids-mediated signaling in Camellia sinensis</description>
+      <category>抗逆与广谱免疫</category>
+    </item>
+    <item>
+      <title>[Plant Physiology] 水稻I型MADS-box新机制：OsMADS89核招募OsMADS78/79激活中央细胞发育</title>
+      <link>https://doi.org/10.1093/plphys/kiag956</link>
+      <guid isPermaLink="false">10.1093/plphys/kiag956</guid>
+      <description>揭示水稻Mγ亚支OsMADS89通过核定位信号招募Mα蛋白OsMADS78/79形成异源二聚体，转录激活中央细胞发育关键基因，缺失导致雌性完全不育。 — 原文：Nuclear Recruitment of OsMADS78/79 by OsMADS89 Is Required for Transcriptional Activation of Central Cell Development in Rice.</description>
+      <category>AI与智能育种</category>
+    </item>
     <item>
       <title>[PBJ] 微针贴片实现种子无损基因分型：免研磨DNA提取为育种加速</title>
       <link>https://doi.org/10.1111/pbi.70817</link>
@@ -320,41 +355,6 @@
       <guid isPermaLink="false">10.1093/plcell/koag391</guid>
       <description>综述系统梳理植物内含子作为顺式调控元件与表观遗传平台的双重角色，提出内含子内四类启动子模型，颠覆“垃圾DNA”传统认知。 — 原文：From junkyard to gold mine: The intricate genetic and epigenetic regulation mediated by plant introns.</description>
       <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[Nature Plants] Nature Plants | 小麦条锈菌AvrYr7基因克隆：序列与表达变异驱动Yr7免疫逃逸的分子机制</title>
-      <link>https://doi.org/10.1038/s41477-026-02481-8</link>
-      <guid isPermaLink="false">10.1038/s41477-026-02481-8</guid>
-      <description>首次克隆小麦条锈菌无毒基因AvrYr7，揭示其与Yr7蛋白直接互作，并发现6个等位变异通过非同义突变、转座子插入和表达多态性逃逸识别的进化路径。 — 原文：The polymorphic wheat stripe rust effector gene AvrYr7 evades Yr7 recognition through sequence and expression variation.</description>
-      <category>抗逆与广谱免疫</category>
-    </item>
-    <item>
-      <title>[PBJ] 内质网相关降解E2/E3模块OsUBC11-OsGP78双向调控水稻抗病与产量的权衡</title>
-      <link>https://doi.org/10.1111/pbi.70811</link>
-      <guid isPermaLink="false">10.1111/pbi.70811</guid>
-      <description>水稻ERAD相关E2/E3复合体OsUBC11-OsGP78通过泛素化降解免疫负调控因子OsPti1a和粒型正调控因子OsPPKL2，实现抗稻瘟病与产量的双向权衡调控。 — 原文：An ERAD-Related E2/E3 Pair Regulates the Trade-Off Between Immunity and Yield in Rice.</description>
-      <category>抗逆与广谱免疫</category>
-    </item>
-    <item>
-      <title>[Plant Physiology] 内质网应激转录因子OsbZIP39通过OsSPX2负调控水稻磷稳态，Hap3单倍型实现磷高效育种</title>
-      <link>https://doi.org/10.1093/plphys/kiag918</link>
-      <guid isPermaLink="false">10.1093/plphys/kiag918</guid>
-      <description>揭示内质网应激响应因子OsbZIP39直接激活OsSPX2抑制磷吸收与转运，敲除或替换为Hap3可提升磷转运效率且不牺牲产量，为磷高效水稻育种提供新靶点。 — 原文：Endoplasmic Reticulum Stress-Responsive Regulator OsbZIP39 Maintains Phosphate Homeostasis by Regulating OsSPX2 in Rice.</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[Nature Plants] 表观遗传与生长素信号交汇：重塑植物胚胎发育的分子新机制</title>
-      <link>https://doi.org/10.1038/s41477-026-02516-0</link>
-      <guid isPermaLink="false">10.1038/s41477-026-02516-0</guid>
-      <description>该研究揭示表观遗传修饰与生长素信号通路在植物胚胎发生中的协同调控机制，为作物胚胎发育工程与精准育种提供了全新分子靶点。 — 原文：Epigenetics meets auxin to shape embryogenesis.</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[JIPB] pRCA-FISH：多轮杂交点亮玉米穗发育空间转录图谱，精准注释单细胞未知细胞类型</title>
-      <link>https://doi.org/10.1111/jipb.70486</link>
-      <guid isPermaLink="false">10.1111/jipb.70486</guid>
-      <description>该研究改造组织预处理与杂交流程，建立高灵敏植物RCA-FISH方法，实现玉米穗28个标记基因空间定位，并验证scRNA-seq细胞类型与共表达网络。 — 原文：pRCA-FISH facilitates multiplex visualization of spatial transcript patterns in plant tissues.</description>
-      <category>AI与智能育种</category>
     </item>
   </channel>
 </rss>
