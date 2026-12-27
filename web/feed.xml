@@ -5,7 +5,42 @@
     <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
     <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 03:11:39 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 02:43:22 +0000</lastBuildDate>
+    <item>
+      <title>[PBJ] 理性设计三聚体VZV gB：植物分子农场高产表达与巨噬细胞靶向免疫增效</title>
+      <link>https://doi.org/10.1111/pbi.70829</link>
+      <guid isPermaLink="false">10.1111/pbi.70829</guid>
+      <description>通过稳定化突变与Furin位点去除，在本氏烟中高产表达VZV gBΔF H527P（达300 mg/kg），其高甘露糖型N-糖基化显著增强巨噬细胞摄取与小鼠抗体应答。 — 原文：Rational Design of Plant-Derived Trimeric VZV gB Significantly Enhances Macrophages Uptake and Immune Effects.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[PBJ] 大豆GmAK-HSDH1打通光合碳同化与种子蛋白储存的源库协同开关</title>
+      <link>https://doi.org/10.1111/pbi.70827</link>
+      <guid isPermaLink="false">10.1111/pbi.70827</guid>
+      <description>大豆双功能酶GmAK-HSDH1通过叶绿体互作与氨基酸转运协同提升净光合速率和种子蛋白含量，且不牺牲产量与含油量，为破解源库权衡提供新靶点。 — 原文：GmAK-HSDH1 Coordinates Carbon-Nitrogen Metabolism to Promote Seed Protein Accumulation in Soybean.</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[PBJ] 解码作物种子大小：母体-合子-激素调控框架的保守与分化及智能育种新路径</title>
+      <link>https://doi.org/10.1111/pbi.70806</link>
+      <guid isPermaLink="false">10.1111/pbi.70806</guid>
+      <description>多作物比较基因组学系统梳理母体-合子-激素（MZH）调控模块，揭示种子大小调控的保守节点与谱系分化规律，为基因编辑与多基因模块聚合育种提供预测性框架。 — 原文：Decoding Crop Seed Size: Conservation and Divergence of the Maternal-Zygotic-Hormonal Regulatory Framework.</description>
+      <category>AI与智能育种</category>
+    </item>
+    <item>
+      <title>[Plant Physiology] 从群体平均到单细胞分辨率：植物单细胞与单核测序技术如何重塑发育与环境应答研究</title>
+      <link>https://doi.org/10.1093/plphys/kiag953</link>
+      <guid isPermaLink="false">10.1093/plphys/kiag953</guid>
+      <description>系统回顾植物单细胞/单核测序从技术突破到机制解析的演进，揭示细胞类型特异性调控如何驱动发育与环境适应，并展望跨物种细胞图谱。 — 原文：From Bulk to Single-Cell: A Retrospective on the High-Resolution Revolution in Plant Sciences.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[Plant Comm] 节律性备战：植物抗寒中生物计时与防御的时空整合新框架</title>
+      <link>https://doi.org/10.1016/j.xplc.2026.102265</link>
+      <guid isPermaLink="false">10.1016/j.xplc.2026.102265</guid>
+      <description>提出“节律性备战”统一框架：植物通过昼夜节律预先编排代谢与转录状态，在冷胁迫来临前精准提升抗性，避免持续激活防御带来的产量代价。 — 原文：Rhythmic readiness: the essential integration of biological timing in plant cold tolerance.</description>
+      <category>合成生物学与代谢</category>
+    </item>
     <item>
       <title>[Molecular Plant] 第四届树木基因组学、生理学与分子育种国际研讨会会议报告：基因编辑与递送技术驱动木本植物精准育种新范式</title>
       <link>https://doi.org/10.1016/j.molp.2026.12.014</link>
@@ -320,41 +355,6 @@
       <guid isPermaLink="false">10.1093/plphys/kiag936</guid>
       <description>构建番茄不定根7,248细胞单细胞转录组图谱，结合原生质体与细胞核双轨验证，锁定LEA3为维管柱富集模块枢纽、DOF11为其上游激活因子，为作物不定根发生提供细胞分辨率资源。 — 原文：Single-cell atlas of vascular-associated programs in tomato adventitious root formation.</description>
       <category>AI与智能育种</category>
-    </item>
-    <item>
-      <title>[PBJ] CRISPR编辑TAGL1与天然rin突变体F1杂交：杂合效应协同延长番茄货架期且不损果实品质</title>
-      <link>https://doi.org/10.1111/pbi.70792</link>
-      <guid isPermaLink="false">10.1111/pbi.70792</guid>
-      <description>通过CRISPR编辑TAGL1与天然rin突变体构建F1杂交种，利用双基因杂合效应显著延长番茄货架期，同时保持果实品质不受影响。 — 原文：Harnessing CRISPR-Edited TAGL1 and Natural rin Mutants in F1 Hybrids Extends Tomato Shelf Life Through Combined Heterozygous Effects Without Compromising Fruit Quality.</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[Nature Plants] 冷冻电镜捕获叶绿体核糖体天然动态：2.1Å解析翻译延伸九种中间态，揭示植物特有结构特征</title>
-      <link>https://doi.org/10.1038/s41477-026-02495-2</link>
-      <guid isPermaLink="false">10.1038/s41477-026-02495-2</guid>
-      <description>首次以2.1-3.0Å冷冻电镜解析烟草叶绿体70S核糖体活跃翻译的九种延伸中间态，揭示保守催化核心与叶绿体及物种特异性结构修饰的协同机制。 — 原文：Capturing native ribosome structural dynamics with cryo-EM reveals plant-specific features of protein synthesis in the chloroplast.</description>
-      <category>合成生物学与代谢</category>
-    </item>
-    <item>
-      <title>[New Phytologist] 杨树单细胞图谱绘制茎尖表皮全景，锁定毛状体特异启动子赋能细胞类型靶向代谢工程</title>
-      <link>https://doi.org/10.1111/nph.71791</link>
-      <guid isPermaLink="false">10.1111/nph.71791</guid>
-      <description>构建杨树717茎尖单细胞转录组图谱，解析表皮异质性并鉴定毛状体特异基因与启动子，为木本植物细胞类型靶向代谢工程提供数据驱动工具。 — 原文：A comprehensive epidermal map from a poplar single‐cell shoot atlas reveals new trichome‐specific genes</description>
-      <category>合成生物学与代谢</category>
-    </item>
-    <item>
-      <title>[Plant Physiology] 百年回望：植物损伤再生的激素与转录调控网络——从ERF115到WOX家族的分化逻辑</title>
-      <link>https://doi.org/10.1093/plphys/kiag923</link>
-      <guid isPermaLink="false">10.1093/plphys/kiag923</guid>
-      <description>这篇百年综述系统梳理了植物损伤后从头器官发生与组织修复的激素-转录调控机制，重点解析ERF115、ESR1与WOX家族成员在再生响应中的分工与特异性。 — 原文：To live by yourself or connected with your neighbors: regulatory mechanisms underlying wound-induced regeneration in plants.</description>
-      <category>发育与高效再生</category>
-    </item>
-    <item>
-      <title>[The Plant Cell] 从基因垃圾场到金矿：植物内含子介导的转录与表观遗传调控新图景</title>
-      <link>https://doi.org/10.1093/plcell/koag391</link>
-      <guid isPermaLink="false">10.1093/plcell/koag391</guid>
-      <description>综述系统梳理植物内含子作为顺式调控元件与表观遗传平台的双重角色，提出内含子内四类启动子模型，颠覆“垃圾DNA”传统认知。 — 原文：From junkyard to gold mine: The intricate genetic and epigenetic regulation mediated by plant introns.</description>
-      <category>基因编辑与递送</category>
     </item>
   </channel>
 </rss>
