@@ -5,7 +5,42 @@
     <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
     <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 27 Dec 2026 02:43:22 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:01:22 +0000</lastBuildDate>
+    <item>
+      <title>[New Phytologist] 从病原感知到防御激素：植物免疫信号通路的亿年演化全景</title>
+      <link>https://doi.org/10.1111/nph.71864</link>
+      <guid isPermaLink="false">10.1111/nph.71864</guid>
+      <description>综述EvoMPMI领域最新进展，揭示植物免疫从病原感知到防御激素信号在数亿年陆生植物演化中的起源、扩张与多样化规律。 — 原文：Evolution of plant immune signalling: from pathogen perception to defence hormones.</description>
+      <category>抗逆与广谱免疫</category>
+    </item>
+    <item>
+      <title>[New Phytologist] 核糖体肽出口通道与P柄蛋白天然变异揭示植物耐寒新机制：蛋白互作而非稳定性是关键</title>
+      <link>https://doi.org/10.1111/nph.71853</link>
+      <guid isPermaLink="false">10.1111/nph.71853</guid>
+      <description>通过对玉米、拟南芥和水稻核糖体蛋白序列比对，发现耐寒相关变异富集于肽出口通道和P柄区域，且不降低蛋白稳定性，而是可能通过改变蛋白互作介导冷适应。 — 原文：Natural variation in peptide exit tunnel and P-stalk ribosomal proteins suggests a role for protein-protein interactions in plant cold tolerance.</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[Plant Physiology] 根结线虫效应子Minc02097劫持宿主剪接因子SF7，重编程RNA加工促感病</title>
+      <link>https://doi.org/10.1093/plphys/kiag959</link>
+      <guid isPermaLink="false">10.1093/plphys/kiag959</guid>
+      <description>根结线虫分泌效应子Minc02097入核靶向剪接因子SF7，协同调控宿主转录组与全基因组可变剪接，揭示病原操纵RNA加工促寄生的新范式。 — 原文：The root-knot nematode effector Minc02097 targets the splicing factor SF7 to reprogram host RNA processing and promote susceptibility.</description>
+      <category>AI与智能育种</category>
+    </item>
+    <item>
+      <title>[Plant Physiology] 保卫细胞膜转运与气孔工程前沿：CO₂感知、钙通道与离子通道改造的批判性审视</title>
+      <link>https://doi.org/10.1093/plphys/kiag930</link>
+      <guid isPermaLink="false">10.1093/plphys/kiag930</guid>
+      <description>系统梳理近五年保卫细胞CO₂感知、Ca²⁺通道本质及离子通道生物工程三大热点，批判性评估文献并指明提升作物气候韧性的气孔工程方向。 — 原文：Current Matters in Guard Cell Membrane Transport and Stomatal Engineering.</description>
+      <category>AI与智能育种</category>
+    </item>
+    <item>
+      <title>[Plant Physiology] 从bri1到BIN2：油菜素内酯信号通路三十年，如何重塑植物生长与环境适应</title>
+      <link>https://doi.org/10.1093/plphys/kiag929</link>
+      <guid isPermaLink="false">10.1093/plphys/kiag929</guid>
+      <description>系统回顾油菜素内酯信号从受体激酶感知到GSK3类激酶BIN2胞内抑制的核心框架，梳理BR时空活性、运输机制及光信号交叉调控，并展望未来研究方向。 — 原文：Brassinosteroid signaling and its impact on growth: past, present, and future.</description>
+      <category>合成生物学与代谢</category>
+    </item>
     <item>
       <title>[PBJ] 理性设计三聚体VZV gB：植物分子农场高产表达与巨噬细胞靶向免疫增效</title>
       <link>https://doi.org/10.1111/pbi.70829</link>
@@ -320,41 +355,6 @@
       <guid isPermaLink="false">10.1016/j.molp.2026.12.007</guid>
       <description>该研究通过基因编辑与比较基因组学，揭示C4光合作用演化依赖双层调控架构，为作物光合效率改良提供新靶点。 — 原文：A two-tier architecture for the evolution of C4 photosynthesis.</description>
       <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[New Phytologist] ARID-HMG蛋白CsFS2通过乙烯-生长素互作网络调控黄瓜果实伸长</title>
-      <link>https://doi.org/10.1111/nph.71838</link>
-      <guid isPermaLink="false">10.1111/nph.71838</guid>
-      <description>鉴定ARID-HMG蛋白CsFS2为黄瓜果实伸长正调控因子，揭示其通过直接结合CsERF1A与CsPIN7启动子协调乙烯与生长素稳态的转录调控机制。 — 原文：The ARID-HMG protein CsFS2 regulates cucumber fruit elongation in association with ethylene and auxin.</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[JIPB] 从保守模块到网络重连：陆生植物根系发育程序的演化与可塑性全景</title>
-      <link>https://doi.org/10.1111/jipb.70489</link>
-      <guid isPermaLink="false">10.1111/jipb.70489</guid>
-      <description>系统区分调控因子的保守与其空间部署、网络连接及发育输出的保守，构建跨陆生植物根系发育比较框架，并展望单细胞、空间组学与基因编辑驱动的非模式植物根系研究。 — 原文：Developmental modules shaping plant root systems: Conserved and divergent genetic networks across land plants.</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[Nature Plants] 当基因编辑也会犯错：Nature Plants呼吁正视CRISPR脱靶与编辑误差的科学价值</title>
-      <link>https://doi.org/10.1038/s41477-026-02523-1</link>
-      <guid isPermaLink="false">10.1038/s41477-026-02523-1</guid>
-      <description>该文以评论视角重新审视基因编辑中的“错误”——脱靶与意外编辑并非单纯的失败，而是揭示编辑机制、推动精准育种与安全监管的关键科学线索。 — 原文：To err is scientific</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[Molecular Plant] 四套无缺口杂草基因组+WeedOmics多组学平台：杂草研究进入“完整基因组”时代</title>
-      <link>https://doi.org/10.1016/j.molp.2026.12.008</link>
-      <guid isPermaLink="false">10.1016/j.molp.2026.12.008</guid>
-      <description>构建四个杂草物种的无缺口端粒到端粒基因组并整合多组学资源WeedOmics，为杂草抗药性机制解析与精准防控提供一站式数据底座。 — 原文：Four gap-free weed genome assemblies and WeedOmics: an integrated multi-omics resource for weed research.</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[Plant Physiology] 番茄不定根单细胞图谱揭示LEA3标记的维管程序与DOF11调控轴</title>
-      <link>https://doi.org/10.1093/plphys/kiag936</link>
-      <guid isPermaLink="false">10.1093/plphys/kiag936</guid>
-      <description>构建番茄不定根7,248细胞单细胞转录组图谱，结合原生质体与细胞核双轨验证，锁定LEA3为维管柱富集模块枢纽、DOF11为其上游激活因子，为作物不定根发生提供细胞分辨率资源。 — 原文：Single-cell atlas of vascular-associated programs in tomato adventitious root formation.</description>
-      <category>AI与智能育种</category>
     </item>
   </channel>
 </rss>
