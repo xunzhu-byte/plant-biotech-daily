@@ -5,7 +5,42 @@
     <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
     <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 03:01:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:45:56 +0000</lastBuildDate>
+    <item>
+      <title>[PBJ] 多组学锁定香蕉果实高淀粉积累核心调控模块MaBTF3–MaAPS2</title>
+      <link>https://doi.org/10.1111/pbi.70824</link>
+      <guid isPermaLink="false">10.1111/pbi.70824</guid>
+      <description>多组学解析香蕉果实发育中淀粉积累动态，鉴定转录因子MaBTF3正向调控MaAPS2表达，过表达MaAPS2使番茄淀粉粒增大2–3倍，为淀粉类作物改良提供新靶点。 — 原文：Multi‐Omics Reveals the BTF3 – APS2 Module as a Key Regulator of High Starch Accumulation in Banana Fruit</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[PBJ] 禾本科双PGRL1旁系同源蛋白分工协作：PGRL1β快速光保护与PGRL1α持续高光防护拓展光合动态范围</title>
+      <link>https://doi.org/10.1111/pbi.70828</link>
+      <guid isPermaLink="false">10.1111/pbi.70828</guid>
+      <description>禾本科植物通过PGRL1α与PGRL1β两个旁系同源蛋白的互补分工，分别应对持续高光和波动光胁迫，拓展光保护动态范围，为作物光合效率改良提供新靶点。 — 原文：PGRL1 Paralogs Provide Complementary Protection of Photosynthesis at High and Fluctuating Light</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[PBJ] PBJ基因编辑与递送专刊：从递送瓶颈到精准育种的技术跃迁</title>
+      <link>https://doi.org/10.1111/pbi.70822</link>
+      <guid isPermaLink="false">10.1111/pbi.70822</guid>
+      <description>本期专刊聚焦植物基因编辑递送系统的核心突破，系统梳理从载体优化到无外源DNA编辑的技术路线，为精准育种提供全景式技术参考。 — 原文：Issue Information</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[New Phytologist] 叶绿体EX1-LOX4-JAZ1模块串联单线态氧逆行信号与茉莉酸合成，驱动链格孢菌致病性</title>
+      <link>https://doi.org/10.1111/nph.71860</link>
+      <guid isPermaLink="false">10.1111/nph.71860</guid>
+      <description>拟南芥叶绿体类囊体边缘蛋白EX1通过DUF3506结构域招募内被膜LOX4并激活其13-LOX催化活性，促进α-亚麻酸转化为13-HPOT进而合成JA，经JAZ1依赖但COI1非依赖途径激活核基因转录重编程与细胞死亡，最终促进链格孢菌病斑扩展。 — 原文：LOX4 links EXECUTER1 to JA biosynthesis to promote singlet oxygen-mediated Alternaria alternata pathogenicity in Arabidopsis.</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[New Phytologist] 无膜凝聚体：植物逆境下蛋白质稳态的时空组织中枢与可工程化育种新靶点</title>
+      <link>https://doi.org/10.1111/nph.71870</link>
+      <guid isPermaLink="false">10.1111/nph.71870</guid>
+      <description>综述提出生物分子凝聚体是植物蛋白质稳态网络中可逆的时空组织层，既执行应激反应，也可直接充当温度、渗透与病原信号的感受器，为作物抗逆育种提供可工程化靶点。 — 原文：Biomolecular condensates in plants: emerging hubs for proteostasis during stress adaptation.</description>
+      <category>抗逆与广谱免疫</category>
+    </item>
     <item>
       <title>[New Phytologist] 从病原感知到防御激素：植物免疫信号通路的亿年演化全景</title>
       <link>https://doi.org/10.1111/nph.71864</link>
@@ -320,41 +355,6 @@
       <guid isPermaLink="false">10.1093/plcell/koag393</guid>
       <description>拟南芥MYB类转录因子AtMYBL3通过抑制GLK1并激活ORE1，构建三元调控模块，将叶绿体稳态与叶片衰老转录程序精准耦合，保障开花与生殖发育。 — 原文：A regulatory triad of AtMYBL3, GLK1, and ORE1 integrates chloroplast function with transcriptional control of leaf senescence.</description>
       <category>合成生物学与代谢</category>
-    </item>
-    <item>
-      <title>[PBJ] 香蕉MaWRKY72-MabHLH93-MaGH3.8模块整合生长素稳态协调株高与枯萎病抗性</title>
-      <link>https://doi.org/10.1111/pbi.70810</link>
-      <guid isPermaLink="false">10.1111/pbi.70810</guid>
-      <description>该研究鉴定出WRKY转录因子MaWRKY72通过激活生长素结合基因MaGH3.8降低游离IAA水平，在抑制假茎细胞伸长导致矮化的同时增强香蕉枯萎病抗性，揭示了生长-防御权衡的分子枢纽。 — 原文：A MaWRKY72 ‐Centred Regulatory Module Coordinates Plant Height and Fusarium Wilt Resistance in Banana</description>
-      <category>抗逆与广谱免疫</category>
-    </item>
-    <item>
-      <title>[PBJ] 杨树从头驯化：重塑株型架构，为生物经济打造速生高产新作物</title>
-      <link>https://doi.org/10.1111/pbi.70803</link>
-      <guid isPermaLink="false">10.1111/pbi.70803</guid>
-      <description>通过CRISPR编辑杨树株型关键基因，实现从野生到栽培的从头驯化，显著提升生物量并优化木材品质，为木本生物经济作物快速育种提供新范式。 — 原文：De Novo Domestication of Poplar Architecture for the Bioeconomy.</description>
-      <category>从头驯化与产量</category>
-    </item>
-    <item>
-      <title>[New Phytologist] CRA2-CEPD地上部信号模块解码高CO2促进豆科结瘤的碳-氮整合机制</title>
-      <link>https://doi.org/10.1111/nph.71842</link>
-      <guid isPermaLink="false">10.1111/nph.71842</guid>
-      <description>发现蒺藜苜蓿中CRA2-CEPD地上部到根部的系统性信号模块，将高CO2诱导的碳可用性整合进结瘤调控，为气候变化下豆科固氮韧性提供新靶点。 — 原文：A CRA2-CEPD shoot module promotes root nodulation competence in elevated CO2.</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[Molecular Plant] 三萜C3α-羟基化新机制：氧化角鲨烯环化酶与P450协同合成非典型三萜</title>
-      <link>https://doi.org/10.1016/j.molp.2026.12.006</link>
-      <guid isPermaLink="false">10.1016/j.molp.2026.12.006</guid>
-      <description>该研究解析了植物中非典型C3α-羟基化三萜的生物合成途径，揭示了氧化角鲨烯环化酶与细胞色素P450的协同催化机制，为三萜结构多样性开发提供新元件。 — 原文：Biosynthesis of unusual C3α-hydroxylated triterpenoids.</description>
-      <category>合成生物学与代谢</category>
-    </item>
-    <item>
-      <title>[Molecular Plant] 双层调控架构：C4光合作用演化的基因编辑新证据</title>
-      <link>https://doi.org/10.1016/j.molp.2026.12.007</link>
-      <guid isPermaLink="false">10.1016/j.molp.2026.12.007</guid>
-      <description>该研究通过基因编辑与比较基因组学，揭示C4光合作用演化依赖双层调控架构，为作物光合效率改良提供新靶点。 — 原文：A two-tier architecture for the evolution of C4 photosynthesis.</description>
-      <category>基因编辑与递送</category>
     </item>
   </channel>
 </rss>
