@@ -5,7 +5,42 @@
     <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
     <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:45:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:36:57 +0000</lastBuildDate>
+    <item>
+      <title>[New Phytologist] 瘿蜂产卵10分钟即改写橡树转录组：从防御应激到细胞重编程的早期博弈</title>
+      <link>https://doi.org/10.1111/nph.71846</link>
+      <guid isPermaLink="false">10.1111/nph.71846</guid>
+      <description>瘿蜂产卵后10分钟至7天，橡树叶片依次激活茉莉酸/乙烯防御、苯丙烷代谢与15个结节蛋白样分泌基因簇，同时抑制叶绿体与细胞分裂，揭示虫瘿诱导需在防御与重编程间精细平衡。 — 原文：Before the gall: cynipid wasp oviposition triggers dynamic remodeling of the oak transcriptome.</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[New Phytologist] 1868株夏栎群体基因组解码：急性橡树衰退病高度多基因、白粉病寡基因抗性遗传基础</title>
+      <link>https://doi.org/10.1111/nph.71876</link>
+      <guid isPermaLink="false">10.1111/nph.71876</guid>
+      <description>对1868株英国夏栎进行群体基因组分析，揭示急性橡树衰退病（AOD）为高度多基因遗传、白粉病为寡基因遗传，全基因组预测精度0.074–0.169，为林木抗病育种提供基因组依据。 — 原文：Genomic basis for resistance to acute oak decline and mildew infection in English oak</description>
+      <category>AI与智能育种</category>
+    </item>
+    <item>
+      <title>[New Phytologist] 氧化还原翻译后修饰如何被病原真菌“反向利用”？稻瘟病菌等揭示广谱抗真菌新靶点</title>
+      <link>https://doi.org/10.1111/nph.71886</link>
+      <guid isPermaLink="false">10.1111/nph.71886</guid>
+      <description>植物病原真菌将宿主活性氧、活性氮与硫化氢信号解码为S-亚硝基化、S-硫巯基化及赖氨酸去修饰等可逆翻译后修饰，调控侵染结构、自噬与代谢，相关修饰酶成为广谱抗真菌候选靶标。 — 原文：Redox post-translational modifications governing fungal pathogenicity.</description>
+      <category>抗逆与广谱免疫</category>
+    </item>
+    <item>
+      <title>[New Phytologist] 土壤水力供给而非含水量：K(h)与Φ(h)统一解释玉米跨质地干旱响应</title>
+      <link>https://doi.org/10.1111/nph.71872</link>
+      <guid isPermaLink="false">10.1111/nph.71872</guid>
+      <description>该研究证明以非饱和导水率K(h)和基质通量势Φ(h)表征土壤供水能力，可消除质地差异、统一玉米干旱阈值，并分离土壤侧水力限制与根系性状响应。 — 原文：Soil hydraulic supply shapes maize drought responses across soil textures.</description>
+      <category>抗逆与广谱免疫</category>
+    </item>
+    <item>
+      <title>[New Phytologist] 树冠微环境与叶际微生物组匹配：夏栎个体内微生物变异驱动宿主表现</title>
+      <link>https://doi.org/10.1111/nph.71841</link>
+      <guid isPermaLink="false">10.1111/nph.71841</guid>
+      <description>夏栎树冠内阳叶与阴叶微生物组存在功能分化，将匹配来源的微生物接种至克隆苗并施加匹配紫外条件时，宿主表现显著优于错配组合，揭示个体内微生物变异是环境特异性功能资源。 — 原文：Intra-individual variation in leaf microbiota matches within-crown environmental heterogeneity and promotes tree performance.</description>
+      <category>AI与智能育种</category>
+    </item>
     <item>
       <title>[PBJ] 多组学锁定香蕉果实高淀粉积累核心调控模块MaBTF3–MaAPS2</title>
       <link>https://doi.org/10.1111/pbi.70824</link>
@@ -320,41 +355,6 @@
       <guid isPermaLink="false">10.1016/j.xplc.2026.102259</guid>
       <description>DeepASMM通过神经网络前向传播扰动分析，同时量化基序的自主功能与序列上下文协同效应，在多种物种和组织中优于五种现有方法，鉴定出BZR1、EIL3、SACD1等基因的调控基序并经双荧光素酶实验验证，为玉米精准基因组编辑提供可靠分子靶点。 — 原文：DeepASMM: a deep learning framework for quantifying motif autonomy and contextual synergy in plant cis-regulatory sequences.</description>
       <category>AI与智能育种</category>
-    </item>
-    <item>
-      <title>[The Plant Cell] 毛白杨环剥再生新机制：HAM1-WOX4-DELLA模块整合激素信号指挥维管干细胞重建</title>
-      <link>https://doi.org/10.1093/plcell/koag385</link>
-      <guid isPermaLink="false">10.1093/plcell/koag385</guid>
-      <description>揭示毛白杨形成层再生中PtoHAM1a受生长素诱导并与PtoWOX4a形成转录复合体驱动维管干细胞再生，而赤霉素抑制因子PtoGAI竞争性结合PtoHAM1a破坏该复合体，构成整合激素信号的PtoWOX4-PtoHAM1-PtoGAI调控模块。 — 原文：HAM1 interacts with WOX4 and DELLA to orchestrate vascular stem cell regeneration in Populus.</description>
-      <category>发育与高效再生</category>
-    </item>
-    <item>
-      <title>[The Plant Cell] 甘蓝型油菜BnaA03.DAR2启动子12-bp缺失通过赤霉素合成调控粒重</title>
-      <link>https://doi.org/10.1093/plcell/koag378</link>
-      <guid isPermaLink="false">10.1093/plcell/koag378</guid>
-      <description>GWAS锁定BnaA03.DAR2启动子12-bp缺失，该变异上调基因表达并借DAR2-TCP9-GA20ox3模块提升赤霉素与细胞扩展，使千粒重平均增加35.54%而不改变角果数与每角粒数。 — 原文：Natural variation in BnaA03.DAR2 promoter modulates seed weight by regulating GA biosynthesis in Brassica napus.</description>
-      <category>从头驯化与产量</category>
-    </item>
-    <item>
-      <title>[The Plant Cell] 大豆结瘤固氮怕盐？ABA-GmABI5-GmLSH3-GmNIN模块揭示盐胁迫抑制共生固氮的分子开关</title>
-      <link>https://doi.org/10.1093/plcell/koag392</link>
-      <guid isPermaLink="false">10.1093/plcell/koag392</guid>
-      <description>该研究鉴定出大豆转录因子GmLSH3与核心共生调控因子GmNIN互作协同激活结瘤固氮基因，并揭示盐胁迫通过ABA-GmABI5级联直接抑制GmLSH3转录，从而削弱共生固氮的完整信号通路。 — 原文：A NIN-LSH3 transcriptional module couples salt stress signaling with symbiotic nitrogen fixation in soybean.</description>
-      <category>抗逆与广谱免疫</category>
-    </item>
-    <item>
-      <title>[The Plant Cell] 番茄Pto激酶演化自MLR受体：磷酸化AvrPtoB Ser335解离Prf免疫复合体并逃逸泛素化降解</title>
-      <link>https://doi.org/10.1093/plcell/koag394</link>
-      <guid isPermaLink="false">10.1093/plcell/koag394</guid>
-      <description>揭示番茄Pto通过磷酸化细菌效应子AvrPtoB的Ser335位点触发Prf免疫复合体解离，并阐明其由MLR受体丢失胞外域及两个关键氨基酸替换获得稳定性的演化机制。 — 原文：Pto evolved from malectin-like RLKs phosphorylates AvrPtoB to promote Prf-mediated immunity in Solanum pimpinellifolium.</description>
-      <category>抗逆与广谱免疫</category>
-    </item>
-    <item>
-      <title>[The Plant Cell] AtMYBL3-GLK1-ORE1三元调控模块：叶绿体功能与叶片衰老转录重编程的分子枢纽</title>
-      <link>https://doi.org/10.1093/plcell/koag393</link>
-      <guid isPermaLink="false">10.1093/plcell/koag393</guid>
-      <description>拟南芥MYB类转录因子AtMYBL3通过抑制GLK1并激活ORE1，构建三元调控模块，将叶绿体稳态与叶片衰老转录程序精准耦合，保障开花与生殖发育。 — 原文：A regulatory triad of AtMYBL3, GLK1, and ORE1 integrates chloroplast function with transcriptional control of leaf senescence.</description>
-      <category>合成生物学与代谢</category>
     </item>
   </channel>
 </rss>
