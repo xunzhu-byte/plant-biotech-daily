@@ -5,7 +5,42 @@
     <link>https://xunzhu-byte.github.io/plant-biotech-daily/</link>
     <description>以 NBT / PBJ 为核心，搭配植物学 TOP 顶刊的每日精读推送</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:36:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:46:49 +0000</lastBuildDate>
+    <item>
+      <title>[Molecular Plant] 大豆光合速率调控新机制：GmRGR1转录抑制GmRCA03并协同驯化提升产量</title>
+      <link>https://doi.org/10.1016/j.molp.2026.12.018</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.12.018</guid>
+      <description>该研究鉴定出大豆光合速率主效基因GmRCA03及其上游抑制因子GmRGR1，揭示二者协同调控Rubisco活化状态与种子产量的分子机制，为高光效育种提供新靶点。 — 原文：GmRGR1-mediated transcriptional repression of a Rubisco activase gene controls photosynthetic rate and seed yield in soybean.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[Molecular Plant] 1.25B参数水稻基因组大模型OGR：1Mb超长上下文精准预测染色质可及性与育种位点</title>
+      <link>https://doi.org/10.1016/j.molp.2026.12.017</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.12.017</guid>
+      <description>基于422份栽培稻与野生稻基因组预训练的1.25B参数MoE基因组基础模型OGR，以1Mb单碱基分辨率上下文在23项水稻任务中媲美Evo2-7B，并衍生四大育种分析框架。 — 原文：OneGenome-Rice: A genomic foundation model for rice.</description>
+      <category>AI与智能育种</category>
+    </item>
+    <item>
+      <title>[Plant Physiology] 枸杞两个旁系同源类胡萝卜素酰基转移酶LbaZAT1/LbaZAT2分化调控脂质稳态与质体形态建成</title>
+      <link>https://doi.org/10.1093/plphys/kiag965</link>
+      <guid isPermaLink="false">10.1093/plphys/kiag965</guid>
+      <description>枸杞中两个旁系同源类胡萝卜素酰基转移酶底物偏好不同，通过脂质重塑与蛋白互作差异分别驱动球形与 elongated 质体形态，为类胡萝卜素代谢工程提供新靶点。 — 原文：Paralogous carotenoid acyltransferases LbaZAT1/LbaZAT2 of Lycium barbarum divergently orchestrate lipid homeostasis and plastid morphogenesis.</description>
+      <category>合成生物学与代谢</category>
+    </item>
+    <item>
+      <title>[Molecular Plant] Molecular Plant | 精准调控水稻养分稳态：从单基因编辑到多养分协同抗逆的育种新范式</title>
+      <link>https://doi.org/10.1016/j.molp.2026.12.019</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.12.019</guid>
+      <description>该研究通过精细调控水稻养分稳态相关基因，在不牺牲产量的前提下显著提升水稻对多种非生物胁迫的环境韧性，为气候智慧型作物设计提供了可复制的基因编辑策略。 — 原文：Fine-tuning nutrient homeostasis to enhance environmental resilience in rice.</description>
+      <category>基因编辑与递送</category>
+    </item>
+    <item>
+      <title>[Molecular Plant] DTX37解锁拟南芥硫富集S细胞液泡硫苷超积累的转运密码</title>
+      <link>https://doi.org/10.1016/j.molp.2026.12.016</link>
+      <guid isPermaLink="false">10.1016/j.molp.2026.12.016</guid>
+      <description>鉴定MATE转运蛋白DTX37为拟南芥硫富集S细胞液泡硫苷超积累的关键调控因子，揭示硫苷区室化储存的分子机制，为十字花科作物品质改良与抗性育种提供新靶点。 — 原文：DTX37 controls vacuolar glucosinolate hyperaccumulation in sulfur-rich S-cells in Arabidopsis.</description>
+      <category>基因编辑与递送</category>
+    </item>
     <item>
       <title>[New Phytologist] 瘿蜂产卵10分钟即改写橡树转录组：从防御应激到细胞重编程的早期博弈</title>
       <link>https://doi.org/10.1111/nph.71846</link>
@@ -320,41 +355,6 @@
       <guid isPermaLink="false">10.1111/jipb.70491</guid>
       <description>SMV编码的VPg蛋白直接结合并拆解宿主m6A甲基转移酶复合体GmMTA-GmFIP37，降低GmCYP90D1的m6A修饰与转录稳定性，抑制BR合成与抗病毒免疫，揭示病毒靶向表观转录组的新机制。 — 原文：Soybean mosaic virus antagonizes host antiviral resistance by disrupting the m6A methyltransferase complex.</description>
       <category>抗逆与广谱免疫</category>
-    </item>
-    <item>
-      <title>[New Phytologist] SirenScan揭示被子植物生殖siren RNA保守存在与演化分化：从睡莲到银杏的跨物种表观遗传图谱</title>
-      <link>https://doi.org/10.1111/nph.71845</link>
-      <guid isPermaLink="false">10.1111/nph.71845</guid>
-      <description>开发标准化计算流程SirenScan，首次系统证实siren RNA是被子植物胚珠保守特征，但其表达优势、转座子家族与顺式调控基序呈谱系特异性分化，揭示RNA聚合酶IV靶向机制的演化多样性。 — 原文：SirenScan reveals the conserved presence of siren RNAs and their evolutionary diversification across angiosperms.</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[Molecular Plant] 工程化结构表型组学：从基因编辑到可预测的植物设计新范式</title>
-      <link>https://doi.org/10.1016/j.molp.2026.12.009</link>
-      <guid isPermaLink="false">10.1016/j.molp.2026.12.009</guid>
-      <description>该文提出工程化结构表型组学框架，将基因编辑、结构生物学与高通量表型组学整合，推动植物设计从经验试错走向可预测的理性工程。 — 原文：Engineering-informed structural phenomics: Toward predictive plant design.</description>
-      <category>AI与智能育种</category>
-    </item>
-    <item>
-      <title>[Molecular Plant] 叶绿体里的“无膜细胞器”：生物分子凝聚体如何重塑光合作用与基因编辑新战场</title>
-      <link>https://doi.org/10.1016/j.molp.2026.12.010</link>
-      <guid isPermaLink="false">10.1016/j.molp.2026.12.010</guid>
-      <description>系统梳理叶绿体生物分子凝聚体的形成机制、生理功能与开放问题，为光合工程与叶绿体基因编辑提供全新理论框架与操作靶点。 — 原文：Biomolecular condensates in chloroplasts: emerging roles and open questions.</description>
-      <category>基因编辑与递送</category>
-    </item>
-    <item>
-      <title>[Plant Comm] 高光谱+显微CT多模态表型组学解析甜高粱茎秆糖分遗传架构与育种靶点</title>
-      <link>https://doi.org/10.1016/j.xplc.2026.102257</link>
-      <guid isPermaLink="false">10.1016/j.xplc.2026.102257</guid>
-      <description>整合高光谱成像与X射线显微CT构建甜高粱茎秆糖分多模态表型框架，定位负调控基因Dry与果皮面积基因FUT1，揭示12个候选基因优良单倍型聚合及从驯化弱选择到育种强选择的演化轨迹。 — 原文：A multimodal phenotyping framework reveals genomic architecture of stem sugar traits in sweet sorghum.</description>
-      <category>AI与智能育种</category>
-    </item>
-    <item>
-      <title>[Plant Comm] DeepASMM：深度学习量化植物顺式调控基序自主性与上下文协同效应，赋能玉米智能设计育种</title>
-      <link>https://doi.org/10.1016/j.xplc.2026.102259</link>
-      <guid isPermaLink="false">10.1016/j.xplc.2026.102259</guid>
-      <description>DeepASMM通过神经网络前向传播扰动分析，同时量化基序的自主功能与序列上下文协同效应，在多种物种和组织中优于五种现有方法，鉴定出BZR1、EIL3、SACD1等基因的调控基序并经双荧光素酶实验验证，为玉米精准基因组编辑提供可靠分子靶点。 — 原文：DeepASMM: a deep learning framework for quantifying motif autonomy and contextual synergy in plant cis-regulatory sequences.</description>
-      <category>AI与智能育种</category>
     </item>
   </channel>
 </rss>
